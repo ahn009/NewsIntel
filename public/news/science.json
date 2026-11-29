@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T17:41:11.546806Z",
- "story_count": 17,
+ "generated_at": "2026-11-29T23:59:24.294691Z",
+ "story_count": 15,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,19 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "44e152cf5171a07837c34f9c18e0f8344eb166b2",
+   "title": "Flights delayed across US on one of busiest travel days of the year",
+   "summary": [
+    "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-11-29T23:33:59Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "76724fbb2f0bfb75a3a50966be51e3721134988f",
    "title": "Flood risk and travel warning as heavy rain to hit Scotland",
@@ -212,45 +225,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
    "image": null,
    "published_at": "2026-11-28T13:44:12Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "032679847afb8d5ad5c1c74687541ebaa3eebcad",
-   "title": "First hippo born at safari park in more than 40 years",
-   "summary": [
-    "A hippo calf is born at Longleat Safari Park as part of a European breeding programme."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-11-28T07:57:30Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "06795113dc54f335780919fb18175ef47683df72",
-   "title": "Tribute to farmer who 'saved rare cattle breed'",
-   "summary": [
-    "Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-11-28T07:44:51Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "861b760342f7ea1b47c5fd65c0f191dd4118128f",
-   "title": "Viaduct gardens vision on show as group gets access",
-   "summary": [
-    "Plans to create five community garden spaces on a disused viaduct in Leamington have been published."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-11-28T07:22:22Z",
    "category": "science",
    "related": []
   }
