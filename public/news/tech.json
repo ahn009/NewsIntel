@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T18:50:45.102296Z",
- "story_count": 40,
+ "generated_at": "2026-11-29T00:28:31.971771Z",
+ "story_count": 37,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,6 +24,173 @@
  },
  "stories": [
   {
+   "id": "7397092a54fc8831ca6e6a1d4b1578fb6081a7d1",
+   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "summary": [
+    "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 12 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/Zabaca/peat",
+   "image": null,
+   "published_at": "2026-11-28T22:39:20Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "bba26f7a41c020d62b9e7fc7f7c99f7a18a6d6d6",
+   "title": "Leaked Rosstat data reveals 500k Russian war dead",
+   "summary": [
+    "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 54 # Comments: 20"
+   ],
+   "source": "Hacker News",
+   "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+   "image": null,
+   "published_at": "2026-11-28T22:36:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0b389e1aa50498c954712d9a37d3c6d3ef09ae3c",
+   "title": "Iran reportedly used Starlink in military operations against U.S.",
+   "summary": [
+    "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "image": null,
+   "published_at": "2026-11-28T22:28:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7e44fa4e8d4d50156a2b952c7a07d6801e59a233",
+   "title": "PocketBase has moved off GitHub",
+   "summary": [
+    "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 93 # Comments: 41"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "image": null,
+   "published_at": "2026-11-28T22:12:15Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://github.com/p-e-w/heretic/issues/601"
+    }
+   ]
+  },
+  {
+   "id": "09ca5f9e996097ba3a4e9b199d011868a70fc8ee",
+   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+   "summary": [
+    "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data.",
+    "It's a test of your intuition about real-world stats and data!",
+    "Please check it out:https://trost.co/venndetta/Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer."
+   ],
+   "source": "Hacker News",
+   "url": "https://trost.co/venndetta/",
+   "image": null,
+   "published_at": "2026-11-28T21:47:13Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7249d1ef88e7de92bd65174f028374996b159adb",
+   "title": "Show HN: Archive95, an independent archive of the early web",
+   "summary": [
+    "As far as I know, http://www.floodgap.com/ is the only other website capable of this.I have been continuously iterating upon Archive95 since 2021, and I feel like I've finally achieved a solid foundation this past year.",
+    "The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it's only a few gigabytes).I hope you all will find Archive95 to be an interesting and maybe even useful project.",
+    "I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark."
+   ],
+   "source": "Hacker News",
+   "url": "https://archive95.net/",
+   "image": null,
+   "published_at": "2026-11-28T21:17:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "59ed202eb6650655b900ff3b9ca3b5a1f526e1e9",
+   "title": "Connect to a livestream and make a robot toss balls",
+   "summary": [
+    "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 14 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://balltoss.comma.ai/",
+   "image": null,
+   "published_at": "2026-11-28T21:07:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a8ab4d23dc626fd25bba45de6723685482ec4b72",
+   "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+   "summary": [
+    "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 22 # Comments: 15"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+   "image": null,
+   "published_at": "2026-11-28T20:47:38Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7441c59b5063247a349c7272a88b2615bbb1673a",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "summary": [
+    "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "image": null,
+   "published_at": "2026-11-28T20:45:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b48e4b0df7f3aa2679aa211368bfba0e5854c072",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "summary": [
+    "Hey all!For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser.",
+    "It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs!",
+    "I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.I welcome feedback, and hope you have fun exploring!!"
+   ],
+   "source": "Hacker News",
+   "url": "https://tinysfo.com/",
+   "image": null,
+   "published_at": "2026-11-28T20:19:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a13d283d3b40fd3ef1d0edaa00ba60b7531e651b",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "summary": [
+    "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 224 # Comments: 157"
+   ],
+   "source": "Hacker News",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "image": null,
+   "published_at": "2026-11-28T20:07:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cf9eac3fd0149b8ad844fac50f531e5aac5a6408",
+   "title": "Language Modeling Is Compression [pdf]",
+   "summary": [
+    "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 60 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+   "image": null,
+   "published_at": "2026-11-28T20:03:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "1b1ad1135220e4832542ed16f0251303e37c566c",
    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
    "summary": [
@@ -37,15 +204,30 @@
    "related": []
   },
   {
-   "id": "df55fdffa5b9b58a72430941c2077233182e2f7b",
-   "title": "Patrick Collison you are WRONG about street furniture!!!",
+   "id": "35d9cb5ea0d5c596187e5a86f309466eb3dff7f9",
+   "title": "Show HN: Pippin – Message your agents from any device",
    "summary": [
-    "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 22 # Comments: 5"
+    "Hi guys,Made a quick way of messaging your agents when you're out and about.",
+    "You can create a room, then copy and paste the message to your agent (which will read the protocol).",
+    "It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.Let me know if you have any issues or questions.Thanks, Chris Comments URL: https://news.ycombinator.com/item?id=50680411 Points: 13 # Comments: 7"
    ],
    "source": "Hacker News",
-   "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+   "url": "https://pippin.chat",
    "image": null,
-   "published_at": "2026-11-28T17:49:13Z",
+   "published_at": "2026-11-28T18:17:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f21c43c15a636dea859b9165de3723aa19dc4603",
+   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+   "summary": [
+    "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 144 # Comments: 84"
+   ],
+   "source": "Hacker News",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+   "image": null,
+   "published_at": "2026-11-28T17:53:53Z",
    "category": "tech",
    "related": []
   },
@@ -63,41 +245,15 @@
    "related": []
   },
   {
-   "id": "f3c4433d99263b5b9fbae8837debd3eb8ae5b43c",
-   "title": "The race is not inevitable",
-   "summary": [
-    "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 29 # Comments: 5"
-   ],
-   "source": "Hacker News",
-   "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
-   "image": null,
-   "published_at": "2026-11-28T17:45:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "bce64d4ac23d6421a40fc04454f4d1037196c6db",
-   "title": "Computer Disease",
+   "title": "Computer Disease (2020)",
    "summary": [
-    "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 55 # Comments: 22"
+    "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 183 # Comments: 68"
    ],
    "source": "Hacker News",
    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
    "image": null,
    "published_at": "2026-11-28T17:12:25Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d90d40d5d001825a03840945f39b2c92d99a587e",
-   "title": "1984 Hosting services are currently being brought back online",
-   "summary": [
-    "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 5 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://1984.hosting/",
-   "image": null,
-   "published_at": "2026-11-28T17:11:34Z",
    "category": "tech",
    "related": []
   },
@@ -111,32 +267,6 @@
    "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
    "image": null,
    "published_at": "2026-11-28T16:43:39Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "48fb69aa51c9dfab884eb9f36f7a5b4e848ca398",
-   "title": "GTA 6 Graphics Rendering: What We Know So Far",
-   "summary": [
-    "Article URL: https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far Comments URL: https://news.ycombinator.com/item?id=50679288 Points: 47 # Comments: 35"
-   ],
-   "source": "Hacker News",
-   "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
-   "image": null,
-   "published_at": "2026-11-28T16:35:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "69d3c9606e880b7e1132f8b4224c14cecdd0b443",
-   "title": "The Last Thing They Said",
-   "summary": [
-    "Article URL: https://socialhome.network/content/31594834 Comments URL: https://news.ycombinator.com/item?id=50679130 Points: 18 # Comments: 2"
-   ],
-   "source": "Hacker News",
-   "url": "https://socialhome.network/content/31594834",
-   "image": null,
-   "published_at": "2026-11-28T16:20:35Z",
    "category": "tech",
    "related": []
   },
@@ -155,9 +285,9 @@
   },
   {
    "id": "f222dfc6f0d833e56b99f2a1df7e09225eb112c8",
-   "title": "Silently degrading the model's capabilities IS sabotage",
+   "title": "Silently degrading the model's capabilities is sabotage",
    "summary": [
-    "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 230 # Comments: 78"
+    "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 579 # Comments: 227"
    ],
    "source": "Hacker News",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
@@ -170,7 +300,7 @@
    "id": "3ba4c445ebfad75ce192db35ae584ca58552e06f",
    "title": "Physics Breakthrough Simulator",
    "summary": [
-    "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 104 # Comments: 30"
+    "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 148 # Comments: 59"
    ],
    "source": "Hacker News",
    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
@@ -180,15 +310,15 @@
    "related": []
   },
   {
-   "id": "8fe7f7871e437b957f46a3634db9e7c706e6da96",
-   "title": "Google will soon share Android developers' addresses publicly",
+   "id": "be5385e90aa34956a08cb2d6955fc94281316bab",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
    "summary": [
-    "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 83 # Comments: 41"
+    "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 94 # Comments: 75"
    ],
    "source": "Hacker News",
-   "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
    "image": null,
-   "published_at": "2026-11-28T14:23:44Z",
+   "published_at": "2026-11-28T14:09:39Z",
    "category": "tech",
    "related": []
   },
@@ -202,19 +332,6 @@
    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
    "image": null,
    "published_at": "2026-11-28T14:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6e6e4817f77eb4d0f38950de7b3c70edf6a07b70",
-   "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
-   "summary": [
-    "Article URL: https://github.com/MVS-sysgen/sysgen Comments URL: https://news.ycombinator.com/item?id=50677302 Points: 31 # Comments: 9"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/MVS-sysgen/sysgen",
-   "image": null,
-   "published_at": "2026-11-28T13:17:39Z",
    "category": "tech",
    "related": []
   },
@@ -235,7 +352,7 @@
    "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "summary": [
-    "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 161 # Comments: 55"
+    "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 251 # Comments: 82"
    ],
    "source": "Hacker News",
    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
@@ -248,25 +365,12 @@
    "id": "6e1690b6807c26e8c3c9ba311bbf577b2a258dd7",
    "title": "Audible removes download option for purchased audiobooks",
    "summary": [
-    "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 621 # Comments: 257"
+    "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1017 # Comments: 407"
    ],
    "source": "Hacker News",
    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
    "image": null,
    "published_at": "2026-11-28T11:51:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1b22e6e26759428934a78f14f44acdb2dd739642",
-   "title": "Farewell",
-   "summary": [
-    "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 838 # Comments: 353"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/p-e-w/heretic/issues/601",
-   "image": null,
-   "published_at": "2026-11-28T11:42:26Z",
    "category": "tech",
    "related": []
   },
@@ -284,19 +388,6 @@
    "related": []
   },
   {
-   "id": "00b58e4385b88b963527cf20256069f09512ba1c",
-   "title": "Claude Code sabotage: preliminary benchmarking",
-   "summary": [
-    "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 629 # Comments: 212"
-   ],
-   "source": "Hacker News",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "image": null,
-   "published_at": "2026-11-28T10:37:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "0dc233c94fe7fab1d6fc82adba05e0e900810ed8",
    "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
    "summary": [
@@ -306,19 +397,6 @@
    "url": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
    "image": "https://i.guim.co.uk/img/media/e2362387eb25da96121d735bb135bbe8432ce713/366_0_5428_4343/master/5428.jpg?width=140&quality=85&auto=format&fit=max&s=65dcfe1cfabe9857ba8e3ea415b6175e",
    "published_at": "2026-11-28T10:00:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5b21e5a6db95f02722b40038a1544662f1499f61",
-   "title": "Diablo II",
-   "summary": [
-    "Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 169 # Comments: 65"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.filfre.net/2026/11/diablo-ii/",
-   "image": null,
-   "published_at": "2026-11-28T09:54:19Z",
    "category": "tech",
    "related": []
   },
@@ -349,37 +427,6 @@
    "related": []
   },
   {
-   "id": "c3a8b50ae7dfc251fadb702930666d0cfd2f3f9b",
-   "title": "Knuth: Moratorium on Error Reports",
-   "summary": [
-    "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 424 # Comments: 197"
-   ],
-   "source": "Hacker News",
-   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-   "image": null,
-   "published_at": "2026-11-28T03:49:21Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://cs.stanford.edu/~knuth/moratorium.html"
-    }
-   ]
-  },
-  {
-   "id": "7d5642ecb0f0f41e64cdfa331d44ef7ba9685bd7",
-   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-   "summary": [
-    "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 519 # Comments: 135"
-   ],
-   "source": "Hacker News",
-   "url": "https://unkernel.dev",
-   "image": null,
-   "published_at": "2026-11-28T03:19:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "50f0be167f44a967c3745e40273e55973bec1ea5",
    "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
    "summary": [
@@ -406,15 +453,15 @@
    "related": []
   },
   {
-   "id": "2f5f59e1256d790ea937e0439eb52d5e7a9b3dc0",
-   "title": "Civet: TypeScript superset that favors more types and less typing",
+   "id": "cbc33bf5ffa47112bb847100b3fcb89b9d8e1e6d",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
    "summary": [
-    "Article URL: https://github.com/DanielXMoore/Civet Comments URL: https://news.ycombinator.com/item?id=50672992 Points: 15 # Comments: 4"
+    "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employeesOpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future OpenAI devices.The suit, filed in northern California federal court, comes after Apple sued OpenAI for allegedly poaching its employees to gain access to its technology."
    ],
-   "source": "Hacker News",
-   "url": "https://github.com/DanielXMoore/Civet",
-   "image": null,
-   "published_at": "2026-11-28T00:12:12Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+   "image": "https://i.guim.co.uk/img/media/548f2774750f067b58b8293df2904e3bc1888919/833_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=d56b4209239ea3f6c6aab8f0f336e974",
+   "published_at": "2026-11-27T23:28:50Z",
    "category": "tech",
    "related": []
   },
@@ -473,86 +520,6 @@
    "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements",
    "image": "https://i.guim.co.uk/img/media/f277f364251690f43120ef6a9b54a085d1c66319/245_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=abb01599ec71ca09f5bfeb9f9c7d8865",
    "published_at": "2026-11-27T12:30:08Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ab90b7aec958b9414fd29386711f4b19c7dc6e19",
-   "title": "18 cheap US Black Friday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
-   "summary": [
-    "We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and moreThe 100+ best Black Friday dealsBlack Friday deals aren’t reserved for pricey vacuum cleaners and huge TVs."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50",
-   "image": "https://i.guim.co.uk/img/media/7e258a5dd25684166d4013d80c7a52e2b6b4a475/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=78da4f3366d349c64ec892d3da81f9e5",
-   "published_at": "2026-11-27T12:15:11Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a709bb2b251cd81656bb32b8da02557d15e23602",
-   "title": "GTA in Istanbul? Meet the game developers bringing virtual crime chaos to their home cities",
-   "summary": [
-    "From Helsinki to Istanbul, independent developers are putting Grand Theft Auto-style action on their home streets, and without billion-dollar budgets.",
-    "They tell us how they do itLike most kids who shouldn’t have been playing Grand Theft Auto III in 2001, Eamonn Swayah imagined a version of Rockstar Games’ groundbreaking criminal sandbox set in his own back yard.",
-    "After GTA III attracted immense commercial success (and controversy), dozens of copycats and spiritual sequels hit the market throughout the 00s and 2010s."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/nov/27/gta-grand-theft-auto-clones",
-   "image": "https://i.guim.co.uk/img/media/ef32cc0e5feacf4ee97215c03a912968b66455f6/481_190_663_531/master/663.jpg?width=140&quality=85&auto=format&fit=max&s=cc68cd1fc2bdaa0e996f40000049b398",
-   "published_at": "2026-11-27T10:15:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "21800f865bba1aea2da180e20f7a0de0b1f616e8",
-   "title": "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers",
-   "summary": [
-    "Labor leaders and advocates urge protections for workers and consumers as AI use becomes more commonplaceAs millions of Americans begin holiday shopping this Black Friday, consumers and workers alike are already seeing how artificial intelligence is reshaping the retail landscape.Anna, a cashier in a southern Oregon Walmart and leader with United for Respect, who requested to remain anonymous for fear of retaliation, criticized the implementation of AI at Walmart and its effects on workers."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails",
-   "image": "https://i.guim.co.uk/img/media/b00b5e8e8d672e254701571ca7a06b5d31716990/950_531_4337_3469/master/4337.jpg?width=140&quality=85&auto=format&fit=max&s=88f707a2ab8bf753941c28b1c5bcd775",
-   "published_at": "2026-11-27T10:00:02Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "dec6987784f252fd7a097c0294024326d2e65455",
-   "title": "Pizza history: AI agent’s cardless purchase is a first for UK",
-   "summary": [
-    "Papa John’s order was made without sharing bank security details – tech that could revolutionise shoppingRetailers enter the unknown with AI shopping assistants on Black FridayAn order of Papa John’s margherita pizzas has become the first purchase in the UK to be made using an AI agent using cardless payment technology.The order of nine mini pizzas was made as part of the Financial Conduct Authority’s (FCA) regulated sandbox trials to test the technology, using Lloyds Bank and payment specialist TrueLayer."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-   "image": "https://i.guim.co.uk/img/media/bf6bce003fbe74cd0f36f89414dd7b2fb6f3888f/996_0_5020_4016/master/5020.jpg?width=140&quality=85&auto=format&fit=max&s=cc476f12dc0c009172d0f11ea897ec28",
-   "published_at": "2026-11-27T09:53:11Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5848cd0e3fb32955c78457b5aecf82dd8d153ba4",
-   "title": "Natural England objected to a datacentre. Weeks later ministers threatened to abolish the agency",
-   "summary": [
-    "Body urged Bristol city council to reject plan because of risk to nearby protected wildlife and habitats Natural England objected to the building of a large AI datacentre near Bristol weeks before the government threatened to abolish the independent environmental adviser.The nature adviser made a significant intervention to urge Bristol city council not to grant planning permission for a 40MW datacentre at Avonmouth, because of the threat to protected wildlife and habitats at one of the UK’s most important sites for migratory birds, which is within 600 metres of the site."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol",
-   "image": "https://i.guim.co.uk/img/media/b5748b57a64addd2c5bb997a92af840adb787b60/1358_0_4536_3629/master/4536.jpg?width=140&quality=85&auto=format&fit=max&s=fcc73496bafea207577837b9037886d4",
-   "published_at": "2026-11-27T07:00:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "14c7502ee30b0cf42adfc7a8511324a1c096ffce",
-   "title": "‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
-   "summary": [
-    "Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shopHave you downloaded Meta’s AI assistant Muse or do you plan to?They promise to find the best Black Friday deals, source Christmas gifts and find the ingredients for a romantic dinner.This week’s UK launch of the Muse AI assistant by the owner of Facebook and Instagram promises to transform how we shop – and how retailers make money."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
-   "image": "https://i.guim.co.uk/img/media/bf333e3f6dd6c522cb53dcbc952b64553693c73d/0_0_3385_2708/master/3385.jpg?width=140&quality=85&auto=format&fit=max&s=038470cc091c20f4dc117fdc4590c2fc",
-   "published_at": "2026-11-27T07:00:56Z",
    "category": "tech",
    "related": []
   }
