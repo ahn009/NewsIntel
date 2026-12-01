@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:14:56.835453Z",
+ "generated_at": "2026-12-01T10:43:42.955088Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,6 +24,339 @@
  },
  "stories": [
   {
+   "id": "dc87cbfc12bb1c7e486be27e495ddd2e0649bf63",
+   "title": "Bob's Company",
+   "summary": [
+    "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 38 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+   "image": null,
+   "published_at": "2026-12-01T08:46:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e9327b8cb1533e6af89ad5accc8e0ea1a16993fe",
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "summary": [
+    "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "image": null,
+   "published_at": "2026-12-01T08:30:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6b53cb21eb03de1431427c7937e02d3f9f810f3e",
+   "title": "C++ Needs to Catch Up, and Fast",
+   "summary": [
+    "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 99 # Comments: 72"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+   "image": null,
+   "published_at": "2026-12-01T08:18:00Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://www.hetzner.com/ai/inference-api/"
+    }
+   ]
+  },
+  {
+   "id": "b374de6fe30333c07684016fcaade0ff29718dc0",
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "summary": [
+    "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "image": null,
+   "published_at": "2026-12-01T08:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c724dd4875b9dd008576586bb50ee2bb52c96b57",
+   "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+   "summary": [
+    "Multiple Eight Sleep users reported this month that their devices have been bricked."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+   "image": null,
+   "published_at": "2026-12-01T06:54:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "db8c86268ab0482b8a16ba55f672c443f61d2648",
+   "title": "AI experts to be embedded around England to link up public services",
+   "summary": [
+    "Government hands five towns £2.5m each to share data more quickly and better protect vulnerable peopleAI data scientists will be embedded around the country to design tools to join up health, housing and welfare services in five towns.The pilot scheme, spearheaded by the first secretary of state, Louise Haigh, is modelled on the Total Place programme launched in 2009."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
+   "image": "https://i.guim.co.uk/img/media/daf9fa2824307a8ab2dc9a1bbcd2a50b7b4295d2/242_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=c38c8348f47ea6705689e90df61ca90d",
+   "published_at": "2026-12-01T06:00:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "747b32f9ee466077cfc0fbcef715b2d1c12cdd96",
+   "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+   "summary": [
+    "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”"
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+   "image": null,
+   "published_at": "2026-12-01T06:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "79b71893e69dee6b7286f0331e269c733d918c8c",
+   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+   "summary": [
+    "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 163 # Comments: 37"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "image": null,
+   "published_at": "2026-12-01T03:08:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "af9f005af5b13d7deee7b8691063bed92b7fb9ef",
+   "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+   "summary": [
+    "Article URL: https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html Comments URL: https://news.ycombinator.com/item?id=50710127 Points: 51 # Comments: "
+   ],
+   "source": "Hacker News",
+   "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+   "image": null,
+   "published_at": "2026-12-01T02:45:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ca5d3e830d7812c01ef3101e2c2b5e9b71fc940b",
+   "title": "Post-quantum cryptography is still safe",
+   "summary": [
+    "Article URL: https://blog.cloudflare.com/pq-is-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50709585 Points: 127 # Comments: 19"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "image": null,
+   "published_at": "2026-12-01T01:34:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "adb26b603a6879239faf1aaa3407deeb5ef9768c",
+   "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+   "summary": [
+    "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 172 # Comments: 99"
+   ],
+   "source": "Hacker News",
+   "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+   "image": null,
+   "published_at": "2026-12-01T00:50:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9958920a2059e4d3e573e658d0d024b2928c9fe5",
+   "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+   "summary": [
+    "Article URL: https://retrocomputing.stackexchange.com/questions/15611 Comments URL: https://news.ycombinator.com/item?id=50708988 Points: 96 # Comments: 26"
+   ],
+   "source": "Hacker News",
+   "url": "https://retrocomputing.stackexchange.com/questions/15611",
+   "image": null,
+   "published_at": "2026-12-01T00:27:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8d9c957920a33234a2d29d2d95d06d853af2711d",
+   "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+   "summary": [
+    "Article URL: https://adventofpuzzles.io/ Comments URL: https://news.ycombinator.com/item?id=50708657 Points: 238 # Comments: 59"
+   ],
+   "source": "Hacker News",
+   "url": "https://adventofpuzzles.io/",
+   "image": null,
+   "published_at": "2026-12-01T00:01:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8ccbf7d917397cd63109ad07afa3fb92db0d4e93",
+   "title": "Anthropic says it has cracked form of advanced data protection encryption",
+   "summary": [
+    "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threatWhat is Anthropic’s encryption breakthrough and how will it affect data security?Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers.The revelation came as the $1.3tn (£1tn) company behind the Claude AI chatbot revealed it was delaying development of its next model by at least six weeks in order to reduce the safety threat, as concerns mount over the risk posed by the escalating pace of AI breakthroughs."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=140&quality=85&auto=format&fit=max&s=61fb7e177866368b38f96051562be666",
+   "published_at": "2026-12-01T00:00:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8208db4733680de0533f0fbe24a3270646733862",
+   "title": "Allstate’s tech outage enters second week as some systems come back online",
+   "summary": [
+    "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+   "image": null,
+   "published_at": "2026-11-30T23:27:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8f29d9639a483c3b991686983747e3ffcd06b72c",
+   "title": "The 300 very best Cyber Monday deals ending tonight – vetted by Guardian US",
+   "summary": [
+    "You’ll find countless deals on Cyber Monday, but our editors have narrowed the list down to the very few actually worth your timeThe best Cyber Monday streaming dealsOver Black Friday weekend, our editors and product reviewers vetted an endless sea of deals to help you save on holiday gifts, TV streaming, winter gear, household supplies, plastic-free kitchen gear and much more.Cyber Monday brings its own raft of sales, and while some will inevitably get extended (like Black Friday, it is more of a vibe than a date), others expire at midnight tonight.",
+    "Here are the best Cyber Monday sales we recommend on products we’ve personally tested, including reusable silicone lids for the kitchen, table knives your guests will rave about and an indispensable travel neck pillow.Deals under $50TV streaming deals“Buy-it-for-life” dealsHousehold essentials dealsPlastic-free dealsNon-toxic cookware dealsApple deals (Mac, AirPods, etc)Dyson dealsWinter apparel dealsCozy pajama dealsWomen’s beauty and fashion dealsKorean beauty and skincare dealsDeals on our favorite giftsHow to avoid scamsOur big holiday gift guideEvery Cyber Monday article Continue reading..."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
+   "image": "https://i.guim.co.uk/img/media/3edb907facdc247859efbb24650a3eeab75dab2a/81_143_2658_2127/master/2658.jpg?width=140&quality=85&auto=format&fit=max&s=e4aab47af2744f216096f2c9814ba8fe",
+   "published_at": "2026-11-30T23:04:44Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "008e79103fab3d630b87133f21de1e4f7a5577d0",
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "summary": [
+    "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 270 # Comments: 132"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "image": null,
+   "published_at": "2026-11-30T23:00:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "fbb08eda9743eeabecdf9dfd6bf60a170b6c1bf3",
+   "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+   "summary": [
+    "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 430 # Comments: 290"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+   "image": null,
+   "published_at": "2026-11-30T22:58:26Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0e3bf56e0ae9b22b00dc143b7e5b995d78588f55",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "summary": [
+    "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 658 # Comments: 326"
+   ],
+   "source": "Hacker News",
+   "url": "https://cirg.org/statements/1/",
+   "image": null,
+   "published_at": "2026-11-30T22:55:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3a37933ba7bbb470989ab269b30311f26391aa71",
+   "title": "Nine European gadgets worth gifting this holiday season",
+   "summary": [
+    "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+   "image": null,
+   "published_at": "2026-11-30T22:40:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7b01205b9cf0c3f0cf06ab20b2c1ec5e43bb3063",
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "summary": [
+    "Article URL: https://bel.belfortlabs.com/ Comments URL: https://news.ycombinator.com/item?id=50707490 Points: 185 # Comments: 79"
+   ],
+   "source": "Hacker News",
+   "url": "https://bel.belfortlabs.com/",
+   "image": null,
+   "published_at": "2026-11-30T22:27:19Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "51997ca6f15a4677339bdcb50912df9178d88a38",
+   "title": "Cyber Monday deals under $20: Bubble blankets, Disney+, Thule packing cubes and more",
+   "summary": [
+    "Take advantage of these budget-friendly deals on home, beauty, travel and tech favorites tested by Filter staffWe sifted through hundreds of Cyber Monday sales across every category to find the cheapest – but still worth it – deals.",
+    "Here are 26 useful things under $20 we would add to cart.We test products here at the Filter US and handpicked these deals.",
+    "You can learn more about us at the bottom of the list."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-cyber-monday-deals-under-20",
+   "image": "https://i.guim.co.uk/img/media/a323989d364ac99388ba30d150a48ef63e5440dd/0_150_1500_1199/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=66dac82c5f14d7460ba12041ad3408b7",
+   "published_at": "2026-11-30T21:42:23Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "de02bad551da1e579b03d38151020b0621f5e92c",
+   "title": "Writing a paper is no longer a signal",
+   "summary": [
+    "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 241 # Comments: 215"
+   ],
+   "source": "Hacker News",
+   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+   "image": null,
+   "published_at": "2026-11-30T21:27:13Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c8e3a76d5cfbf62faa839ed9fa3917f365b49338",
+   "title": "Usb2shell: Root on Linux from a USB Plug-In",
+   "summary": [
+    "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 272 # Comments: 118"
+   ],
+   "source": "Hacker News",
+   "url": "https://usb2shell.com/",
+   "image": null,
+   "published_at": "2026-11-30T21:26:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5e96a7c737304ab8bb0090e0fcf76c803ef9fbc4",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "summary": [
+    "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "image": null,
+   "published_at": "2026-11-30T21:17:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "de606e7971515bccdcdb6aaeb3ae64debacd6538",
    "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
    "summary": [
@@ -33,20 +366,6 @@
    "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
    "image": null,
    "published_at": "2026-11-30T20:59:55Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8f29d9639a483c3b991686983747e3ffcd06b72c",
-   "title": "The 250 very best Cyber Monday deals and sales – vetted by Guardian US",
-   "summary": [
-    "You’ll find countless deals on Cyber Monday, but our editors have narrowed the list down to the very few actually worth your timeThe best Cyber Monday streaming dealsOver Black Friday weekend, our editors and product reviewers vetted an endless sea of deals to help you save on holiday gifts, TV streaming, winter gear, household supplies, plastic-free kitchen gear and much more.Cyber Monday brings its own raft of sales, and while some will inevitably get extended (like Black Friday, it is more of a vibe than a date), others expire at midnight tonight.",
-    "Here are the best Cyber Monday sales we recommend on products we’ve personally tested, including reusable silicone lids for the kitchen, table knives your guests will rave about and an indispensable travel neck pillow.Deals under $50TV streaming deals“Buy-it-for-life” dealsHousehold essentials dealsPlastic-free dealsNon-toxic cookware dealsApple deals (Mac, AirPods, etc)Dyson dealsWinter apparel dealsCozy pajama dealsWomen’s beauty and fashion dealsKorean beauty and skincare dealsDeals on our favorite giftsHow to avoid scamsOur big holiday gift guideEvery Cyber Monday article Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
-   "image": "https://i.guim.co.uk/img/media/3edb907facdc247859efbb24650a3eeab75dab2a/81_143_2658_2127/master/2658.jpg?width=140&quality=85&auto=format&fit=max&s=e4aab47af2744f216096f2c9814ba8fe",
-   "published_at": "2026-11-30T20:45:30Z",
    "category": "tech",
    "related": []
   },
@@ -65,19 +384,6 @@
    "related": []
   },
   {
-   "id": "814309aca308ae756cd6f5f843330068ba20a52a",
-   "title": "Behringer shuts down its German development center after 37 Years",
-   "summary": [
-    "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 15 # Comments: 1"
-   ],
-   "source": "Hacker News",
-   "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-   "image": null,
-   "published_at": "2026-11-30T20:35:08Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "c8cabeee555b2f5afc3422d4c0f699ef5b5c4cb0",
    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
    "summary": [
@@ -91,46 +397,31 @@
    "related": []
   },
   {
-   "id": "3117468762f05dfe9c1649c39124272531f22eec",
-   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "id": "302094422aab07e96c8b0dfc38d5a089b8b925fe",
+   "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
    "summary": [
-    "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 30 # Comments: 10"
+    "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AIShe may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change.",
+    "The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk.If approved, construction would begin on the Norwich Apex datacentre in autumn 2027, about half a mile from the Marston Marsh nature reserve.",
+    "Activists say noise and light pollution from the site would affect residents and the marsh’s owls and bats."
    ],
-   "source": "Hacker News",
-   "url": "https://www.crowdgpt.net/",
-   "image": null,
-   "published_at": "2026-11-30T19:48:01Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+   "image": "https://i.guim.co.uk/img/media/eaf0c3dffa36419eab8c6988461c58201d283524/0_296_5464_4369/master/5464.jpg?width=140&quality=85&auto=format&fit=max&s=d6f4ddaa58b1082e02717f23c46f5a1f",
+   "published_at": "2026-11-30T19:48:14Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "de15d63dbaf2eeb881e280aa637f2c0c5a0662af",
-   "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+   "id": "dee0d1bce5823375072ec72939367a54fdcba4f5",
+   "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
    "summary": [
-    "Article URL: https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal Comments URL: https://news.ycombinator.com/item?id=50704996 Points: 59 # Comments: 13"
+    "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checksAI is reaching a tipping point where it could soon create “significant harm”, the prime minister has warned, after his own advisers predicted the technology was about to outstrip human control.",
+    "Andy Burnham’s comments came as it emerged a cyber-attack that brought down parts of the UK welfare system had been AI-enabled.Signalling a new urgency from Downing Street to tackle risks from fast-advancing AI, Burnham said it was time to “draw a line in the sand” and called for global action to make clear “humans have to remain in control of this technology”."
    ],
-   "source": "Hacker News",
-   "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
-   "image": null,
-   "published_at": "2026-11-30T19:40:15Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
-    }
-   ]
-  },
-  {
-   "id": "8e5b7ea9331104066488e51061755c4f2f4468ba",
-   "title": "Quantum Quasi-polynomial algorithms for lattice problems",
-   "summary": [
-    "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 43 # Comments: 8"
-   ],
-   "source": "Hacker News",
-   "url": "https://scottaaronson.blog/?p=10405",
-   "image": null,
-   "published_at": "2026-11-30T19:38:04Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+   "image": "https://i.guim.co.uk/img/media/431a0e5a4f3b97e4d0bb1b6cc36b5bf4dea3569d/2079_605_5860_4688/master/5860.jpg?width=140&quality=85&auto=format&fit=max&s=e8664b4c12342a2a3f7954e044fdd5b8",
+   "published_at": "2026-11-30T19:44:56Z",
    "category": "tech",
    "related": []
   },
@@ -138,12 +429,25 @@
    "id": "1a5d51e8d2b72d087e3bdc65c741942d5e192a28",
    "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
    "summary": [
-    "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 20 # Comments: 4"
+    "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 166 # Comments: 76"
    ],
    "source": "Hacker News",
    "url": "https://devicedaw.github.io/",
    "image": null,
    "published_at": "2026-11-30T19:18:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ecb5002f20a654810da950ffbd5f99b09451b667",
+   "title": "Philip Emanuel Weidmann has died",
+   "summary": [
+    "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 514 # Comments: 229"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+   "image": null,
+   "published_at": "2026-11-30T19:15:22Z",
    "category": "tech",
    "related": []
   },
@@ -162,9 +466,9 @@
   },
   {
    "id": "60f2d6dce4a9ad23e50c2ae7e07f7002c9885dc6",
-   "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
    "summary": [
-    "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 66 # Comments: 27"
+    "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 192 # Comments: 143"
    ],
    "source": "Hacker News",
    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
@@ -174,28 +478,15 @@
    "related": []
   },
   {
-   "id": "8ccbf7d917397cd63109ad07afa3fb92db0d4e93",
-   "title": "Anthropic to announce it has cracked advanced data protection encryption",
+   "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
+   "title": "People must remain in control of the future",
    "summary": [
-    "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threatWhat is Anthropic’s encryption breakthrough and how will it affect data security?Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, the Guardian understands.The revelation came as the $1.3tn (£1tn) company behind the Claude AI chatbot revealed it was delaying development of its next model by at least six weeks in order to reduce the safety threat, as concerns mount over the risk posed by the escalating pace of AI breakthroughs."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-   "image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=140&quality=85&auto=format&fit=max&s=61fb7e177866368b38f96051562be666",
-   "published_at": "2026-11-30T18:30:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e775e948d1025c781e971695ea3ea62c9c2e472d",
-   "title": "A 5090 has more transistors than existed on the planet in 1972",
-   "summary": [
-    "Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 207 # Comments: 85"
+    "Article URL: https://openai.com/index/people-must-remain-in-control-of-the-future/ Comments URL: https://news.ycombinator.com/item?id=50704063 Points: 252 # Comments: 395"
    ],
    "source": "Hacker News",
-   "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
    "image": null,
-   "published_at": "2026-11-30T18:28:15Z",
+   "published_at": "2026-11-30T18:49:06Z",
    "category": "tech",
    "related": []
   },
@@ -213,45 +504,6 @@
    "related": []
   },
   {
-   "id": "15d72e071d4d77ad619c6ab3a7611a6be8c9dfe3",
-   "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
-   "summary": [
-    "Article URL: https://twitter.com/andrewjscott/status/2127358922671497266 Comments URL: https://news.ycombinator.com/item?id=50703573 Points: 123 # Comments: 60"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-   "image": null,
-   "published_at": "2026-11-30T18:13:02Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "88174a0783cc8954dd93cfc32e91947e560a98b3",
-   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-   "summary": [
-    "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 124 # Comments: 88"
-   ],
-   "source": "Hacker News",
-   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-   "image": null,
-   "published_at": "2026-11-30T18:11:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "eb5ae951177aadc5ff8cfb516aca20db8a970709",
-   "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
-   "summary": [
-    "Article URL: https://github.com/maam00/fujikit Comments URL: https://news.ycombinator.com/item?id=50703504 Points: 31 # Comments: 5"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/maam00/fujikit",
-   "image": null,
-   "published_at": "2026-11-30T18:08:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "ab90b7aec958b9414fd29386711f4b19c7dc6e19",
    "title": "30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
    "summary": [
@@ -261,32 +513,6 @@
    "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50",
    "image": "https://i.guim.co.uk/img/media/7e258a5dd25684166d4013d80c7a52e2b6b4a475/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=78da4f3366d349c64ec892d3da81f9e5",
    "published_at": "2026-11-30T17:58:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fc9ab689f078db047c1dbf793a5c08f68ee0392a",
-   "title": "Compare AI models side by side in a spreadsheet format",
-   "summary": [
-    "Article URL: https://gentable.ai/ Comments URL: https://news.ycombinator.com/item?id=50703208 Points: 32 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://gentable.ai/",
-   "image": null,
-   "published_at": "2026-11-30T17:47:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c00d1fafa37fe730db992f9cdf0eb7f0bfec904e",
-   "title": "How we got RCE in ARTEX",
-   "summary": [
-    "Article URL: https://baldur.dk/blog/artex-go-hack-yourself/ Comments URL: https://news.ycombinator.com/item?id=50702913 Points: 61 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
-   "image": null,
-   "published_at": "2026-11-30T17:30:06Z",
    "category": "tech",
    "related": []
   },
@@ -317,19 +543,6 @@
    "related": []
   },
   {
-   "id": "1ce9d49b2793cc519d7d88204d518f3f43cf6e84",
-   "title": "A Visual Guide to Agent Harnesses",
-   "summary": [
-    "Article URL: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses Comments URL: https://news.ycombinator.com/item?id=50702171 Points: 73 # Comments: 8"
-   ],
-   "source": "Hacker News",
-   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-   "image": null,
-   "published_at": "2026-11-30T16:45:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "b9f86688f0e4ef3952b83caee0c37661951e6fbc",
    "title": "Google backtracks on controversial AI training policy",
    "summary": [
@@ -339,214 +552,6 @@
    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
    "image": null,
    "published_at": "2026-11-30T16:44:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "16cce5f2ac5b261cdb258ee39611c013bdd0350a",
-   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-   "summary": [
-    "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-   "image": null,
-   "published_at": "2026-11-30T16:15:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c50dc44b3fc6690ded6f88471478d2f22817811c",
-   "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
-   "summary": [
-    "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
-   "image": null,
-   "published_at": "2026-11-30T16:05:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0cfad3f0695b6c5a33c53e7dbda95d9e08d90d38",
-   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-   "summary": [
-    "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-   "image": null,
-   "published_at": "2026-11-30T15:59:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "59e808a64814b170a2269978ea11cb0d3e37c62f",
-   "title": "Most adults would rather quit social media than comply with digital ID age checks",
-   "summary": [
-    "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
-   "image": null,
-   "published_at": "2026-11-30T15:57:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "74bd35bb1a96fcd8b683c6f91b3a49d412a2c574",
-   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-   "summary": [
-    "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 108 # Comments: 47"
-   ],
-   "source": "Hacker News",
-   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-   "image": null,
-   "published_at": "2026-11-30T15:52:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "92f4c18d267362bdc68258a70e4642d35250aac8",
-   "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-   "summary": [
-    "He has ordered an urgent investigation into its cause, and a rapid cross-government review of all departments’ cyber defences."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-   "image": "https://i.guim.co.uk/img/media/2da8dd3b85b4530d4fe33ac139083b997b372cb5/283_0_1621_1297/master/1621.jpg?width=140&quality=85&auto=format&fit=max&s=d93d3d6c0956d411da2923e6cd3c6746",
-   "published_at": "2026-11-30T15:45:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e8e8e75816ef408c1e21ae3197b23425c3016794",
-   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-   "summary": [
-    "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-   "image": null,
-   "published_at": "2026-11-30T15:45:19Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a034944dd9a6b9c7691fe221bdad33b7e57d9668",
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
-   "summary": [
-    "See also https://www.theguardian.com/technology/2026/nov/30/anthropic...https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50701252 Points: 321 # Comments: 443"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-   "image": null,
-   "published_at": "2026-11-30T15:41:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ed54879384b5728bac2837344ab8d910f0f7905d",
-   "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
-   "summary": [
-    "Article URL: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html Comments URL: https://news.ycombinator.com/item?id=50701050 Points: 203 # Comments: 127"
-   ],
-   "source": "Hacker News",
-   "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
-   "image": null,
-   "published_at": "2026-11-30T15:30:16Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0acbcace10d3e49193c5f60ce3023deb478cab16",
-   "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-   "summary": [
-    "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-   "image": null,
-   "published_at": "2026-11-30T15:30:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1a297b214e9b2b73b4562e989110418d6fc1f691",
-   "title": "The TV Mahjong Game: Straight and to the Point",
-   "summary": [
-    "Article URL: https://nicole.express/2026/girlfriend-mode-activated.html Comments URL: https://news.ycombinator.com/item?id=50700773 Points: 50 # Comments: 4"
-   ],
-   "source": "Hacker News",
-   "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
-   "image": null,
-   "published_at": "2026-11-30T15:06:39Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "272293a0d751cca700a35349794bd2c6984f3a22",
-   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-   "summary": [
-    "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-   "image": null,
-   "published_at": "2026-11-30T15:05:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a40c7b740ff7947c12b599232f832e2bbe682b60",
-   "title": "Benefits recipients warned about fraud risk amid DWP hack",
-   "summary": [
-    "Department tells welfare claimants to remain vigilant, with online benefits systems offline for a fourth dayTell us: have you been affected by the DWP hack?Millions of welfare claimants have been placed on alert for fraudsters after a major hack left the government’s online benefits systems partly out of action for a fourth day.The Department for Work and Pensions told claimants to “remain vigilant as scammers may try to take advantage” of the cyber-attack, and stressed that it would never ask for personal or financial information by text message or email."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack",
-   "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/390_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a9bf1d0b011f08ebfa9b7c84e8d99733",
-   "published_at": "2026-11-30T14:38:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c22a35ef9c87a7141789d4fe13fec66c87ff39f6",
-   "title": "This startup uses AI to predict building and bridge collapses from space",
-   "summary": [
-    "Caelus Space uses AI and satellite images to detect tiny structural shifts."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-   "image": null,
-   "published_at": "2026-11-30T14:23:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6d5adede3e0c0e65b75bf7c838da4a71641a9031",
-   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-   "summary": [
-    "The eight-month-old startup raised a $200 million Series A led by Coatue."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-   "image": null,
-   "published_at": "2026-11-30T14:11:43Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d1ca23aefecc9b2ca4c09be587763533716b34ed",
-   "title": "Google to roll out SMS verification to resolve automated account locks",
-   "summary": [
-    "Google said it is expanding SMS-based verification to resolve automated account suspensions."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
-   "image": null,
-   "published_at": "2026-11-30T14:07:49Z",
    "category": "tech",
    "related": []
   }
