@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T10:43:42.956027Z",
- "story_count": 14,
+ "generated_at": "2026-12-02T08:49:10.326086Z",
+ "story_count": 17,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,158 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "c1ca0c7875297a77229e86d399e5370e53de89cb",
+   "title": "National Trust launches 'radical' river restoration",
+   "summary": [
+    "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-02T08:29:02Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "1bbc6d66d5d3a5d61c23690e62d73cf5459317b1",
+   "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+   "summary": [
+    "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-02T02:37:27Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "a3455295e5e5f81d71d796ef2018027fdaa6bd98",
+   "title": "England's waste mountains are growing. Why are they so hard to stop?",
+   "summary": [
+    "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-02T01:19:35Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "0e3618b67b72123ec3b897d42734cd3048508d62",
+   "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+   "summary": [
+    "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-01T20:00:58Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "aabfb2778e38af6e3509c32e945f9c5158e706a9",
+   "title": "I was rescued by boat but heavy rain ruined my car",
+   "summary": [
+    "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-01T15:28:54Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "144d751fb6b75f124776339a8e9e674d968712e1",
+   "title": "A star exploded nearly 850 years ago but somehow survived",
+   "summary": [
+    "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181.",
+    "Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region.",
+    "A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+   "image": null,
+   "published_at": "2026-12-01T13:26:31Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "ec9194669bd690a3f42f77a4d659cae1c87ed7bf",
+   "title": "New drug burns fat even on a diet packed with fat and sugar",
+   "summary": [
+    "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat.",
+    "The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently.",
+    "The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+   "image": null,
+   "published_at": "2026-12-01T12:56:20Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "e44cd33d347d483c0b4e0786fd46c64af658734d",
+   "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+   "summary": [
+    "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength.",
+    "By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking.",
+    "The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+   "image": null,
+   "published_at": "2026-12-01T12:42:15Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "c42d48b8091c61f1087724a9115739ed6facb8e9",
+   "title": "Shoppers and staff rescued from flooded retail park",
+   "summary": [
+    "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-01T12:08:11Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "3d6e910bfd13a9e12d3e79a6eadcac140786007e",
+   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "summary": [
+    "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-01T11:19:10Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "84768a3e043f5fbe01dc97ed5f79c8306b1a9af0",
+   "title": "£1m appeal to address 'critical moment' for nature",
+   "summary": [
+    "Trust says \"a wilder Essex is a better place for all of us\" as it launches the Great Nature Appeal."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2kkm0rxyo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-01T10:56:40Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "76724fbb2f0bfb75a3a50966be51e3721134988f",
    "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
@@ -32,7 +181,7 @@
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-01T08:15:53Z",
+   "published_at": "2026-12-01T10:56:33Z",
    "category": "science",
    "related": []
   },
@@ -101,114 +250,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
    "image": null,
    "published_at": "2026-12-01T00:06:49Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "6dd50558eaa28b42f26ca8341ae8731093dfa306",
-   "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
-   "summary": [
-    "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-11-30T19:38:01Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "74660c33b3c2c2630b3d57865d29f7ac94ecbb86",
-   "title": "This bullet-stopping metal foam could make cars dramatically safer",
-   "summary": [
-    "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs.",
-    "The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-   "image": null,
-   "published_at": "2026-11-30T12:45:40Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "b59f535d2996a4f7ba88516d96c187a04b831888",
-   "title": "600 years of collective happiness research points to one surprisingly simple secret",
-   "summary": [
-    "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life.",
-    "Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-   "image": null,
-   "published_at": "2026-11-30T12:25:06Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "284db460590e33c6cdb25c3b0f651adddc102964",
-   "title": "'Artificial light threatens bat populations'",
-   "summary": [
-    "A new study finds 251 genes are more active in bats exposed to lighting, including stress triggers."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-11-30T06:28:01Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "9d6b925bee56721ac4cc7c57ad46e63a6d4321c1",
-   "title": "Scientist, 100, protects rare plant 70 years on",
-   "summary": [
-    "Teams are working to survey and conserve rare species of Lady's mantle in Teesdale and Weardale."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-11-30T06:09:29Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "66740861c05cca0ee6e6a67479a0eaac339874ba",
-   "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-   "summary": [
-    "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen.",
-    "The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-   "image": null,
-   "published_at": "2026-11-30T02:03:01Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "44e152cf5171a07837c34f9c18e0f8344eb166b2",
-   "title": "Flights delayed across US on one of busiest travel days of the year",
-   "summary": [
-    "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-11-30T01:28:40Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "e96a2bd9c40612978de6288ad7d865e3409328f2",
-   "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
-   "summary": [
-    "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia.",
-    "Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-   "image": null,
-   "published_at": "2026-11-30T01:02:24Z",
    "category": "science",
    "related": []
   }

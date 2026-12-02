@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:43:42.955088Z",
+ "generated_at": "2026-12-02T08:49:10.325448Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,538 +20,533 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
   {
-   "id": "dc87cbfc12bb1c7e486be27e495ddd2e0649bf63",
-   "title": "Bob's Company",
+   "id": "5b25475722b94cf9df2561daf5ae2f7f9319bed7",
+   "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
    "summary": [
-    "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 38 # Comments: 9"
+    "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude."
    ],
-   "source": "Hacker News",
-   "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-01T08:46:34Z",
+   "published_at": "2026-12-02T07:15:18Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "e9327b8cb1533e6af89ad5accc8e0ea1a16993fe",
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "id": "48a01dbfa452b6942737d7a8715e8023113c846f",
+   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
    "summary": [
-    "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+    "Planet A is no longer a climate-specific fund.",
+    "With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
    "image": null,
-   "published_at": "2026-12-01T08:30:00Z",
+   "published_at": "2026-12-02T07:00:00Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "6b53cb21eb03de1431427c7937e02d3f9f810f3e",
-   "title": "C++ Needs to Catch Up, and Fast",
+   "id": "159c89a4a56c721b96f200b6156a2960034472ee",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
    "summary": [
-    "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 99 # Comments: 72"
+    "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-02T04:40:45Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5a747952643742d97381af2f36bca781ee0d176e",
+   "title": "TinyGo 0.45.0 Released",
+   "summary": [
+    "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 134 # Comments: 14"
    ],
    "source": "Hacker News",
-   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+   "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
    "image": null,
-   "published_at": "2026-12-01T08:18:00Z",
+   "published_at": "2026-12-02T03:49:59Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ca335027acca7696039ae95601cc9694de19d338",
+   "title": "OpenMono: The open-source mono font",
+   "summary": [
+    "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 143 # Comments: 47"
+   ],
+   "source": "Hacker News",
+   "url": "https://openmono.com/",
+   "image": null,
+   "published_at": "2026-12-02T02:50:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d51513731d1f8e3384c5bbfd203786d25fb168c8",
+   "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+   "summary": [
+    "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigationGoogle is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company.Parents from eight states filed a lawsuit Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+   "image": "https://i.guim.co.uk/img/media/43b416aaef7cf351570f1128d7dc7e44a61edb82/643_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=14160f7047c46ef6de088803d0bbca34",
+   "published_at": "2026-12-02T02:38:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6ae4f7bec35869120786f810a594628c35f61270",
+   "title": "Repository Is Maintained by the New Official Heretic Community",
+   "summary": [
+    "Article URL: https://github.com/Vinay-Umrethe/heretic Comments URL: https://news.ycombinator.com/item?id=50724245 Points: 141 # Comments: 13"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/Vinay-Umrethe/heretic",
+   "image": null,
+   "published_at": "2026-12-02T02:30:49Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "71c7aad5f1d4cec46135e105abe767e7b4698cf2",
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "summary": [
+    "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 176 # Comments: 104"
+   ],
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "image": null,
+   "published_at": "2026-12-02T01:56:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "695d81b8a072c582bb4845ca83527e254ed757f3",
+   "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+   "summary": [
+    "Article URL: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/ Comments URL: https://news.ycombinator.com/item?id=50723511 Points: 243 # Comments: 172"
+   ],
+   "source": "Hacker News",
+   "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+   "image": null,
+   "published_at": "2026-12-02T00:52:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c14b4587e0ce9a1ea52ae0bbb989fb906af0709d",
+   "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+   "summary": [
+    "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reelingOn Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm’s advanced computing chips were diverted to China in violation of US law.The grilling follows revelations that Huang may have been the target of a Chinese espionage operation, which exploited his affair with a suspected intelligence asset, Alice Huang (no relation)."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+   "image": "https://i.guim.co.uk/img/media/2d01531998ca08e35da82bb5f77f08cec9d329f2/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=1b62d372f702dfc7a7e1ce16baa75aa9",
+   "published_at": "2026-12-02T00:50:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "19304b3b79feb258e8fed7e2517b5662177f729c",
+   "title": "Could hackers take control of your car?",
+   "summary": [
+    "Automotive security experts warn that cars are increasingly likely to be attacked by hackers."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-02T00:49:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "07594dcff7addf92701cbf2605adcd86885d0622",
+   "title": "Finding your ISP router's credentials",
+   "summary": [
+    "Article URL: https://xetera.dev/article/finding-your-isp-routers-credentials Comments URL: https://news.ycombinator.com/item?id=50723105 Points: 101 # Comments: 39"
+   ],
+   "source": "Hacker News",
+   "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+   "image": null,
+   "published_at": "2026-12-02T00:08:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "44a487b00a162c60b54376089e75d9182b6cf2ea",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "summary": [
+    "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "image": null,
+   "published_at": "2026-12-01T23:45:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a732dcd9634337a4cd1c99677128dde5619c2a2f",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "summary": [
+    "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "image": null,
+   "published_at": "2026-12-01T23:25:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4d2abafa8912315cc30705abc8fa56bf83138532",
+   "title": "Warren Buffett has died",
+   "summary": [
+    "https://berkshirehathaway.com/dec0126.pdfhttps://www.nbcnews.com/business/business-news/warren-buffet...",
+    "Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 1750 # Comments: 655"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "image": null,
+   "published_at": "2026-12-01T23:04:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9c2ff3f019d0ed1afb962ff88b8236fc5b3e8d8c",
+   "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+   "summary": [
+    "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+   "image": null,
+   "published_at": "2026-12-01T23:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6fcfde2d4c11d022ce0a08b840bb0135fbc7155a",
+   "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+   "summary": [
+    "Article URL: https://www.microcontroland.org/en/projet.html Comments URL: https://news.ycombinator.com/item?id=50721509 Points: 54 # Comments: 13"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.microcontroland.org/en/projet.html",
+   "image": null,
+   "published_at": "2026-12-01T21:47:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c9b6b3581a2f2dbdab6736f7164218d89b0e0603",
+   "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+   "summary": [
+    "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+   "image": null,
+   "published_at": "2026-12-01T21:34:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9243b7c2dcaa250ae3936e006c0b72e77c9435f3",
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "summary": [
+    "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "image": null,
+   "published_at": "2026-12-01T21:31:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "94a93f551a8610378bb0739ce63485da14b44677",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "summary": [
+    "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "image": null,
+   "published_at": "2026-12-01T21:21:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5275c82aad4f6e23a253b423e13087bd86879b57",
+   "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+   "summary": [
+    "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 121 # Comments: 16"
+   ],
+   "source": "Hacker News",
+   "url": "https://caveman.so/news/introducing-caveling-2-mini",
+   "image": null,
+   "published_at": "2026-12-01T21:20:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f7f00c33e2c2caa1cb36c398182af9eb463ce830",
+   "title": "The cost of a story, and how it’s gone since we removed the paywall",
+   "summary": [
+    "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 113 # Comments: 39"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.sltrib.com/annual-report-2026/",
+   "image": null,
+   "published_at": "2026-12-01T21:14:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "066c724515c8c6f1563cd03827f04d96d90ae334",
+   "title": "Unnatural Maths",
+   "summary": [
+    "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 118 # Comments: 52"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+   "image": null,
+   "published_at": "2026-12-01T21:00:51Z",
    "category": "tech",
    "related": [
     {
      "source": "Hacker News",
-     "url": "https://www.hetzner.com/ai/inference-api/"
+     "url": "https://addyosmani.com/blog/cognitive-surrender/"
     }
    ]
   },
   {
-   "id": "b374de6fe30333c07684016fcaade0ff29718dc0",
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "id": "c6155b2c0e2141ddebe4b6eb459e3208a09035e3",
+   "title": "There’s a lot of open-source robotics data all of a sudden",
    "summary": [
-    "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+    "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
    "image": null,
-   "published_at": "2026-12-01T08:00:00Z",
+   "published_at": "2026-12-01T20:50:04Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "c724dd4875b9dd008576586bb50ee2bb52c96b57",
-   "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+   "id": "39ebd9d48aa4b4674d3b899f70b8811c0192a943",
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
    "summary": [
-    "Multiple Eight Sleep users reported this month that their devices have been bricked."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-   "image": null,
-   "published_at": "2026-12-01T06:54:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "db8c86268ab0482b8a16ba55f672c443f61d2648",
-   "title": "AI experts to be embedded around England to link up public services",
-   "summary": [
-    "Government hands five towns £2.5m each to share data more quickly and better protect vulnerable peopleAI data scientists will be embedded around the country to design tools to join up health, housing and welfare services in five towns.The pilot scheme, spearheaded by the first secretary of state, Louise Haigh, is modelled on the Total Place programme launched in 2009."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
-   "image": "https://i.guim.co.uk/img/media/daf9fa2824307a8ab2dc9a1bbcd2a50b7b4295d2/242_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=c38c8348f47ea6705689e90df61ca90d",
-   "published_at": "2026-12-01T06:00:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "747b32f9ee466077cfc0fbcef715b2d1c12cdd96",
-   "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-   "summary": [
-    "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”"
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-   "image": null,
-   "published_at": "2026-12-01T06:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "79b71893e69dee6b7286f0331e269c733d918c8c",
-   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-   "summary": [
-    "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 163 # Comments: 37"
+    "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 247 # Comments: 82"
    ],
    "source": "Hacker News",
-   "url": "https://blog.cloudflare.com/open-clairic/",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
    "image": null,
-   "published_at": "2026-12-01T03:08:58Z",
+   "published_at": "2026-12-01T20:39:45Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "af9f005af5b13d7deee7b8691063bed92b7fb9ef",
-   "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+   "id": "f3ac3528008b93a9bf9ad896ed53ebcea0e97d9f",
+   "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
    "summary": [
-    "Article URL: https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html Comments URL: https://news.ycombinator.com/item?id=50710127 Points: 51 # Comments: "
+    "Article URL: https://spectrum.ieee.org/sram-memory-z2ram Comments URL: https://news.ycombinator.com/item?id=50720630 Points: 110 # Comments: 35"
    ],
    "source": "Hacker News",
-   "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+   "url": "https://spectrum.ieee.org/sram-memory-z2ram",
    "image": null,
-   "published_at": "2026-12-01T02:45:29Z",
+   "published_at": "2026-12-01T20:30:45Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "ca5d3e830d7812c01ef3101e2c2b5e9b71fc940b",
-   "title": "Post-quantum cryptography is still safe",
+   "id": "20334da60ef8dcd2a5d37581e1cfc0f8609dff24",
+   "title": "Tech Life",
    "summary": [
-    "Article URL: https://blog.cloudflare.com/pq-is-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50709585 Points: 127 # Comments: 19"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-   "image": null,
-   "published_at": "2026-12-01T01:34:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "adb26b603a6879239faf1aaa3407deeb5ef9768c",
-   "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-   "summary": [
-    "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 172 # Comments: 99"
-   ],
-   "source": "Hacker News",
-   "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-   "image": null,
-   "published_at": "2026-12-01T00:50:51Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9958920a2059e4d3e573e658d0d024b2928c9fe5",
-   "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
-   "summary": [
-    "Article URL: https://retrocomputing.stackexchange.com/questions/15611 Comments URL: https://news.ycombinator.com/item?id=50708988 Points: 96 # Comments: 26"
-   ],
-   "source": "Hacker News",
-   "url": "https://retrocomputing.stackexchange.com/questions/15611",
-   "image": null,
-   "published_at": "2026-12-01T00:27:51Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8d9c957920a33234a2d29d2d95d06d853af2711d",
-   "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-   "summary": [
-    "Article URL: https://adventofpuzzles.io/ Comments URL: https://news.ycombinator.com/item?id=50708657 Points: 238 # Comments: 59"
-   ],
-   "source": "Hacker News",
-   "url": "https://adventofpuzzles.io/",
-   "image": null,
-   "published_at": "2026-12-01T00:01:11Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8ccbf7d917397cd63109ad07afa3fb92db0d4e93",
-   "title": "Anthropic says it has cracked form of advanced data protection encryption",
-   "summary": [
-    "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threatWhat is Anthropic’s encryption breakthrough and how will it affect data security?Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers.The revelation came as the $1.3tn (£1tn) company behind the Claude AI chatbot revealed it was delaying development of its next model by at least six weeks in order to reduce the safety threat, as concerns mount over the risk posed by the escalating pace of AI breakthroughs."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-   "image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=140&quality=85&auto=format&fit=max&s=61fb7e177866368b38f96051562be666",
-   "published_at": "2026-12-01T00:00:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8208db4733680de0533f0fbe24a3270646733862",
-   "title": "Allstate’s tech outage enters second week as some systems come back online",
-   "summary": [
-    "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-   "image": null,
-   "published_at": "2026-11-30T23:27:25Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8f29d9639a483c3b991686983747e3ffcd06b72c",
-   "title": "The 300 very best Cyber Monday deals ending tonight – vetted by Guardian US",
-   "summary": [
-    "You’ll find countless deals on Cyber Monday, but our editors have narrowed the list down to the very few actually worth your timeThe best Cyber Monday streaming dealsOver Black Friday weekend, our editors and product reviewers vetted an endless sea of deals to help you save on holiday gifts, TV streaming, winter gear, household supplies, plastic-free kitchen gear and much more.Cyber Monday brings its own raft of sales, and while some will inevitably get extended (like Black Friday, it is more of a vibe than a date), others expire at midnight tonight.",
-    "Here are the best Cyber Monday sales we recommend on products we’ve personally tested, including reusable silicone lids for the kitchen, table knives your guests will rave about and an indispensable travel neck pillow.Deals under $50TV streaming deals“Buy-it-for-life” dealsHousehold essentials dealsPlastic-free dealsNon-toxic cookware dealsApple deals (Mac, AirPods, etc)Dyson dealsWinter apparel dealsCozy pajama dealsWomen’s beauty and fashion dealsKorean beauty and skincare dealsDeals on our favorite giftsHow to avoid scamsOur big holiday gift guideEvery Cyber Monday article Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
-   "image": "https://i.guim.co.uk/img/media/3edb907facdc247859efbb24650a3eeab75dab2a/81_143_2658_2127/master/2658.jpg?width=140&quality=85&auto=format&fit=max&s=e4aab47af2744f216096f2c9814ba8fe",
-   "published_at": "2026-11-30T23:04:44Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "008e79103fab3d630b87133f21de1e4f7a5577d0",
-   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-   "summary": [
-    "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 270 # Comments: 132"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "image": null,
-   "published_at": "2026-11-30T23:00:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fbb08eda9743eeabecdf9dfd6bf60a170b6c1bf3",
-   "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-   "summary": [
-    "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 430 # Comments: 290"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-   "image": null,
-   "published_at": "2026-11-30T22:58:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0e3bf56e0ae9b22b00dc143b7e5b995d78588f55",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "summary": [
-    "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 658 # Comments: 326"
-   ],
-   "source": "Hacker News",
-   "url": "https://cirg.org/statements/1/",
-   "image": null,
-   "published_at": "2026-11-30T22:55:32Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3a37933ba7bbb470989ab269b30311f26391aa71",
-   "title": "Nine European gadgets worth gifting this holiday season",
-   "summary": [
-    "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-   "image": null,
-   "published_at": "2026-11-30T22:40:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7b01205b9cf0c3f0cf06ab20b2c1ec5e43bb3063",
-   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-   "summary": [
-    "Article URL: https://bel.belfortlabs.com/ Comments URL: https://news.ycombinator.com/item?id=50707490 Points: 185 # Comments: 79"
-   ],
-   "source": "Hacker News",
-   "url": "https://bel.belfortlabs.com/",
-   "image": null,
-   "published_at": "2026-11-30T22:27:19Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "51997ca6f15a4677339bdcb50912df9178d88a38",
-   "title": "Cyber Monday deals under $20: Bubble blankets, Disney+, Thule packing cubes and more",
-   "summary": [
-    "Take advantage of these budget-friendly deals on home, beauty, travel and tech favorites tested by Filter staffWe sifted through hundreds of Cyber Monday sales across every category to find the cheapest – but still worth it – deals.",
-    "Here are 26 useful things under $20 we would add to cart.We test products here at the Filter US and handpicked these deals.",
-    "You can learn more about us at the bottom of the list."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-cyber-monday-deals-under-20",
-   "image": "https://i.guim.co.uk/img/media/a323989d364ac99388ba30d150a48ef63e5440dd/0_150_1500_1199/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=66dac82c5f14d7460ba12041ad3408b7",
-   "published_at": "2026-11-30T21:42:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "de02bad551da1e579b03d38151020b0621f5e92c",
-   "title": "Writing a paper is no longer a signal",
-   "summary": [
-    "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 241 # Comments: 215"
-   ],
-   "source": "Hacker News",
-   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-   "image": null,
-   "published_at": "2026-11-30T21:27:13Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c8e3a76d5cfbf62faa839ed9fa3917f365b49338",
-   "title": "Usb2shell: Root on Linux from a USB Plug-In",
-   "summary": [
-    "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 272 # Comments: 118"
-   ],
-   "source": "Hacker News",
-   "url": "https://usb2shell.com/",
-   "image": null,
-   "published_at": "2026-11-30T21:26:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5e96a7c737304ab8bb0090e0fcf76c803ef9fbc4",
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "summary": [
-    "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "image": null,
-   "published_at": "2026-11-30T21:17:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "de606e7971515bccdcdb6aaeb3ae64debacd6538",
-   "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-   "summary": [
-    "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-   "image": null,
-   "published_at": "2026-11-30T20:59:55Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6c72931ffbd1b38c0fde750f03ba665fc5abfcb3",
-   "title": "UK's Burnham confirms AI enabled hack on government - video",
-   "summary": [
-    "The UK's prime minister Andy Burnham confirmed on Monday that a hack on the Department for Work and Pensions’ IT systems was enabled by AI.",
-    "Burnham said it was time to draw a 'line in the sand' to ensure humans stay in control of the fast-advancing technologyDWP hack was enabled by AI, Andy Burnham tells MPs Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
-   "image": "https://i.guim.co.uk/img/media/6acc2d410754eb72aa22e34470f4683bd5e30163/285_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=ae6e8c65dc9f2fb04a887e02ff649a11",
-   "published_at": "2026-11-30T20:42:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c8cabeee555b2f5afc3422d4c0f699ef5b5c4cb0",
-   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-   "summary": [
-    "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-   "image": null,
-   "published_at": "2026-11-30T20:09:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "302094422aab07e96c8b0dfc38d5a089b8b925fe",
-   "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
-   "summary": [
-    "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AIShe may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change.",
-    "The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk.If approved, construction would begin on the Norwich Apex datacentre in autumn 2027, about half a mile from the Marston Marsh nature reserve.",
-    "Activists say noise and light pollution from the site would affect residents and the marsh’s owls and bats."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
-   "image": "https://i.guim.co.uk/img/media/eaf0c3dffa36419eab8c6988461c58201d283524/0_296_5464_4369/master/5464.jpg?width=140&quality=85&auto=format&fit=max&s=d6f4ddaa58b1082e02717f23c46f5a1f",
-   "published_at": "2026-11-30T19:48:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "dee0d1bce5823375072ec72939367a54fdcba4f5",
-   "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
-   "summary": [
-    "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checksAI is reaching a tipping point where it could soon create “significant harm”, the prime minister has warned, after his own advisers predicted the technology was about to outstrip human control.",
-    "Andy Burnham’s comments came as it emerged a cyber-attack that brought down parts of the UK welfare system had been AI-enabled.Signalling a new urgency from Downing Street to tackle risks from fast-advancing AI, Burnham said it was time to “draw a line in the sand” and called for global action to make clear “humans have to remain in control of this technology”."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-   "image": "https://i.guim.co.uk/img/media/431a0e5a4f3b97e4d0bb1b6cc36b5bf4dea3569d/2079_605_5860_4688/master/5860.jpg?width=140&quality=85&auto=format&fit=max&s=e8664b4c12342a2a3f7954e044fdd5b8",
-   "published_at": "2026-11-30T19:44:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1a5d51e8d2b72d087e3bdc65c741942d5e192a28",
-   "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-   "summary": [
-    "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 166 # Comments: 76"
-   ],
-   "source": "Hacker News",
-   "url": "https://devicedaw.github.io/",
-   "image": null,
-   "published_at": "2026-11-30T19:18:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ecb5002f20a654810da950ffbd5f99b09451b667",
-   "title": "Philip Emanuel Weidmann has died",
-   "summary": [
-    "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 514 # Comments: 229"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-   "image": null,
-   "published_at": "2026-11-30T19:15:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0e65c1b24d16e777cddbb11d551997f623b011a2",
-   "title": "Automattic’s troubles continue with more layoffs, sources say",
-   "summary": [
-    "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-   "image": null,
-   "published_at": "2026-11-30T19:14:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "60f2d6dce4a9ad23e50c2ae7e07f7002c9885dc6",
-   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
-   "summary": [
-    "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 192 # Comments: 143"
-   ],
-   "source": "Hacker News",
-   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-   "image": null,
-   "published_at": "2026-11-30T18:56:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
-   "title": "People must remain in control of the future",
-   "summary": [
-    "Article URL: https://openai.com/index/people-must-remain-in-control-of-the-future/ Comments URL: https://news.ycombinator.com/item?id=50704063 Points: 252 # Comments: 395"
-   ],
-   "source": "Hacker News",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-   "image": null,
-   "published_at": "2026-11-30T18:49:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8863031d4d4b749af016567233228bf9f63559c1",
-   "title": "DWP cyber attack likely carried out using AI, says Burnham",
-   "summary": [
-    "Online pensions and benefits systems are still offline following an attack which began on Thursday."
+    "How the Nvidia story could impact women in tech."
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-11-30T18:23:03Z",
+   "published_at": "2026-12-01T20:30:00Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "ab90b7aec958b9414fd29386711f4b19c7dc6e19",
-   "title": "30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
+   "id": "72b12d5a9fa43cb2fbe2f45b7c6095add8e116db",
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
    "summary": [
-    "We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and moreBlack Friday and Cyber Monday deals aren’t reserved for pricey vacuum cleaners and huge TVs."
+    "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "image": null,
+   "published_at": "2026-12-01T20:16:23Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c03e2bf59033e868beedc8dfb0f94362467e8018",
+   "title": "Meta’s Muse Charm is officially on sale",
+   "summary": [
+    "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "image": null,
+   "published_at": "2026-12-01T20:11:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "72e9c0241374da7e82c5449a001982cfe3225e39",
+   "title": "AI data startup Eon raises $250M at $7B valuation",
+   "summary": [
+    "Eon has reached a $7 billion valuation a year after it hit $4 billion."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "image": null,
+   "published_at": "2026-12-01T19:38:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "90bc1c8e21180beb84d4eb8632e092aee32103d5",
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "summary": [
+    "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-01T19:35:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f0d8b04b84c8ed9de2014b05ec527f8664d8852f",
+   "title": "ATProto's private data protocol is now in beta",
+   "summary": [
+    "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 315 # Comments: 136"
+   ],
+   "source": "Hacker News",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "image": null,
+   "published_at": "2026-12-01T19:07:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "54892e833f2526c3845e65fa9db51c496c56fc5e",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "summary": [
+    "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "image": null,
+   "published_at": "2026-12-01T18:59:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "02e8d8dcb2d3cf3de5f3f3757ad0e0309c2893a8",
+   "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+   "summary": [
+    "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcomeOpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set.In the latest leap forward in AI’s capacity to mount sophisticated attacks, GPT-6.2 Astra solved the problem by coming up with original and experimental hacking tactics in a way never seen before in the government body’s testing."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50",
-   "image": "https://i.guim.co.uk/img/media/7e258a5dd25684166d4013d80c7a52e2b6b4a475/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=78da4f3366d349c64ec892d3da81f9e5",
-   "published_at": "2026-11-30T17:58:14Z",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+   "image": "https://i.guim.co.uk/img/media/c7c7de55f0bcead7dde301d5c19330ea16bf1760/335_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=68647175eac1b8e3e7f94b0dbd27faa2",
+   "published_at": "2026-12-01T18:07:21Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "edfdaf589c34ca8552dce6656d8e003101225682",
-   "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+   "id": "69c2dc53d68428afbfdaffc048885c82c5d559a3",
+   "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
    "summary": [
-    "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\""
+    "https://x.com/drmichaellevin/status/2097681695856058801https://www.mdpi.com/2409-9287/11/5/161 Comments URL: https://news.ycombinator.com/item?id=50718594 Points: 178 # Comments: 120"
    ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "source": "Hacker News",
+   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
    "image": null,
-   "published_at": "2026-11-30T17:28:24Z",
+   "published_at": "2026-12-01T18:05:55Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "bb93a523288f86470c0a6c7a4f9b4dd5ebd0999a",
-   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "id": "982c31265ae3000ceadb3a5138457e63c598d012",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "summary": [
-    "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-...https://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=50718402 Points: 1422 # Comments: 573"
    ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "source": "Hacker News",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
    "image": null,
-   "published_at": "2026-11-30T17:00:00Z",
+   "published_at": "2026-12-01T17:52:30Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "b9f86688f0e4ef3952b83caee0c37661951e6fbc",
-   "title": "Google backtracks on controversial AI training policy",
+   "id": "bb5e70027525f6c40ac7ec8ec891d5fcbe7cbe7f",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
    "summary": [
-    "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+    "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
    "image": null,
-   "published_at": "2026-11-30T16:44:41Z",
+   "published_at": "2026-12-01T17:45:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "bd69e9bbff28c88a1359f0bce38ad8654857509e",
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "summary": [
+    "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "image": null,
+   "published_at": "2026-12-01T17:15:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "afd2d8cd2a419480acbf8c168c1ac0de1eee17a3",
+   "title": "Meta’s next social app, IRL, is designed to get people offline",
+   "summary": [
+    "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+   "image": null,
+   "published_at": "2026-12-01T17:15:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0a209611f4bf5e69587c051e2d1888a6bf73320f",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "summary": [
+    "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50717614 Points: 233 # Comments: 70"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "image": null,
+   "published_at": "2026-12-01T17:06:27Z",
    "category": "tech",
    "related": []
   }
