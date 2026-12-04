@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T07:47:24.680799Z",
- "story_count": 23,
+ "generated_at": "2026-12-04T16:53:34.250590Z",
+ "story_count": 26,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,61 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "07aa577d6b5ac7056a6ee8e5813f671536824013",
+   "title": "Dolphin sightings off west coast of Scotland reach record levels",
+   "summary": [
+    "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T11:56:19Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "f635dcb2173196daa2f899af66a77fa615963ecf",
+   "title": "'I can't go home', Nepal flood survivor recalls",
+   "summary": [
+    "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T11:37:49Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "e034079a6462b96166dbff9b1dbcf6ee08b5c3a6",
+   "title": "Dolphin sightings hit record levels off west coast of Scotland",
+   "summary": [
+    "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T11:36:23Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "0951e3ed50e4019cd0ae3a6c39c59496883f6313",
+   "title": "National Trust buys block of land on Jurassic Coast",
+   "summary": [
+    "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T09:58:48Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "81bc99e15c77e730f095a22d2b050bf53a52e666",
    "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
@@ -34,19 +86,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
    "image": null,
    "published_at": "2026-12-04T07:36:17Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "07aa577d6b5ac7056a6ee8e5813f671536824013",
-   "title": "Dolphin sightings off west coast of Scotland reach record levels",
-   "summary": [
-    "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-04T06:37:32Z",
    "category": "science",
    "related": []
   },
@@ -184,6 +223,19 @@
    "related": []
   },
   {
+   "id": "162ee843103729adeb75b5e01b9468d68de20436",
+   "title": "How is El Niño impacting global weather?",
+   "summary": [
+    "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-03T18:02:08Z",
+   "category": "science",
+   "related": []
+  },
+  {
    "id": "b02103568f48d9f07deba19277e5a1b416b61367",
    "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
    "summary": [
@@ -221,6 +273,19 @@
    "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
    "image": null,
    "published_at": "2026-12-03T14:58:39Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "89925426db8e9dd7c6828dcc68b5c1e96cd8abc2",
+   "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "summary": [
+    "Botswana is home to the world's largest elephant population, with more than 130,000 animals."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-03T13:56:25Z",
    "category": "science",
    "related": []
   },
@@ -265,6 +330,19 @@
    "related": []
   },
   {
+   "id": "26a7152fa0162ea9276fd662e2d9753c618d6a4a",
+   "title": "Record-breaking El Niño pushes global temperatures to new heights",
+   "summary": [
+    "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-03T09:49:12Z",
+   "category": "science",
+   "related": []
+  },
+  {
    "id": "fc025bb5857bc6069345bbdbfc7d7594613565a9",
    "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
    "summary": [
@@ -290,47 +368,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
    "image": null,
    "published_at": "2026-12-03T08:18:01Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "af02016af5bf5c797a8875e347837bfc15a4bbe4",
-   "title": "Major tree and hedgerow planting drive to begin",
-   "summary": [
-    "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-03T06:05:09Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "e80b631dad147365b671072090e027529f07797b",
-   "title": "Galileo may have built a remarkable telescope that history forgot",
-   "summary": [
-    "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei.",
-    "A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist.",
-    "If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-   "image": null,
-   "published_at": "2026-12-03T01:50:52Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "8f9cb19d6df8a75200a42c92b11bef04862bf2fd",
-   "title": "What video is real and what's fake from California storm?",
-   "summary": [
-    "As footage of the flooding in southern California spread online, misleading videos have also been shared."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-02T23:24:12Z",
    "category": "science",
    "related": []
   }
