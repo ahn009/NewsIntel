@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:20:56.277122Z",
+ "generated_at": "2026-12-04T07:47:24.680156Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,541 +24,529 @@
  },
  "stories": [
   {
-   "id": "032360e6100714ebe8f898b001320f70c520b193",
-   "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+   "id": "038094963f6a14dd18a99e181e5fe823ce88460b",
+   "title": "Bitcoin hits two-year low over AI encryption fears",
    "summary": [
-    "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x."
+    "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T07:45:17Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0b76e0d29b68a8db72b44dc21af9e663dd1da6f3",
+   "title": "Future of Software Is Open Source",
+   "summary": [
+    "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 8 # Comments: 3"
+   ],
+   "source": "Hacker News",
+   "url": "https://bexx.io/post/future-of-software-is-open-source/",
+   "image": null,
+   "published_at": "2026-12-04T06:34:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "summary": [
+    "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 117 # Comments: 65"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "image": null,
+   "published_at": "2026-12-04T05:16:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2a7b6cbaff9e5a84ebb81106c5aff15e21347706",
+   "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+   "summary": [
+    "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 69 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "image": null,
+   "published_at": "2026-12-04T04:17:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0f95fa92ee4c8daa4d20ab62da4481517ec029ed",
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "summary": [
+    "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 137 # Comments: 113"
+   ],
+   "source": "Hacker News",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "image": null,
+   "published_at": "2026-12-04T04:14:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d7c31a933606cbdfee2e991b9224c2903ecc6df5",
+   "title": "Qwen4-35B-A3B",
+   "summary": [
+    "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 563 # Comments: 125"
+   ],
+   "source": "Hacker News",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "image": null,
+   "published_at": "2026-12-04T02:12:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5b995cfacaac035a512ef7af115cd354d8fb3bee",
+   "title": "Am I a developer or just a good Googler? (2013)",
+   "summary": [
+    "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 48 # Comments: 20"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+   "image": null,
+   "published_at": "2026-12-04T01:49:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a36fc5c1d06d258ac97120773f8a409fcaae7974",
+   "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+   "summary": [
+    "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 32 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://ctlogs.dev/",
+   "image": null,
+   "published_at": "2026-12-04T01:05:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6adc200fb4c45f2aa8acd48e61b0d14b3ddd37dc",
+   "title": "I quit big tech to build with AI",
+   "summary": [
+    "Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 467 # Comments: 246"
+   ],
+   "source": "Hacker News",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "image": null,
+   "published_at": "2026-12-04T00:55:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b75540e1ccf4cfe61dd80dd72f5c57941a2c2815",
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "summary": [
+    "Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
    "image": null,
-   "published_at": "2026-12-03T11:00:00Z",
+   "published_at": "2026-12-04T00:38:56Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "ff1ca0412393f1fd4522be8d3d90fc52bb3da513",
-   "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+   "id": "98d7e4733e7608757f85b051ebebdadcb9e14550",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "summary": [
-    "Article URL: https://data.yappman.com/shelf-price-index/ Comments URL: https://news.ycombinator.com/item?id=50743564 Points: 10 # Comments: 2"
-   ],
-   "source": "Hacker News",
-   "url": "https://data.yappman.com/shelf-price-index/",
-   "image": null,
-   "published_at": "2026-12-03T10:23:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
-   "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-   "summary": [
-    "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveriesA coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading cybersecurity figure warning “do not ignore this”.The statement follows a notice from the US National Security Agency that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-   "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=140&quality=85&auto=format&fit=max&s=582bbb1304fe5a3d907514023dc0f8e6",
-   "published_at": "2026-12-03T09:59:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "862d7c8c51968527fbc915e188073ee6d92d224d",
-   "title": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
-   "summary": [
-    "PC, PlayStation 5, Nintendo Switch/Switch 2, Xbox; UbisoftMusical levels remain the highlight of this platforming classic, but a fizzing visual revamp has made it worse rather than betterAbsent limbs aside, there’s not really much remarkable about Rayman.",
-    "But then you could say the same about Mario, and he’s certainly done all right for himself.The secret of these games, you see, is that the hero doesn’t need to be remarkable, as long as the levels they’re running and jumping through are.",
-    "And that’s precisely why 2013’s Rayman Legends is so fondly remembered that it’s receiving this remake."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/03/rayman-legends-retold-review",
-   "image": "https://i.guim.co.uk/img/media/81a3a5d8a012c9a6ae860d24dfb9ed30a5f71148/0_19_1169_935/master/1169.jpg?width=140&quality=85&auto=format&fit=max&s=a79ec5df105f7c9edf87f90fa8d3d4d5",
-   "published_at": "2026-12-03T09:36:43Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e095c6061f0d71ca6e1044ad8f08dcddf5376666",
-   "title": "Anatomy of an AI Kill Chain",
-   "summary": [
-    "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 148 # Comments: 78"
-   ],
-   "source": "Hacker News",
-   "url": "https://ai-killchain.airwars.org",
-   "image": null,
-   "published_at": "2026-12-03T08:18:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "177f26801583e7d2fb51800004a1bcbe0a79eba8",
-   "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-   "summary": [
-    "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main Comments URL: https://news.ycombinator.com/item?id=50742379 Points: 48 # Comments: 11"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-   "image": null,
-   "published_at": "2026-12-03T08:07:51Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9f5ee5b4afebb437c559c3950cc246679f286abe",
-   "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-   "summary": [
-    "Article URL: https://jiga.io/about-us/ Comments URL: https://news.ycombinator.com/item?id=50741799 Points: 0 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://jiga.io/about-us/",
-   "image": null,
-   "published_at": "2026-12-03T07:00:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "91f20b5041d4ab06b9a812114764ec75d5941e04",
-   "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-   "summary": [
-    "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors."
+    "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
    "image": null,
-   "published_at": "2026-12-03T05:00:00Z",
+   "published_at": "2026-12-04T00:35:52Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "f82864680c16b82f8a685872f4f04c55abb6c799",
-   "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+   "id": "239e368d3a3ea9d45633c863ba530949cbf2e6d1",
+   "title": "The post-quantum right answers for December 2026",
    "summary": [
-    "I wanted somewhere to push my own Docker images and pull them from my other hosts.",
-    "The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems.Registreasy sits in the middle.",
-    "Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them."
+    "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 31 # Comments: 12"
    ],
    "source": "Hacker News",
-   "url": "https://github.com/dellarb/registreasy",
+   "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
    "image": null,
-   "published_at": "2026-12-03T04:53:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "97eeb16efc6f3bb58aa1dd101b9045238002c017",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "summary": [
-    "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 358 # Comments: 325"
-   ],
-   "source": "Hacker News",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "image": null,
-   "published_at": "2026-12-03T03:58:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "69a7a6e56b2521262008d1d285db8c7b99cb10f4",
-   "title": "Agent harnesses need their eBPF",
-   "summary": [
-    "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 174 # Comments: 38"
-   ],
-   "source": "Hacker News",
-   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-   "image": null,
-   "published_at": "2026-12-03T03:55:54Z",
+   "published_at": "2026-12-04T00:33:40Z",
    "category": "tech",
    "related": [
     {
      "source": "Hacker News",
-     "url": "https://github.com/laravel/go"
+     "url": "https://tailscale.com/blog/pqc-key-exchange"
     }
    ]
   },
   {
-   "id": "a2bbe835331410057b1d40d8c4089c1145b85aa2",
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "id": "00183b004892f2d6ce322011cf0640e6d9087769",
+   "title": "Personal Finance in Claude",
    "summary": [
-    "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "image": null,
-   "published_at": "2026-12-03T02:10:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3008f3fd479d24e23a5a7f000be274a83170920d",
-   "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-   "summary": [
-    "AI has swooped into the legal industry in a major way.",
-    "And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-   "image": null,
-   "published_at": "2026-12-03T01:44:59Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7440bfe5d854928f47e6e01430fe51991431036b",
-   "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
-   "summary": [
-    "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlierUS lawmakers said Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier.",
-    "Teter appeared in a closed-door hearing about how Nvidia’s coveted ⁠AI chips ended up in China.Brian Mast, a Republican congressman from Florida and chair of the House foreign affairs committee, told reporters that after hearing about nine hours of Teter’s testimony, the Nvidia lawyer “absolutely” contradicted Huang."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
-   "image": "https://i.guim.co.uk/img/media/f13d0d683105629c255ca0574b4a62a168076efa/247_0_2893_2314/master/2893.jpg?width=140&quality=85&auto=format&fit=max&s=e51a6466726d2cad8677ff618dfa5822",
-   "published_at": "2026-12-03T01:38:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f50677f2004a93321f7c4f9a3e20486d1d49b2ad",
-   "title": "Why the NSA Wants You to Hurry",
-   "summary": [
-    "Article URL: https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/ Comments URL: https://news.ycombinator.com/item?id=50739205 Points: 87 # Comments: 45"
+    "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 149 # Comments: 141"
    ],
    "source": "Hacker News",
-   "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
    "image": null,
-   "published_at": "2026-12-03T01:07:42Z",
+   "published_at": "2026-12-04T00:23:05Z",
    "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://words.filippo.io/nsa-advisory/"
-    }
-   ]
+   "related": []
   },
   {
-   "id": "115d1915b4cc7838d2b221825cff0f37dca43643",
-   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "id": "1b8197db36e8f7e9c3448ae4492fe2958917d3a0",
+   "title": "Why people see totally different social media comments",
    "summary": [
-    "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers."
+    "Why do Facebook and Instagram show different comments to different people and does it matter?"
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-03T00:52:38Z",
+   "published_at": "2026-12-04T00:14:54Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "9e5d52ca9cda174f23c851557dfda351371bfdaa",
-   "title": "'It used to be against my morals': The young defence entrepreneurs",
+   "id": "043c60839e6406792554dc378323af3d971045e7",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
    "summary": [
-    "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups."
+    "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "image": null,
+   "published_at": "2026-12-04T00:14:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "29f934f37c21b8629ff83d120fe26ee1671e34ab",
+   "title": "Inference startup Baseten raises $3B at $30B valuation",
+   "summary": [
+    "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "image": null,
+   "published_at": "2026-12-03T23:49:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1911f7b9c97fa98332c45a8e31cd5bacfbc05d62",
+   "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+   "summary": [
+    "https://www.reuters.com/world/china/us-senators-grill-nvidia...https://www.nytimes.com/2026/12/03/business/jensen-huang-sec..., https://archive.ph/6Yopp Comments URL: https://news.ycombinator.com/item?id=50753804 Points: 196 # Comments: 556"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "image": null,
+   "published_at": "2026-12-03T23:09:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "02c6c4826afc7265b7c8f19098f2cc59d40a7117",
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "summary": [
+    "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-03T00:08:05Z",
+   "published_at": "2026-12-03T22:51:27Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "f32519b096d9ce03fed498e41190e6ac01a31f6c",
-   "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+   "id": "37a7d48c893805936c8cf2c96cb2d6321e280113",
+   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
    "summary": [
-    "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup.",
-    "Still, the Duo is a huge seller, and continues to gain traction in the foldables market."
+    "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+   "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
    "image": null,
-   "published_at": "2026-12-02T22:44:41Z",
+   "published_at": "2026-12-03T22:46:02Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "dd80c3cc095fe5bc420f55c15eeedbefefbd7982",
-   "title": "Ministers announce CCTV camera trial in nurseries in England",
+   "id": "5b9ed455b4366a0d2ba0622f4d3bec4739b369a7",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
    "summary": [
-    "Exclusive: Pilot surveillance scheme comes as early years sector has been under scrutiny over child safetyMinisters have announced a trial of CCTV cameras in nurseries in England after a series of high-profile abuse scandals.The pilot will see video surveillance in up to 90 early years settings after an expert review found compelling evidence they made nurseries safer."
+    "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
    ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
-   "image": "https://i.guim.co.uk/img/media/b0f3ab1381a627d55ca6537846a1b841901a685f/444_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=278c0af694b25ddcca78a0119fc9c58d",
-   "published_at": "2026-12-02T22:30:33Z",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "image": null,
+   "published_at": "2026-12-03T22:22:38Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "3076e5ad9f6e2cfa25306703719ef555859fee14",
-   "title": "After a year of tinkering, my factory is finally running smoothly",
+   "id": "1c013a031df5fbab42ffd7849ee5617032b05360",
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
    "summary": [
-    "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 228 # Comments: 299"
+    "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+   "image": null,
+   "published_at": "2026-12-03T22:10:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d5015174cd7e8ad0d843af638d2e872e95b2d322",
+   "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+   "summary": [
+    "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+   "image": null,
+   "published_at": "2026-12-03T21:58:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b8496102640471a4477a04dde7c556a90ee75dad",
+   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+   "summary": [
+    "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation.",
+    "The company says its annualized revenue run rate is now pacing at $1.4 billion."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "image": null,
+   "published_at": "2026-12-03T21:43:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ffda7fc2e8f608e18ad9532c19e7fcfb2c90512e",
+   "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+   "summary": [
+    "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 281 # Comments: 203"
    ],
    "source": "Hacker News",
-   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
    "image": null,
-   "published_at": "2026-12-02T21:52:43Z",
+   "published_at": "2026-12-03T21:41:18Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "3c825d813a83bb5430e16914f9869a8c95d07ec7",
-   "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+   "id": "225bb71a6b4bd0817f6d717733e56f62d37b3268",
+   "title": "Honeypots that hack the hacking agent back",
    "summary": [
-    "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-   "image": null,
-   "published_at": "2026-12-02T21:42:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b0f013972fc88472be40df7ac7c5e7e621a4ccac",
-   "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-   "summary": [
-    "Teens can now hail Waymo robotaxis in eight cities total."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-   "image": null,
-   "published_at": "2026-12-02T21:41:32Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9773529febf108378928c3c41dbc0ad3bb65b24f",
-   "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
-   "summary": [
-    "It poses a threat to privacy rights in America.",
-    "It poses a threat to the emotional wellbeing of our children, who are increasingly addicted to screens.",
-    "And it poses a threat to the stability of our democracy and political institutions.But as enormously important as each of these issues is, there is a concern that is even greater."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-   "image": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27316e5672e78b69f6f0a535d7b53eb5",
-   "published_at": "2026-12-02T21:29:49Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "902bface952075fd5b3c16c7fa50956a6b714b09",
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "summary": [
-    "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 830 # Comments: 181"
+    "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 77 # Comments: 22"
    ],
    "source": "Hacker News",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "url": "https://github.com/NebuSec/ArtexPot",
    "image": null,
-   "published_at": "2026-12-02T21:26:00Z",
+   "published_at": "2026-12-03T21:20:34Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "af0c30c52bfe976ee229a4ae1f199d4a257076d7",
-   "title": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video",
+   "id": "68bf163bbab6a3dcc29fafb492c885a609c90879",
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
    "summary": [
-    "Independent senator from Vermont declares AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology’s rapid development Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
-   "image": "https://i.guim.co.uk/img/media/23fbda119465df1cf0bc4fe606cba4f62caf7dd7/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=286cdd5a3bb19275c245adb74c2d3fb1",
-   "published_at": "2026-12-02T21:12:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "784954e886a80e974297555dab5e51639266e14e",
-   "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-   "summary": [
-    "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-   "image": null,
-   "published_at": "2026-12-02T20:53:33Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "de332f513811920a86ee8d272c1b1aff10589330",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "summary": [
-    "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "image": null,
-   "published_at": "2026-12-02T20:46:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3e56c6b852497d381f3b1bbaea0b813abf22aa71",
-   "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-   "summary": [
-    "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 144 # Comments: 44"
+    "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 301 # Comments: 61"
    ],
    "source": "Hacker News",
-   "url": "https://guitarist.tools",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
    "image": null,
-   "published_at": "2026-12-02T20:40:38Z",
+   "published_at": "2026-12-03T20:30:54Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "de23576704ff34f866dfdb301764b8423b0bf33c",
-   "title": "Anthropic and OpenAI should release their secret internal models",
+   "id": "236ba297209e57f4cbd951c749809701f006f046",
+   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
    "summary": [
-    "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 754 # Comments: 487"
+    "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 155 # Comments: 55"
    ],
    "source": "Hacker News",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
    "image": null,
-   "published_at": "2026-12-02T20:28:54Z",
+   "published_at": "2026-12-03T20:15:19Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "e64caa3d20e18a874bf26a8869839ef122a801a4",
-   "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+   "id": "705fe42cbaad5c5589120e6505542dbc2b035725",
+   "title": "The most important indicator in AI hasn’t turned red yet",
    "summary": [
-    "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’Business Insider has announced plans to cut approximately 25% of its workforce, marking its third round of job cuts this year amid decreased site traffic and the rise of AI.In an internal memo to staff on Wednesday, CEO Christian Baesler said the publisher, which is owned by German media group Axel Springer, would be making significant organizational changes."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-   "image": "https://i.guim.co.uk/img/media/e4ed5a904818dc632ffad076819084c3ec7ed226/565_558_3780_3025/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=8004538ecdc4e5ee26c2e1c751b34049",
-   "published_at": "2026-12-02T20:01:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6968bc3d68487a2fedb8ddec04beb4d1387cd1e9",
-   "title": "Flock to lay off 28% of its staff",
-   "summary": [
-    "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce."
+    "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
    "image": null,
-   "published_at": "2026-12-02T19:39:10Z",
+   "published_at": "2026-12-03T19:59:55Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "007cdd337c0ddc264d88ef7ea1172e53b1ceef68",
-   "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
+   "id": "28ab320617eff310308b35269a3a9991fbe41516",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
    "summary": [
-    "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on developmentBernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday amid mounting fears over the potential effect of the technology’s rapid development.The independent senator – one of the country’s most prominent progressive leaders – called for a pause on advanced AI systems as the industry’s own leaders call for safeguards on development."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-   "image": "https://i.guim.co.uk/img/media/6d4bb22d83481e325aa37ab0909635e3cf785a82/0_229_3872_3097/master/3872.jpg?width=140&quality=85&auto=format&fit=max&s=7d71606bf8a7f063794fc11716a89d17",
-   "published_at": "2026-12-02T19:37:59Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "82621b6b317e970c828d83b9ec14bb5e971a15dc",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "summary": [
-    "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+    "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
    "image": null,
-   "published_at": "2026-12-02T19:29:16Z",
+   "published_at": "2026-12-03T19:52:11Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "fb3a8c3936699e9aafca73d19728de986ae64d42",
-   "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+   "id": "314b8350975a5071269116f25cbf60abb4a2eaf0",
+   "title": "YouTube TV’s base plan price is increasing by $7",
    "summary": [
-    "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience."
+    "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+   "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
    "image": null,
-   "published_at": "2026-12-02T19:10:51Z",
+   "published_at": "2026-12-03T19:10:41Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "91bb08c6b60153deef1c570e104a6a81cb2bed11",
-   "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+   "id": "34025731b26206a26a0d84cf0750d0b9726c7f92",
+   "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
    "summary": [
-    "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform."
+    "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+   "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
    "image": null,
-   "published_at": "2026-12-02T19:08:06Z",
+   "published_at": "2026-12-03T19:02:41Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "4b8bb2e5f3eeac3e93984ea1c231edbd4914c233",
-   "title": "Zig gets improved float parser/formatter",
+   "id": "60c4674200474152eac81772ea50f78efb12f8ed",
+   "title": "Flux 3.1 Image",
    "summary": [
-    "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 247 # Comments: 57"
+    "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 143 # Comments: 45"
    ],
    "source": "Hacker News",
-   "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "url": "https://bfl.ai/blog/flux-3-1",
    "image": null,
-   "published_at": "2026-12-02T18:42:21Z",
+   "published_at": "2026-12-03T18:30:20Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "d8bb7396cecc912ddfc93a25352db8252225521c",
-   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+   "id": "ba7eb5c9205ab67ade81235cb5b7952062f01fb0",
+   "title": "Google’s newest app is a collaborative game builder, Pillowfort",
    "summary": [
-    "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 236 # Comments: 101"
-   ],
-   "source": "Hacker News",
-   "url": "https://8e9f.github.io/amber_eye/",
-   "image": null,
-   "published_at": "2026-12-02T18:38:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "aa84a9b1d182658b231dfb1e39ff5350aef3d9c7",
-   "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
-   "summary": [
-    "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear."
+    "Pillowfort will be available to users aged 18 and above at launch."
    ],
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+   "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
    "image": null,
-   "published_at": "2026-12-02T18:35:45Z",
+   "published_at": "2026-12-03T18:00:00Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "8aac28745f51770ff913a7d6a02c436a868e517a",
-   "title": "AI adoption is an org design problem",
+   "id": "77cf8ae7b03d59e907d5ff4665301f3e9d8631b4",
+   "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
    "summary": [
-    "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 169 # Comments: 147"
+    "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too.",
+    "Turns out, they might be looking for someone else."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+   "image": null,
+   "published_at": "2026-12-03T17:40:44Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c3c4b3b0cd855f1f94a36ef54f15f0710c65fe7d",
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "summary": [
+    "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "image": null,
+   "published_at": "2026-12-03T17:36:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "72ac716349015cedf7dab9ec2ac2ccb34933b71e",
+   "title": "What is the threat to online security and how worried should we be?",
+   "summary": [
+    "The US government warns firms should upgrade their cyber-security in response to advances in technology."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-03T17:33:59Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
+   "title": "Prelude 9B open European model",
+   "summary": [
+    "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 866 # Comments: 219"
    ],
    "source": "Hacker News",
-   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
    "image": null,
-   "published_at": "2026-12-02T18:22:32Z",
+   "published_at": "2026-12-03T17:32:51Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "8a5daac1e673a7a1c56d391d0054a1eca32aad3f",
-   "title": "Smart glasses to be banned from UK parliament amid security concerns",
+   "id": "0ffe660b6edb7c4c400c6db4224775e53e81bde5",
+   "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
    "summary": [
-    "Restrictions will apply to any wearable devices capable of recording and will come into effect next weekSmart glasses and other wearable devices capable of recording will be banned at the UK parliament from next week amid security concerns over covert filming.The restrictions, which will come into effect on Monday, will also apply to camera-equipped pin badges and some headphones, although exceptions may be granted for certain medical, accessibility or disability needs."
+    "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device."
    ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
-   "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/249_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=9eddbc2a24ee8323684788bbfa727517",
-   "published_at": "2026-12-02T18:03:55Z",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+   "image": null,
+   "published_at": "2026-12-03T17:25:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "82167a400b8f508326a89c24d571fe2c371358ba",
+   "title": "Rex is now available to everyone",
+   "summary": [
+    "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 819 # Comments: 273"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "image": null,
+   "published_at": "2026-12-03T17:20:53Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "13c6b4408fa5a7a75a1ace189ac36c14c5c8cb1a",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "summary": [
+    "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "image": null,
+   "published_at": "2026-12-03T16:40:08Z",
    "category": "tech",
    "related": []
   }
