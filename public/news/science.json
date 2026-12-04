@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T16:53:34.250590Z",
- "story_count": 26,
+ "generated_at": "2026-12-04T23:49:25.531431Z",
+ "story_count": 27,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,92 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "059297f77e4eb50678e98f2a301abfbfd4fac56d",
+   "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+   "summary": [
+    "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions.",
+    "The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+   "image": null,
+   "published_at": "2026-12-04T23:09:11Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "baf74615294d23f1031d92917d34c6b4e6c2bf40",
+   "title": "One of the world’s largest insects is making an incredible comeback",
+   "summary": [
+    "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand.",
+    "Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "image": null,
+   "published_at": "2026-12-04T22:35:33Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "7ac549db07653141e5ebae6023ba021ad24a54ee",
+   "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+   "summary": [
+    "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia.",
+    "The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+   "image": null,
+   "published_at": "2026-12-04T18:28:02Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "6321bf4050c268e3cfad75673905ca636ea44883",
+   "title": "Scientists discover fish from the 1800s still swimming in an American river",
+   "summary": [
+    "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates.",
+    "Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+   "image": null,
+   "published_at": "2026-12-04T17:53:21Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "d0498e27c2f6274ae0e2c8c9ea3ffe1561571158",
+   "title": "Reform deputy calls for transparency after zoo award",
+   "summary": [
+    "He is calling for information on the grant approval process and a potential conflict of interest."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T17:37:23Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "e186c4d9e05bee08d9838a581f398d6247655882",
+   "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+   "summary": [
+    "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking.",
+    "The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+   "image": null,
+   "published_at": "2026-12-04T16:48:15Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "07aa577d6b5ac7056a6ee8e5813f671536824013",
    "title": "Dolphin sightings off west coast of Scotland reach record levels",
@@ -299,75 +382,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-03T12:07:15Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "36e37d8146878d7faf3e4b58eed0f3fae1e68852",
-   "title": "Meet the people working to save NI's coastline from climate change",
-   "summary": [
-    "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-03T11:26:27Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "6129c5d019542e93b0b88bae8597217183bf475e",
-   "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-   "summary": [
-    "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen.",
-    "The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-   "image": null,
-   "published_at": "2026-12-03T10:12:00Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "26a7152fa0162ea9276fd662e2d9753c618d6a4a",
-   "title": "Record-breaking El Niño pushes global temperatures to new heights",
-   "summary": [
-    "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-03T09:49:12Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "fc025bb5857bc6069345bbdbfc7d7594613565a9",
-   "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-   "summary": [
-    "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist.",
-    "The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion.",
-    "Its unexpected orbital arrangement challenges existing theories of stellar evolution."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-   "image": null,
-   "published_at": "2026-12-03T09:34:08Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "34e06c655db5e2d86035a0872071cc156cdde31e",
-   "title": "Lab-grown human embryo models have a surprising problem",
-   "summary": [
-    "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos.",
-    "The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest stages of human life."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-   "image": null,
-   "published_at": "2026-12-03T08:18:01Z",
    "category": "science",
    "related": []
   }

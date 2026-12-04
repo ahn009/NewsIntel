@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:53:34.249893Z",
+ "generated_at": "2026-12-04T23:49:25.530429Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,9 +20,337 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "7d5f5749e8da202c5de232ac7f265faaf89dbc7c",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "summary": [
+    "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 34 # Comments: 12"
+   ],
+   "source": "Hacker News",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "image": null,
+   "published_at": "2026-12-04T22:28:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cc8be51ea572c9aca866fdb8eeddcfce231ccdf2",
+   "title": "Yo is back to remind us of a time when the internet was fun",
+   "summary": [
+    "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+   "image": null,
+   "published_at": "2026-12-04T22:22:13Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "552772799c13914819d6f756b45dd1312fc488d4",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "summary": [
+    "TSMC is going to pour another $100 billion into its new Arizona chip factory."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "image": null,
+   "published_at": "2026-12-04T22:07:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ac1eb5aa46f1ad5caf6d098ed8c47d0b33f518a1",
+   "title": "Post-Quantum GitHub SSH",
+   "summary": [
+    "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 17 # Comments: 8"
+   ],
+   "source": "Hacker News",
+   "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+   "image": null,
+   "published_at": "2026-12-04T21:29:43Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "384b94efe2a984509ef65848335dec8149f242a5",
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "summary": [
+    "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 182 # Comments: 68"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "image": null,
+   "published_at": "2026-12-04T21:25:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "de80ce686baebf1672d5a1ad559b403ee9d2dc7b",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "summary": [
+    "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "image": null,
+   "published_at": "2026-12-04T21:02:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "674bdc360ecb7d20a57e59ef2ab5e4a3f8b28970",
+   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "summary": [
+    "For this tools I do not need expensive servers, everything works in my browser.",
+    "Some examples: background removal, subtitles for video, speech to text, video compression, converter.Files are not uploaded, everything stays on your device, the model downloads once and then it works offline.",
+    "I built this site for my own needs with the help of AI and I belive this site will help many other people too."
+   ],
+   "source": "Hacker News",
+   "url": "https://offlaneai.com/",
+   "image": null,
+   "published_at": "2026-12-04T20:58:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2a1a500dda5f1789f3d9d75032109edf34eb1892",
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "summary": [
+    "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "image": null,
+   "published_at": "2026-12-04T20:51:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1630ce80ae490fa7980b4b5976e65d47799b41a9",
+   "title": "Minimax M4 Benchmarks on Artificial Analysis",
+   "summary": [
+    "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 25 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://artificialanalysis.ai/models/minimax-m4",
+   "image": null,
+   "published_at": "2026-12-04T20:35:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1a7d0172129d17eb1a571ca79ca353fa7352e92b",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "summary": [
+    "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 89 # Comments: 31"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/needlestack/lest-c64",
+   "image": null,
+   "published_at": "2026-12-04T19:33:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ed911eca189b09555d4095ee27f120a85ee6b117",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "summary": [
+    "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 105 # Comments: 45"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "image": null,
+   "published_at": "2026-12-04T19:32:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7bbc121f86a62d421fe43c63f082e66b27648eb2",
+   "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+   "summary": [
+    "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 26 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+   "image": null,
+   "published_at": "2026-12-04T19:23:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7bbc7bca5d173b6556c1195f8ae4758dc34a7595",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "summary": [
+    "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "image": null,
+   "published_at": "2026-12-04T18:52:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a11aeff51c0b9951aa346bb27796e4a88f1a5300",
+   "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+   "summary": [
+    "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 107 # Comments: 19"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+   "image": null,
+   "published_at": "2026-12-04T18:28:08Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "80d22801f85a4ff45ef1191bf160e713edc020ad",
+   "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+   "summary": [
+    "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T18:26:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f297171d928cb065bef8f26d7aa175e8487dc09e",
+   "title": "Our next chapter: Thunderbird Technologies Corporation",
+   "summary": [
+    "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 144 # Comments: 84"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "image": null,
+   "published_at": "2026-12-04T18:12:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ad78ed51f500ce90d0f7bc6aa0413e8dda352c01",
+   "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+   "summary": [
+    "Minister has persuaded Andy Burnham to engage with how the technology can reshape governmentKanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks.As he made his way from Heathrow to the first in a series of constituency events across the country, the AI minister read a report from the UK’s AI Safety Institute (AISI) that made it clear the technology was developing far more quickly than expected."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+   "image": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e",
+   "published_at": "2026-12-04T18:12:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "977b13d55e777f24e5394d98e5deac3b7b438630",
+   "title": "Claude still falls for old jailbreak exploits",
+   "summary": [
+    "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 253 # Comments: 131"
+   ],
+   "source": "Hacker News",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "image": null,
+   "published_at": "2026-12-04T18:03:19Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1b5edfa0d41799c77fa3d01f3f2872d15eefe681",
+   "title": "Open Source Volumetric Capture",
+   "summary": [
+    "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 101 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://ritmps.github.io/chumps/",
+   "image": null,
+   "published_at": "2026-12-04T18:01:59Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a88472c7083bdf121333905bf09c83f747d3dfa3",
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "summary": [
+    "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...",
+    "Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 181 # Comments: 53"
+   ],
+   "source": "Hacker News",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "image": null,
+   "published_at": "2026-12-04T17:56:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0e5200deebf5b43d7c0ba32807d6d51de0d65162",
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "summary": [
+    "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 301 # Comments: 211"
+   ],
+   "source": "Hacker News",
+   "url": "https://blesswrong.com",
+   "image": null,
+   "published_at": "2026-12-04T17:48:54Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2ddac74fa20112fe32e697a3c5263c1327e967ea",
+   "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+   "summary": [
+    "Article URL: https://psycnet.apa.org/fulltext/2026-76741-001.html Comments URL: https://news.ycombinator.com/item?id=50763966 Points: 59 # Comments: 38"
+   ],
+   "source": "Hacker News",
+   "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+   "image": null,
+   "published_at": "2026-12-04T17:31:39Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "51bf7329a523af926dd453f7f5070d7516880984",
+   "title": "Icewind Dale",
+   "summary": [
+    "Article URL: https://www.filfre.net/2026/12/icewind-dale/ Comments URL: https://news.ycombinator.com/item?id=50763626 Points: 160 # Comments: 106"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.filfre.net/2026/12/icewind-dale/",
+   "image": null,
+   "published_at": "2026-12-04T17:08:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e1d8ee8439b6d34cad73d73d189af7eb3b02c447",
+   "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+   "summary": [
+    "Article URL: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve Comments URL: https://news.ycombinator.com/item?id=50763308 Points: 167 # Comments: 42"
+   ],
+   "source": "Hacker News",
+   "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+   "image": null,
+   "published_at": "2026-12-04T16:47:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d004d5b27e170bae0909befc824ea5d5b3aaa306",
+   "title": "The spectrum between coding and vibe coding",
+   "summary": [
+    "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 125 # Comments: 81"
+   ],
+   "source": "Hacker News",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "image": null,
+   "published_at": "2026-12-04T16:33:53Z",
+   "category": "tech",
+   "related": []
+  },
   {
    "id": "57c073f22b98b4cefb6175d73844964d9f829618",
    "title": "The holidays are here. Our 150 favorite holiday gifts",
@@ -39,54 +367,30 @@
    "related": []
   },
   {
+   "id": "13935a87102cd7639baa08e02b6608e84caf298c",
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "summary": [
+    "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live.",
+    "Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose.",
+    "Benchmarks and docs are at https://weavon.org."
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/weavon/weavon",
+   "image": null,
+   "published_at": "2026-12-04T16:03:19Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "28b623dd60bf5fbcbdf3eaf8b45f29674c18b7a2",
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "summary": [
-    "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 73 # Comments: 40"
+    "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 696 # Comments: 493"
    ],
    "source": "Hacker News",
    "url": "https://an.dywa.ng/ecc.html",
    "image": null,
    "published_at": "2026-12-04T16:00:11Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7dc5810cf054e0314ebe65c61c0ae243c2d7e784",
-   "title": "HN Jobs Trends",
-   "summary": [
-    "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 36 # Comments: 13"
-   ],
-   "source": "Hacker News",
-   "url": "https://hnjobs.mathieularose.com/",
-   "image": null,
-   "published_at": "2026-12-04T15:57:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5beb8af95e0cf64f7047ec39652b40f619cb06eb",
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "summary": [
-    "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 37 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://cleanyour.tv",
-   "image": null,
-   "published_at": "2026-12-04T15:44:29Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f5bb61af02060095f19a032660baf717d6bd1318",
-   "title": "Wax: A User-Friendly Syntax for WebAssembly",
-   "summary": [
-    "Article URL: https://tarides.com/blog/2026-11-26-wax/ Comments URL: https://news.ycombinator.com/item?id=50761885 Points: 50 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://tarides.com/blog/2026-11-26-wax/",
-   "image": null,
-   "published_at": "2026-12-04T15:12:21Z",
    "category": "tech",
    "related": []
   },
@@ -101,19 +405,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
    "image": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=140&quality=85&auto=format&fit=max&s=d6a0fe2a0e939af5507ecfedbcf072cc",
    "published_at": "2026-12-04T14:47:55Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ca0a7fe17e3064cd9c9b51bd3589e771e6af98b8",
-   "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-   "summary": [
-    "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 225 # Comments: 134"
-   ],
-   "source": "Hacker News",
-   "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-   "image": null,
-   "published_at": "2026-12-04T14:37:23Z",
    "category": "tech",
    "related": []
   },
@@ -144,55 +435,17 @@
    "related": []
   },
   {
-   "id": "f9fe623a4f1d300e21d5e51c9962c0c1ff3274ae",
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "id": "2b258c92e68304dadf51e01ff610ba1cba3ac2d3",
+   "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
    "summary": [
-    "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 336 # Comments: 159"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "image": null,
-   "published_at": "2026-12-04T13:35:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0a151bd7b887e23356be0d9686b5d5ee421e3f29",
-   "title": "Why Aren't We Working Less?",
-   "summary": [
-    "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/ Comments URL: https://news.ycombinator.com/item?id=50760374 Points: 249 # Comments: 349"
-   ],
-   "source": "Hacker News",
-   "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-   "image": null,
-   "published_at": "2026-12-04T13:21:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "80d22801f85a4ff45ef1191bf160e713edc020ad",
-   "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-   "summary": [
-    "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-04T13:17:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "16be707787b9f9a2d223f32b9c23f1be82763a31",
-   "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-   "summary": [
-    "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional actionThe six biggest moments from Jensen Huang’s grilling in CongressA committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday.",
-    "It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan."
+    "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking“Open different doors.",
+    "They used to be short, sometimes brutally so.",
+    "Sometimes I’d never get an answer at all."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-   "image": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=958183472531651579fb61d640698d87",
-   "published_at": "2026-12-04T13:15:27Z",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+   "image": "https://i.guim.co.uk/img/media/5c7de513e1be451948472c903b15c05a692c855a/1250_0_5622_4500/master/5622.jpg?width=140&quality=85&auto=format&fit=max&s=6f787b598836f5421b79b60d873d150e",
+   "published_at": "2026-12-04T14:00:56Z",
    "category": "tech",
    "related": []
   },
@@ -238,23 +491,10 @@
    "related": []
   },
   {
-   "id": "59cf45035cb30755c3faba63122c06846ba0388a",
-   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-   "summary": [
-    "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 289 # Comments: 93"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-   "image": null,
-   "published_at": "2026-12-04T12:37:52Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "4f5bd0c1e5526ea4f66b04b5bc387ff6cdb63ede",
    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
    "summary": [
-    "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPOBusiness live – latest updatesOpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks.The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal."
+    "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPOOpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks.The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal."
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
@@ -303,256 +543,15 @@
    "related": []
   },
   {
-   "id": "9804100d2542d70308c9057656ce1a6f4b4130e6",
-   "title": "An OS with no threads: The Actor Model",
-   "summary": [
-    "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 217 # Comments: 102"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "image": null,
-   "published_at": "2026-12-04T09:34:13Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "aee9a77e6c0c98ef22a6fa4c02d273da8972913e",
-   "title": "How I almost found the eMudhra d=4 Private Key",
-   "summary": [
-    "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 280 # Comments: 47"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-   "image": null,
-   "published_at": "2026-12-04T09:15:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "9f49eb815d720e495368139d01ad58256dfd9c7f",
    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
    "summary": [
-    "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up."
+    "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
    "image": null,
    "published_at": "2026-12-04T08:50:43Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f101464c38cda73fc0954c7934dd9f6e37b0e13d",
-   "title": "Avoiding embarrassment is getting expensive",
-   "summary": [
-    "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 318 # Comments: 201"
-   ],
-   "source": "Hacker News",
-   "url": "https://tornikeo.com/avoiding-embarrassment/",
-   "image": null,
-   "published_at": "2026-12-04T07:29:18Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "31294d3d1345b2a1f49b2be3988933bb5346dbac",
-   "title": "Intellectual Debt After Generative AI",
-   "summary": [
-    "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 318 # Comments: 266"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "image": null,
-   "published_at": "2026-12-04T07:24:44Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.gotpqc.com"
-    }
-   ]
-  },
-  {
-   "id": "968c691917a982bda566a707912faa194fabdcff",
-   "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-   "summary": [
-    "New datacentres are projected to use 153 terawatt hours (TWh) of electricity every year if developers realise all announced plans."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-   "image": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=140&quality=85&auto=format&fit=max&s=522302f51ca9e5069f1720088ad69ce0",
-   "published_at": "2026-12-04T07:00:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1b3e322726c4bc12390447d5679af7bd9b2b4d53",
-   "title": "Trump seems more than willing to hand control to the Huang gang",
-   "summary": [
-    "But perhaps the most frightening is that the administration has deemed Nvidia indispensable for the development of artificial intelligence in the United States.",
-    "Huang is essential because his web of personal relationships anchors the entire AI ecosystem.Eduardo Porter is a journalist focused on economics and politics.",
-    "He writes the newsletter Being There on Substack Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-   "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=140&quality=85&auto=format&fit=max&s=afab7a805ce8671e9f7c2bf8858fb64b",
-   "published_at": "2026-12-04T07:00:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0b76e0d29b68a8db72b44dc21af9e663dd1da6f3",
-   "title": "Future of Software Is Open Source",
-   "summary": [
-    "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 187 # Comments: 147"
-   ],
-   "source": "Hacker News",
-   "url": "https://bexx.io/post/future-of-software-is-open-source/",
-   "image": null,
-   "published_at": "2026-12-04T06:34:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
-   "title": "Keeping HTTPS Connections Safe in Chrome",
-   "summary": [
-    "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 427 # Comments: 230"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-   "image": null,
-   "published_at": "2026-12-04T05:16:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "60fd698706f79c4bf3f2c5730f96ab69f1edb1e8",
-   "title": "Plain Text Accounting",
-   "summary": [
-    "Article URL: https://plaintextaccounting.org/ Comments URL: https://news.ycombinator.com/item?id=50756452 Points: 130 # Comments: 51"
-   ],
-   "source": "Hacker News",
-   "url": "https://plaintextaccounting.org/",
-   "image": null,
-   "published_at": "2026-12-04T04:29:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2a7b6cbaff9e5a84ebb81106c5aff15e21347706",
-   "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-   "summary": [
-    "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 135 # Comments: 6"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-   "image": null,
-   "published_at": "2026-12-04T04:17:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d7c31a933606cbdfee2e991b9224c2903ecc6df5",
-   "title": "Qwen4-35B-A3B",
-   "summary": [
-    "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 889 # Comments: 217"
-   ],
-   "source": "Hacker News",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "image": null,
-   "published_at": "2026-12-04T02:12:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5b995cfacaac035a512ef7af115cd354d8fb3bee",
-   "title": "Am I a developer or just a good Googler? (2013)",
-   "summary": [
-    "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 150 # Comments: 78"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-   "image": null,
-   "published_at": "2026-12-04T01:49:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b75540e1ccf4cfe61dd80dd72f5c57941a2c2815",
-   "title": "T. Rowe Price raises $880M for late-stage startups",
-   "summary": [
-    "Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-   "image": null,
-   "published_at": "2026-12-04T00:38:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "98d7e4733e7608757f85b051ebebdadcb9e14550",
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "summary": [
-    "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "image": null,
-   "published_at": "2026-12-04T00:35:52Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1b8197db36e8f7e9c3448ae4492fe2958917d3a0",
-   "title": "Why people see totally different social media comments",
-   "summary": [
-    "Why do Facebook and Instagram show different comments to different people and does it matter?"
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-04T00:14:54Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "043c60839e6406792554dc378323af3d971045e7",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "summary": [
-    "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "image": null,
-   "published_at": "2026-12-04T00:14:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "29f934f37c21b8629ff83d120fe26ee1671e34ab",
-   "title": "Inference startup Baseten raises $3B at $30B valuation",
-   "summary": [
-    "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-   "image": null,
-   "published_at": "2026-12-03T23:49:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7cb6d9ceaf4f5e5233dfe0a72c93fe3632640bfe",
-   "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
-   "summary": [
-    "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaireUS politics – follow liveTop Democrats warned that Thursday’s high-profile grilling of Jensen Huang was “just the start” for the Nvidia CEO as they prepare to take control of the US Congress.Chuck Schumer, who will soon be the next Senate majority leader, said Huang’s testimony before the Senate banking committee “only further makes clear he cannot be trusted to tell the truth”."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
-   "image": "https://i.guim.co.uk/img/media/8e9fa1f0bf67779f96c968b73e4bf2b7d76843bc/355_0_3289_2631/master/3289.jpg?width=140&quality=85&auto=format&fit=max&s=63eb0217547e531385940f8f912833e1",
-   "published_at": "2026-12-03T22:58:59Z",
    "category": "tech",
    "related": []
   }

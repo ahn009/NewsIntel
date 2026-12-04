@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T16:53:34.250324Z",
- "story_count": 17,
+ "generated_at": "2026-12-04T23:49:25.531044Z",
+ "story_count": 21,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,74 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "5288bbbaa8eaf411c2b7759da80495cf2b01165a",
+   "title": "Chancellor confirms £1.2bn miners' pension cash move",
+   "summary": [
+    "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\"."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T20:51:29Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "5e8c51685f0c9a004daa2dea7acac1a0461eaf16",
+   "title": "State pension and child maintenance sites back online after cyber-attack",
+   "summary": [
+    "Millions were affected by services being pulled offline, with officials slowly restoring systems."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T19:29:18Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "b85263062d1887283c0a2947bb80b90a89924761",
+   "title": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
+   "summary": [
+    "The regulator alleges that Freedom and Turlov, its founder and CEO, misled investors for years about the Kazakhstan-based company’s overseas brokerage business and concealed a liability that grew to nearly $4bn in shares owed to customers."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding",
+   "image": "https://i.guim.co.uk/img/media/3ec4e1d25ad55e233ba6ea4cb4539c62c8059c59/434_0_3867_3094/master/3867.jpg?width=140&quality=85&auto=format&fit=max&s=6c8cee3fa23b7f5cea89a66fb071c109",
+   "published_at": "2026-12-04T18:34:33Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "4f4f70d53d09f309fccaf109d0e2977384f32160",
+   "title": "Race to find new home for town centre post office",
+   "summary": [
+    "Post Office says it may take six months to replace a branch within TG Jones, which is due to close."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-04T18:04:45Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "04b2e82b4f319f52c451b517c80ea638a1873a19",
+   "title": "Cable channel MS Now reaches last-minute labor deal, avoiding potential strike",
+   "summary": [
+    "Zohran Mamdani had joined with network’s biggest stars in pushing Versant Media management to come to agreementThe union representing about 300 writers, producers, bookers and other editorial staffers at the cable network MS Now reached a labor agreement with management late on Thursday night, narrowly avoiding a potential employee action.The contract had been scheduled to expire at the end of the day on Thursday, and nearly 85% of members had authorized a potential strike."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani",
+   "image": "https://i.guim.co.uk/img/media/9a4597406602d1ac2348669ea203fe6718bb30aa/620_943_3301_2641/master/3301.jpg?width=140&quality=85&auto=format&fit=max&s=c04fcc8a4a881acc8f0eabc73c37d6f2",
+   "published_at": "2026-12-04T15:37:27Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "f6049b5d11b364f8dc6af905606ecbc43d23633f",
    "title": "How much ££ on a Secret Santa present?",
@@ -33,6 +98,19 @@
    "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-04T15:31:24Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "cc2a53070d20d9efe5dc3eace7cb72fc4c9088f1",
+   "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+   "summary": [
+    "September employment came down to 3,000 new jobs from 60,000, and October saw 144,000 new jobs, down from 165,000."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+   "image": "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=1c934ee1f85f57af9bc48c16bb7a90ca",
+   "published_at": "2026-12-04T13:41:07Z",
    "category": "business",
    "related": []
   },
@@ -112,6 +190,19 @@
    "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-04T06:26:00Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "4889cba095e2f802fa35599f9257821bad80ce65",
+   "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
+   "summary": [
+    "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and USIt’s named after an Irish word for a small rural road."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
+   "image": "https://i.guim.co.uk/img/media/b259e67cb560e2229983a29e1b3058796d6827cd/170_0_5032_4028/master/5032.jpg?width=140&quality=85&auto=format&fit=max&s=fa3e68e31319363c7653afc46add2239",
+   "published_at": "2026-12-04T05:00:37Z",
    "category": "business",
    "related": []
   },
@@ -203,47 +294,6 @@
    "url": "https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men",
    "image": "https://i.guim.co.uk/img/media/ef2129752d74bb81e325e05ba13bce0d5ed917bb/865_0_4628_3703/master/4628.jpg?width=140&quality=85&auto=format&fit=max&s=c9b75d7f45553931d8045d4c9a307f5e",
    "published_at": "2026-12-03T12:00:49Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "432221741f444f9f154ba904d9ff60c40ab0a078",
-   "title": "Make Europe great again: how the rising far right wants to emulate America",
-   "summary": [
-    "Europe, it seems, is poised to be swept by the far right.",
-    "And the standard-bearers for a bruised Maga United States are enjoying their schadenfreude: the Europeans had it coming.In Spain and across Europe, hostility towards immigrants and the aspiration to ethnic purity is fuelling the far right’s gains.",
-    "The ascendant right is eager to drop the social democratic consensus and embrace the US right’s hostility against the welfare state."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
-   "image": "https://i.guim.co.uk/img/media/5c07def1ee7cdb79d868e7b6f342bb8b29ca5da2/452_0_4081_3264/master/4081.jpg?width=140&quality=85&auto=format&fit=max&s=25cac8f4af0b9eaf2699ccc16822224d",
-   "published_at": "2026-12-03T11:00:49Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "c6b5f4dd3c08bbfc49af1e77aec0f8ce71c08ff3",
-   "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-   "summary": [
-    "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-03T10:18:30Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "c6808d3215399e13d90c4d0c323550184ff55dc8",
-   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "summary": [
-    "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-03T07:12:58Z",
    "category": "business",
    "related": []
   }
