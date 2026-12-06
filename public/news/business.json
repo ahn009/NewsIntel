@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T16:59:15.799665Z",
- "story_count": 9,
+ "generated_at": "2026-12-06T23:14:17.807456Z",
+ "story_count": 10,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,22 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "f90480edd919177bb38af1ef093c91a2d76aa76b",
+   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "summary": [
+    "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-06T18:46:09Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "ebd08c0a88eb2c3a480cb3d83cb4f6784f5299bb",
    "title": "Business secretary warns against laws to slow AI development",
@@ -33,6 +46,21 @@
    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-06T14:43:37Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "346ad1bacab2cb3c894dab574f5d28541789461f",
+   "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+   "summary": [
+    "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FXThe ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years.",
+    "But those chimes will become less significant as the US stock market embraces round-the-clock trading.From Sunday night, trading in US equities is being expanded to 23 hours a day, five days a week.",
+    "Rather than trading starting and stopping each day, the US markets will operate from 9pm ET on Sunday (2am GMT Monday) until 8pm ET on Friday.Overnight: 9pm to 4amETPremarket: 4am to 9:30amRegular trading: 9:30am to 4pmAfter-hours: 4pm to 8pm Continue reading..."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+   "image": "https://i.guim.co.uk/img/media/2b7c0d5ab4fb1c92d327affd0bee95ae9d7d9840/509_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=7a9be1d56311ca1a96d2f9e3f56e10a3",
+   "published_at": "2026-12-06T14:39:33Z",
    "category": "business",
    "related": []
   },
@@ -124,19 +152,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
    "image": "https://i.guim.co.uk/img/media/774d9cd4716a4d9f4905736c8596592d681ca772/347_0_6718_5374/master/6718.jpg?width=140&quality=85&auto=format&fit=max&s=2c898dd4c709dd6185572ca41e8704bc",
    "published_at": "2026-12-05T12:00:26Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "ee9c19a6389043a45708ebd8a0942ef719dafc2c",
-   "title": "Thousands of toys on offer from £1 at charity sale",
-   "summary": [
-    "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T07:16:33Z",
    "category": "business",
    "related": []
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:59:15.799251Z",
+ "generated_at": "2026-12-06T23:14:17.806984Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,9 +20,230 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "7e6dd98f875f246f95bdc046740a3c425f3cbf94",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "summary": [
+    "Anything is recommending that its app-building customers migrate to rival Replit."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "image": null,
+   "published_at": "2026-12-06T21:42:49Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "080241bb61dfb215196222b49185eafb6e8242e4",
+   "title": "Show HN: German Enigma Machine Walkthrough",
+   "summary": [
+    "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 49 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://raemond.com/enigma/",
+   "image": null,
+   "published_at": "2026-12-06T21:36:50Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "281b3ef5454f5d145ecd47166f9c19138401e1a3",
+   "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+   "summary": [
+    "Article URL: https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377 Comments URL: https://news.ycombinator.com/item?id=50788056 Points: 22 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+   "image": null,
+   "published_at": "2026-12-06T21:36:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "84a18174b9ec90073464d1ef6d0eaba0e2c04659",
+   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+   "summary": [
+    "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 21 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/matu6968/open-mt7601u-fw",
+   "image": null,
+   "published_at": "2026-12-06T21:33:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "eb081b89483ed75dbb0ff083db9003405a15065d",
+   "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+   "summary": [
+    "Article URL: http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html Comments URL: https://news.ycombinator.com/item?id=50787980 Points: 5 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+   "image": null,
+   "published_at": "2026-12-06T21:29:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a51d4415ac45dac8434964b9d7d1f12b0a0d28b0",
+   "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+   "summary": [
+    "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 18 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+   "image": null,
+   "published_at": "2026-12-06T21:26:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "57f715b73365de5925c5a76decefb04a4f094f24",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "summary": [
+    "This was probably inevitable."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "image": null,
+   "published_at": "2026-12-06T21:03:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d3b2ccd359cb3a63717348067483fda13c963665",
+   "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+   "summary": [
+    "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 121 # Comments: 39"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "image": null,
+   "published_at": "2026-12-06T20:48:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2a38e38936a20da8e7588da22249d0b6720346e8",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "summary": [
+    "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "image": null,
+   "published_at": "2026-12-06T20:29:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9365393c5cb822b2396b0d08bd9b01a663cc693e",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "summary": [
+    "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 293 # Comments: 169"
+   ],
+   "source": "Hacker News",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "image": null,
+   "published_at": "2026-12-06T20:21:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4b3fac51bd36ec783e1e70e1ad9ff65db577edea",
+   "title": "Learnings from running an LLM honeypot network",
+   "summary": [
+    "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 46 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://vectoral.com/blog/llm-honeypot-network",
+   "image": null,
+   "published_at": "2026-12-06T20:02:17Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0d84139e1919899a5604d5b8ecb750c03deea458",
+   "title": "How fast can you break an elliptic curve?",
+   "summary": [
+    "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 191 # Comments: 59"
+   ],
+   "source": "Hacker News",
+   "url": "https://ecdlp.live/",
+   "image": null,
+   "published_at": "2026-12-06T17:44:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "36c7f1e7a273fa44ba9d3edaa113730565ef3f43",
+   "title": "Mid-conversation system instructions in the Gemini API",
+   "summary": [
+    "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 74 # Comments: 24"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "image": null,
+   "published_at": "2026-12-06T17:08:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "50fd1e7c83d750d7bba06a35332455827ec139e0",
+   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+   "summary": [
+    "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+   "image": null,
+   "published_at": "2026-12-06T17:05:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cfbdd9f87c81d0d2133b0aefc167e6d86790edde",
+   "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+   "summary": [
+    "Article URL: https://artie.com/careers Comments URL: https://news.ycombinator.com/item?id=50785408 Points: 0 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://artie.com/careers",
+   "image": null,
+   "published_at": "2026-12-06T17:04:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "489fd6c2b96bf4ebc0ad41ea1ec46f3a80094715",
+   "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+   "summary": [
+    "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 82 # Comments: 62"
+   ],
+   "source": "Hacker News",
+   "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+   "image": null,
+   "published_at": "2026-12-06T16:38:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b80fe27342d851dc44607757c7cdcbb2923c086e",
+   "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+   "summary": [
+    "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 56 # Comments: 12"
+   ],
+   "source": "Hacker News",
+   "url": "https://cactuscompute.com/blog/mirage",
+   "image": null,
+   "published_at": "2026-12-06T16:35:19Z",
+   "category": "tech",
+   "related": []
+  },
   {
    "id": "fb3623615be25da79a5e8b7820aa8643824c6ee8",
    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -37,10 +258,23 @@
    "related": []
   },
   {
+   "id": "ed059d0987aec849802105617824a137ebdf941e",
+   "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+   "summary": [
+    "Article URL: https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326 Comments URL: https://news.ycombinator.com/item?id=50785118 Points: 119 # Comments: 43"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+   "image": null,
+   "published_at": "2026-12-06T16:32:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "dd9280183a50a4058c6729306fd3aa0fa9d992c6",
    "title": "Cracking the cryptogram in a Zürich law firm's window",
    "summary": [
-    "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 20 # Comments: 0"
+    "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 359 # Comments: 64"
    ],
    "source": "Hacker News",
    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
@@ -51,9 +285,9 @@
   },
   {
    "id": "51c7177b307cdd767665aee1d98d7f79a08b29d7",
-   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "title": "Making open-source models reliable research assistants for mathematicians",
    "summary": [
-    "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 154 # Comments: 23"
+    "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 705 # Comments: 270"
    ],
    "source": "Hacker News",
    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
@@ -89,23 +323,10 @@
    "related": []
   },
   {
-   "id": "87d1cf356f2bc1e871ef1967207d75bc21e690d9",
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-   "summary": [
-    "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 107 # Comments: 44"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "image": null,
-   "published_at": "2026-12-06T14:46:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "186ec0b565b2aa37b5c0c58da87334f99c52149a",
    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
    "summary": [
-    "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 38 # Comments: 15"
+    "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 219 # Comments: 153"
    ],
    "source": "Hacker News",
    "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
@@ -115,23 +336,10 @@
    "related": []
   },
   {
-   "id": "4a21e27e3d0a71931a87980c1e66cc02f84e25ee",
-   "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-   "summary": [
-    "Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 13 # Comments: 5"
-   ],
-   "source": "Hacker News",
-   "url": "https://rootbar.app/",
-   "image": null,
-   "published_at": "2026-12-06T14:23:59Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
-   "title": "LLM UI Smells and How to Avoid Them",
+   "title": "LLM UI smells and how to avoid them",
    "summary": [
-    "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 234 # Comments: 111"
+    "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 584 # Comments: 261"
    ],
    "source": "Hacker News",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -141,28 +349,10 @@
    "related": []
   },
   {
-   "id": "70da2683838be833f3110d1809f5296269c8c942",
-   "title": "An Antikythera Field Trip",
-   "summary": [
-    "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 34 # Comments: 7"
-   ],
-   "source": "Hacker News",
-   "url": "https://analogue.press/p/an-antikythera-field-trip",
-   "image": null,
-   "published_at": "2026-12-06T12:57:20Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://00f.net/2026/12/04/minisign2/"
-    }
-   ]
-  },
-  {
    "id": "59391ecc1c0948a90dfce9d10425ea4c92b55820",
    "title": "Local models are good enough now",
    "summary": [
-    "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 286 # Comments: 221"
+    "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 471 # Comments: 393"
    ],
    "source": "Hacker News",
    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
@@ -215,7 +405,7 @@
    "id": "98cd7671b794d7d9ce5a33b83d2da74fbc1c5cef",
    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
    "summary": [
-    "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 224 # Comments: 107"
+    "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 294 # Comments: 140"
    ],
    "source": "Hacker News",
    "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
@@ -236,123 +426,6 @@
    "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
    "image": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7e7dc6d64134e043531542227b73da08",
    "published_at": "2026-12-06T06:00:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5995cf01a403c69ea65221ec5a85c8282e73f63d",
-   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-   "summary": [
-    "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 330 # Comments: 103"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "image": null,
-   "published_at": "2026-12-06T05:37:18Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6a7d365698bdeb58c74c6a2d296efd03c7334393",
-   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-   "summary": [
-    "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 343 # Comments: 107"
-   ],
-   "source": "Hacker News",
-   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "image": null,
-   "published_at": "2026-12-06T04:03:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a95398b28961cb130fb73786192ab381071d1ba0",
-   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "summary": [
-    "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 271 # Comments: 102"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "image": null,
-   "published_at": "2026-12-06T02:14:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "302e7a56d79d599542cc2f06c84218f13eab7a3e",
-   "title": "Open Music Theory",
-   "summary": [
-    "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 226 # Comments: 78"
-   ],
-   "source": "Hacker News",
-   "url": "https://viva.pressbooks.pub/openmusictheory/",
-   "image": null,
-   "published_at": "2026-12-06T02:03:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5f6ffa6a47dcf648764d8e63748392cf0a2a738f",
-   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-   "summary": [
-    "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 175 # Comments: 46"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/ActionRetro/nugget-linux",
-   "image": null,
-   "published_at": "2026-12-06T00:37:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "25ccf90f4c6eb2a61b857016f3bc5a9e1519f26d",
-   "title": "The bitter lesson for agent memory",
-   "summary": [
-    "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 455 # Comments: 143"
-   ],
-   "source": "Hacker News",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "image": null,
-   "published_at": "2026-12-06T00:06:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4067f4c7924d40bf7317e2786a5e140c91eb1673",
-   "title": "I gave Claude a $100 drone and some instructions",
-   "summary": [
-    "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 291 # Comments: 110"
-   ],
-   "source": "Hacker News",
-   "url": "https://oleksgorpynich.com/blog/claude-drone",
-   "image": null,
-   "published_at": "2026-12-05T23:13:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b4e5690a8da25907c385ebedc27c3f1a7c5a6ccb",
-   "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
-   "summary": [
-    "Article URL: https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/ Comments URL: https://news.ycombinator.com/item?id=50778191 Points: 12 # Comments: 4"
-   ],
-   "source": "Hacker News",
-   "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
-   "image": null,
-   "published_at": "2026-12-05T21:46:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4c91788c8451bda114282461360f78cc82c29f8e",
-   "title": "OpenBridge, a modern standard for industrial UIs",
-   "summary": [
-    "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 414 # Comments: 97"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.openbridge.no",
-   "image": null,
-   "published_at": "2026-12-05T21:31:51Z",
    "category": "tech",
    "related": []
   },
@@ -379,19 +452,6 @@
    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
    "image": null,
    "published_at": "2026-12-05T20:22:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0be79c41bea71b3d5c112f5262bacfcc2c2e86b8",
-   "title": "The need for at least a third mobile OS option",
-   "summary": [
-    "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 379 # Comments: 321"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.ovalerio.net/archives/3359",
-   "image": null,
-   "published_at": "2026-12-05T19:30:07Z",
    "category": "tech",
    "related": []
   },
@@ -483,75 +543,6 @@
    "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
    "image": null,
    "published_at": "2026-12-05T15:18:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ebc46a8ee9c04a60fe8d7b05498306c31571cf42",
-   "title": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-   "summary": [
-    "Alongside its rival show, Storage Wars, it took the reality format away from talent shows and celebrity lifestyles, and into grittier territory – inspired perhaps by the 2008 financial crisis.",
-    "It was grimly fascinating viewing.Now it’s back as fresh meat in the insatiable job simulator market, a genre that has become its own cottage industry since the success of Euro Truck Simulator, Farming Simulator and PowerWash Simulator.",
-    "Released a while ago on PC, but now updated for Xbox and PlayStation 5, Storage Hunter Simulator puts you in the role of a young storage auction newbie living in a rural open world consisting mostly of junk yards, pawn shops and, naturally, storage facilities."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
-   "image": "https://i.guim.co.uk/img/media/a94daf41b693c097b48096d9b99897945221a891/364_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=c5dcb26fa0f0b3e9d04179df5c2e5c41",
-   "published_at": "2026-12-05T14:00:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3e786faff5df52560fbc0155d758cf669a7306df",
-   "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-   "summary": [
-    "She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-   "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=1a2c6e93095e374ba75c1b48873bc5f2",
-   "published_at": "2026-12-05T13:49:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1b32be3b009791b9c0979faf1f94b28fa3649b5a",
-   "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-   "summary": [
-    "In other circumstances, I might be tempted to try whatever it is she’s taking; it certainly looks like it’s working.But I know not to trust Dr Emma, because 20 minutes ago she didn’t exist.",
-    "Dr Emma is an AI avatar and she’s talking to me from my laptop.",
-    "She’s going to help me sell the supplements that I listed for sale in the online shop I designed this morning."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-   "image": "https://i.guim.co.uk/img/media/766a38635d87607e2422280cd629ca23150f1752/4_327_1871_1496/master/1871.jpg?width=140&quality=85&auto=format&fit=max&s=e3932c56880e07697f1e5ad2af222db3",
-   "published_at": "2026-12-05T12:00:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5be331ecdca19c78522edc51f38b530704be220c",
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "summary": [
-    "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T10:59:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3b4ec1a6be97b87e856d0cd9ec55f3b979dd2237",
-   "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-   "summary": [
-    "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-   "image": "https://i.guim.co.uk/img/media/81d759cd19583116cf4bf09391ef7a21e5d3a12c/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=519c0c0abfb8e5738b3eeb979bed02f5",
-   "published_at": "2026-12-05T10:00:24Z",
    "category": "tech",
    "related": []
   }

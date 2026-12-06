@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:59:15.800526Z",
+ "generated_at": "2026-12-06T23:14:17.808411Z",
  "story_count": 20,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,12 +20,89 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
-   "id": "c71da0f6517d0a28a3ff1cccfc911fe17b911de9",
+   "id": "53c3fc57fe4ec4815288175ac2107e2760cfe14a",
    "rank": 1,
+   "title": "Sit-ins in AJK's Poonch end after 6 months",
+   "brief": "MUZAFFARABAD: The proscribed Joint Awami Action Committee (JAAC) on Sunday announced an end to its six-month-long sit-in in Rawalakot and other parts of the Poonch division. The announcement was made by JAAC’s Sardar Umar Nazir Kashmiri while addressing participants of the main sit-in on the outskirts of Rawalakot.",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049439/sit-ins-in-ajks-poonch-end-after-6-months",
+   "image": "https://i.dawn.com/large/2026/06/16081432724e5c8.webp",
+   "published_at": "2026-12-06T19:15:15Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "02ea26827c6f1714b6d0d8818b5654fc9bfa6d79",
+   "rank": 2,
+   "title": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
+   "brief": "DPM seeks support for GSP+ He earlier met Deputy Prime Minister and Foreign Minister Ishaq Dar, who sought Germany’s “continued support” for Pakistan’s GSP+ status under the new European Union (EU) framework.",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security",
+   "image": "https://i.dawn.com/large/2026/12/06205200371ea9c.webp",
+   "published_at": "2026-12-06T16:43:33Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "dafae2a994706a73e67d8302377bf63642aea89a",
+   "rank": 3,
+   "title": "CDF Munir urges Germany to support action against terrorist networks",
+   "brief": "The two sides discussed matters of mutual interest, regional security and avenues for enhancing bilateral defence and security cooperation between Pakistan and Germany. Dar said trade and investment ties remained below their potential and invited German companies to explore opportunities in Pakistan, particularly in renewable energy, mining, critical minerals and green and blue hydrogen.",
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2644235/cdf-munir-urges-germany-to-support-action-against-terrorist-networks",
+   "image": null,
+   "published_at": "2026-12-06T13:28:23Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "518b5c8fd5afe3a6fa0679913600b89cadc0ed16",
+   "rank": 4,
+   "title": "Banned JAAC announces end to six-month-long sit-in in AJK",
+   "brief": "The banned Joint Awami Action Committee (JAAC) on Sunday announced an end to its six-month-long sit-in in Azad Jammu and Kashmir (AJK), citing assurances given by five representatives from Rawalakot and other local elders in the Poonch division.",
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2644232/banned-jaac-announces-end-to-six-month-long-sit-in-in-ajk",
+   "image": null,
+   "published_at": "2026-12-06T12:40:27Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "f90480edd919177bb38af1ef093c91a2d76aa76b",
+   "rank": 5,
+   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "brief": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-06T18:46:09Z",
+   "category": "business"
+  },
+  {
+   "id": "6184acfcba8c173cfa6cb628c6cb14123da68d94",
+   "rank": 6,
+   "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
+   "brief": "Israel’s military said on Sunday it had killed the head of Hamas’s armed wing, Nafez Sbeih, in an overnight air strike on Gaza City. Sbeih’s death means Israel has now killed five heads of Hamas’s military wing since October 7, 2023, when the Palestinian group launched the cross-border attacks on Israel.",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049440/israeli-military-kills-chief-of-hamass-armed-wing-in-gaza-strike",
+   "image": "https://i.dawn.com/large/2026/12/06225718b6d9e93.webp",
+   "published_at": "2026-12-06T17:59:08Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "85a616a64c6b4850c2e98baf1b46f330317b3901",
+   "rank": 7,
+   "title": "Quetta Corps commander visits Reko Diq after attack, reviews security",
+   "brief": "The Commander of Quetta Corps visited the Reko Diq mining project in Balochistan's Chagai district on Sunday in the aftermath of a terrorist attack, the military's media wing said.",
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2644224/quetta-corps-commander-visits-reko-diq-after-attack-reviews-security",
+   "image": null,
+   "published_at": "2026-12-06T10:59:01Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "c71da0f6517d0a28a3ff1cccfc911fe17b911de9",
+   "rank": 8,
    "title": "PM vows no compromise on security, Balochistan's development after Reko Diq attack",
    "brief": "The remarks came a day after terrorists attacked a camp at the Reko Diq mining project in Balochistan's Chagai district, killing nine people, taking workers hostage and prompting a security operation in which seven attackers were killed and hostages rescued.",
    "source": "Express Tribune",
@@ -35,19 +112,8 @@
    "category": "pakistan"
   },
   {
-   "id": "3d7ea0f4cacb2c0f30a5f75e853c4ae9cac2d8f3",
-   "rank": 2,
-   "title": "President Zardari, PM Shehbaz call for unity, tolerance on Sindhi Culture Day",
-   "brief": "\"Tolerance, peaceful coexistence, humility and love for other cultures lie at the heart of Sindhi culture,\" he said, adding that its essence was love for humanity, irrespective of caste, creed, colour, language or religion.",
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2644215/president-zardari-pm-shehbaz-call-for-unity-tolerance-on-sindhi-culture-day",
-   "image": null,
-   "published_at": "2026-12-06T09:51:43Z",
-   "category": "pakistan"
-  },
-  {
    "id": "c3aa17241436393fd04b2c6989bb3e7ec59ac071",
-   "rank": 3,
+   "rank": 9,
    "title": "RAW directly involved in planning Reko Diq attack, says Naqvi",
    "brief": "Bugti details counter-terrorism efforts Bugti thanked the prime minister, the president, the federal government and the Pakistan Army on behalf of the people of Balochistan for their support following the attack. Bugti also said the government would provide details about what he called Indian involvement in terrorism and the Indian sponsorship of terrorist groups.",
    "source": "Express Tribune",
@@ -57,41 +123,8 @@
    "category": "pakistan"
   },
   {
-   "id": "b40494a6f537c38b1aa17c6b04c0eaf8c45a55c9",
-   "rank": 4,
-   "title": "Australia, US and others condemn terrorist attack on Reko Diq mine in Balochistan",
-   "brief": "Australia on Sunday condemned the terrorist attack at the Reko Diq mine in Balochistan, confirming that an Australian national was among those killed, as Canadian mining company Barrick Mining Corporation said four employees and four contractors had died in the incident.",
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2644182/global-condemnation-follows-reko-diq-attack",
-   "image": null,
-   "published_at": "2026-12-06T02:43:46Z",
-   "category": "pakistan"
-  },
-  {
-   "id": "9bbef7c3c80ba7d43dc9475a5cf0e5e9617eabca",
-   "rank": 5,
-   "title": "FM Dar calls for ‘consistent, non-discriminatory’ approach to terrorism after Reko Diq attack",
-   "brief": "Turning to bilateral ties, the foreign minister said Pakistan and Germany had enjoyed diplomatic relations for 75 years, but their trade and investment ties remained below potential.",
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2644164/fm-dar-german-counterpart-discuss-bilateral-ties-cooperation",
-   "image": null,
-   "published_at": "2026-12-06T01:17:41Z",
-   "category": "pakistan"
-  },
-  {
-   "id": "346ad1bacab2cb3c894dab574f5d28541789461f",
-   "rank": 6,
-   "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
-   "brief": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FXThe ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
-   "image": "https://i.guim.co.uk/img/media/2b7c0d5ab4fb1c92d327affd0bee95ae9d7d9840/509_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=7a9be1d56311ca1a96d2f9e3f56e10a3",
-   "published_at": "2026-12-06T14:39:33Z",
-   "category": "world"
-  },
-  {
    "id": "2cbe924eeb43c32aef5b4a3321fc6d3a5e5d9524",
-   "rank": 7,
+   "rank": 10,
    "title": "One year on from Bondi Beach shooting, Australia remembers",
    "brief": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
    "source": "BBC News",
@@ -102,7 +135,7 @@
   },
   {
    "id": "21995d775f58d10a0d4d5ca29d79ee725d19b1ef",
-   "rank": 8,
+   "rank": 11,
    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
    "brief": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
    "source": "BBC News",
@@ -112,8 +145,19 @@
    "category": "business"
   },
   {
+   "id": "019c20a7df70f13ba1dbc0164ddfa702934912f8",
+   "rank": 12,
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "brief": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-06T12:17:02Z",
+   "category": "world"
+  },
+  {
    "id": "b9b86d12ead73cb9c260a9ba47c6cd37de0e4180",
-   "rank": 9,
+   "rank": 13,
    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
    "brief": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
    "source": "BBC News",
@@ -124,7 +168,7 @@
   },
   {
    "id": "05a453154abc15de8b9591933e66d76546e328e2",
-   "rank": 10,
+   "rank": 14,
    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
    "brief": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
    "source": "BBC News",
@@ -135,7 +179,7 @@
   },
   {
    "id": "0abb4c7d2d6ba6a8c2ebc7947bbb64717fa5bdc6",
-   "rank": 11,
+   "rank": 15,
    "title": "Do you need a back-up bank account? Why millions of people already have one",
    "brief": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
    "source": "BBC News",
@@ -145,80 +189,36 @@
    "category": "business"
   },
   {
-   "id": "9946518682b9c0f43e76b1e50ec44b7ccaaaea09",
-   "rank": 12,
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "brief": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T21:48:29Z",
-   "category": "world"
-  },
-  {
-   "id": "5be331ecdca19c78522edc51f38b530704be220c",
-   "rank": 13,
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "brief": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T10:59:40Z",
-   "category": "tech"
-  },
-  {
-   "id": "3b4ec1a6be97b87e856d0cd9ec55f3b979dd2237",
-   "rank": 14,
-   "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-   "brief": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-   "image": "https://i.guim.co.uk/img/media/81d759cd19583116cf4bf09391ef7a21e5d3a12c/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=519c0c0abfb8e5738b3eeb979bed02f5",
-   "published_at": "2026-12-05T10:00:24Z",
-   "category": "tech"
-  },
-  {
-   "id": "28892201eed73eb4cd13616b8dc027d5f623a1e1",
-   "rank": 15,
-   "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-   "brief": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T08:54:40Z",
-   "category": "world"
-  },
-  {
-   "id": "8c16c41c8f21087fe1aaa4c11d178e14d43f522b",
+   "id": "2156d3be3e3eb96d788f25b80a2ac715f19a9102",
    "rank": 16,
-   "title": "Meet the face behind a viral AI chatbot",
-   "brief": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T06:56:25Z",
-   "category": "world"
-  },
-  {
-   "id": "02ea26827c6f1714b6d0d8818b5654fc9bfa6d79",
-   "rank": 17,
-   "title": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
-   "brief": "DPM seeks support for GSP+ He earlier met Deputy Prime Minister and Foreign Minister Ishaq Dar, who sought Germany’s “continued support” for Pakistan’s GSP+ status under the new European Union (EU) framework.",
+   "title": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
+   "brief": "Foreign Secretary Ambassador Asim Iftikhar Ahmad has conveyed Pakistan’s “deepest condolences” to Australian and South African diplomats on the deaths of their nationals in a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district.",
    "source": "Dawn",
-   "url": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security",
-   "image": "https://i.dawn.com/large/2026/12/06205200371ea9c.webp",
-   "published_at": "2026-12-06T16:43:33Z",
+   "url": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack",
+   "image": "https://i.dawn.com/large/2026/12/061100489cd60e3.webp",
+   "published_at": "2026-12-06T19:19:17Z",
    "category": "pakistan"
   },
   {
-   "id": "15b1d839363dddfc5a9e9ea0e31f19e5fc4174a9",
-   "rank": 18,
-   "title": "Karachi commuters face traffic diversions, road closures for Sindh Culture Day rallies",
+   "id": "f5a8005881a8154e13f0e78f4284fd1a564fed03",
+   "rank": 17,
+   "title": "Two routes reopen, several remain closed in Karachi as Sindhi Culture Day rallies end",
    "brief": "KTP warned that “unusually heavy traffic” was expected on the route from Jinnah Bridge to Sunset Boulevard, including Korangi Road, the Expressway, Sharea Faisal, Shahrah-i-Quaideen and adjacent roads.",
    "source": "Dawn",
-   "url": "https://www.dawn.com/news/2049412/karachi-commuters-face-traffic-diversions-road-closures-for-sindh-culture-day-rallies",
-   "image": "https://i.dawn.com/large/2026/12/0613495597e9c6b.webp",
-   "published_at": "2026-12-06T16:40:57Z",
+   "url": "https://www.dawn.com/news/2049412/two-routes-reopen-several-remain-closed-in-karachi-as-sindhi-culture-day-rallies-end",
+   "image": "https://i.dawn.com/large/2026/12/070007232d33c42.webp",
+   "published_at": "2026-12-06T19:04:23Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "9e8256ee18fe967e3cfd49e05714a51c31e5ad46",
+   "rank": 18,
+   "title": "On Babri mosque demolition anniversary, FO urges world to act on challenges faced by India's minorities",
+   "brief": "The FO expressed Pakistan’s solidarity with the Muslims who continued to mourn the destruction and desecration of Babri Mosque, terming the incident a “grave affront” to Muslim religious rights and sentiments.",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049441/on-babri-mosque-demolition-anniversary-fo-urges-world-to-act-on-challenges-faced-by-indias-minorities",
+   "image": "https://i.dawn.com/large/2019/03/5c82238f52a4e.jpg",
+   "published_at": "2026-12-06T18:34:18Z",
    "category": "pakistan"
   },
   {
@@ -229,18 +229,18 @@
    "source": "Dawn",
    "url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
    "image": "https://i.dawn.com/large/2026/12/061602257457c10.webp",
-   "published_at": "2026-12-06T15:29:43Z",
+   "published_at": "2026-12-06T18:03:28Z",
    "category": "pakistan"
   },
   {
-   "id": "2156d3be3e3eb96d788f25b80a2ac715f19a9102",
+   "id": "d9ea144191ba0e623c3060adab3a814ff71d07b6",
    "rank": 20,
-   "title": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
-   "brief": "Foreign Secretary Ambassador Asim Iftikhar Ahmad has conveyed Pakistan’s “deepest condolences” to Australian and South African diplomats on the deaths of their nationals in a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district.",
+   "title": "PTI rejects 'misleading narrative' that Bushra Bibi refused medical treatment",
+   "brief": "Earlier this week, the Adiala jail superintendent submitted a medical report to the Islamabad High Court (IHC), stating that Bushra Bibi had declined to undergo a recommended eye surgery and refused to provide blood samples required for her medical tests.",
    "source": "Dawn",
-   "url": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack",
-   "image": "https://i.dawn.com/large/2026/12/061100489cd60e3.webp",
-   "published_at": "2026-12-06T15:02:44Z",
+   "url": "https://www.dawn.com/news/2049432/pti-rejects-misleading-narrative-that-bushra-bibi-refused-medical-treatment",
+   "image": "https://i.dawn.com/large/2026/03/2920411699190c5.webp",
+   "published_at": "2026-12-06T14:24:23Z",
    "category": "pakistan"
   }
  ]

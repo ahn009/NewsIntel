@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T16:59:15.799834Z",
- "story_count": 16,
+ "generated_at": "2026-12-06T23:14:17.807689Z",
+ "story_count": 12,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,7 +20,7 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
@@ -107,7 +107,7 @@
   },
   {
    "id": "44d67d999baebc8aea19b7b40ae9567819f42e8e",
-   "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+   "title": "Cheetah cubs born as part of zoo breeding programme",
    "summary": [
     "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo."
    ],
@@ -185,59 +185,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
    "image": null,
    "published_at": "2026-12-05T16:49:51Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "f8e9d50e9b299144539234c68b288a21578a6a16",
-   "title": "Wildlife charity launches winter bird appeal",
-   "summary": [
-    "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T11:13:59Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "f1fa4275ffd8c466fc458a57086adf012f120176",
-   "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-   "summary": [
-    "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T10:09:33Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "90674327e38cb8caa10bea2d96952769c9a3eb57",
-   "title": "Volunteers plant hundreds of wildflowers for bees",
-   "summary": [
-    "The aim is to create a wildflower meadow called Bourneside for pollinators such as bees."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T07:13:55Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "de161bbb1771ce93b0a5d01729b8b1ab3936eac2",
-   "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
-   "summary": [
-    "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave.",
-    "Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
-   "image": null,
-   "published_at": "2026-12-05T05:21:30Z",
    "category": "science",
    "related": []
   }
