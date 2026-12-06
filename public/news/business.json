@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T07:16:30.150869Z",
- "story_count": 8,
+ "generated_at": "2026-12-06T16:59:15.799665Z",
+ "story_count": 9,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,61 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "ebd08c0a88eb2c3a480cb3d83cb4f6784f5299bb",
+   "title": "Business secretary warns against laws to slow AI development",
+   "summary": [
+    "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-06T14:43:37Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "21995d775f58d10a0d4d5ca29d79ee725d19b1ef",
+   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+   "summary": [
+    "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-06T12:58:27Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "c89fab2eea18096e94b47163c7093c3e5820c93a",
+   "title": "Two British men freed after 18 years in Dubai prison",
+   "summary": [
+    "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-06T11:04:08Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "d67e2d9b462ab08030b4a31942ed37ed8042e230",
+   "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+   "summary": [
+    "Zarach founder Bex Wilson says she's gutted there's still such a need for support."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-06T07:30:21Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "0abb4c7d2d6ba6a8c2ebc7947bbb64717fa5bdc6",
    "title": "Do you need a back-up bank account? Why millions of people already have one",
@@ -63,6 +115,19 @@
    "related": []
   },
   {
+   "id": "93c4d0221befec1d52be34d363ab9f6e354c7ee8",
+   "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+   "summary": [
+    "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppersAs the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration on imports.Lynn Potyen, owner of The GameBoard, a specialty tabletop game store in Sheboygan, Wisconsin, said the 18 months since the first tariffs were enacted in April 2025 had been “a huge struggle”."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+   "image": "https://i.guim.co.uk/img/media/774d9cd4716a4d9f4905736c8596592d681ca772/347_0_6718_5374/master/6718.jpg?width=140&quality=85&auto=format&fit=max&s=2c898dd4c709dd6185572ca41e8704bc",
+   "published_at": "2026-12-05T12:00:26Z",
+   "category": "business",
+   "related": []
+  },
+  {
    "id": "ee9c19a6389043a45708ebd8a0942ef719dafc2c",
    "title": "Thousands of toys on offer from £1 at charity sale",
    "summary": [
@@ -72,58 +137,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-05T07:16:33Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "796e04829e50daf4bf92b80164cd4ed839842807",
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "summary": [
-    "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T02:34:15Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "6d7ea69ff398521ce5ad7fedcea52f527872a278",
-   "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-   "summary": [
-    "AI chipmaker’s shares fall 2% in extended trading following 8% decline during market hoursNvidia said on Friday that it would delay filing its quarterly report with the US securities regulator by the prescribed deadline, citing the ongoing board investigation into its CEO, Jensen Huang, and potential export-control violations.The AI chipmaker said ⁠it could not submit its Form 10-Q for the quarter ended 25 October without unreasonable effort or expense because of circumstances surrounding the investigation."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-   "image": "https://i.guim.co.uk/img/media/ced1126bd99ccc743ee24406fa476721767fa645/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ed3bde64aaf64c4bb3ad61d8cc1a0b7e",
-   "published_at": "2026-12-04T22:58:14Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "5288bbbaa8eaf411c2b7759da80495cf2b01165a",
-   "title": "Chancellor confirms £1.2bn miners' pension cash move",
-   "summary": [
-    "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\"."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-04T20:51:29Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "5e8c51685f0c9a004daa2dea7acac1a0461eaf16",
-   "title": "State pension and child maintenance sites back online after cyber-attack",
-   "summary": [
-    "Millions were affected by services being pulled offline, with officials slowly restoring systems."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-04T19:29:18Z",
    "category": "business",
    "related": []
   }
