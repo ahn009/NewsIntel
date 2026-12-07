@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T07:50:59.089568Z",
- "story_count": 33,
+ "generated_at": "2026-12-07T21:44:41.065428Z",
+ "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,145 +24,461 @@
  },
  "stories": [
   {
-   "id": "c6cdc71e33dc73881610e6cd5446402b5f4c7cba",
-   "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+   "id": "efa09eb4f9bb97af2424f6e969c089bacd5b09c9",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
    "summary": [
-    "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246 Comments URL: https://news.ycombinator.com/item?id=50790856 Points: 103 # Comments: 24"
+    "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
    ],
-   "source": "Hacker News",
-   "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
    "image": null,
-   "published_at": "2026-12-07T03:57:18Z",
+   "published_at": "2026-12-07T21:23:35Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "89562927aef5afc7b1c72335ab22344e37cf5162",
-   "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+   "id": "70f523d22d62c7b1a3d8e51886385d5f29456bd6",
+   "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
    "summary": [
-    "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 369 # Comments: 80"
+    "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 8 # Comments: 1"
    ],
    "source": "Hacker News",
-   "url": "https://chetaslua.github.io/pelican-ride/",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
    "image": null,
-   "published_at": "2026-12-07T03:41:28Z",
+   "published_at": "2026-12-07T21:20:41Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "34b6cb99c4dc8ce1c7b2a3b0f636202fabb910d0",
-   "title": "FreeCAD 26.3 released, moving to three releases a year",
+   "id": "80c9984d9231569322e3f69c5d8d13789cfc9672",
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
    "summary": [
-    "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 78 # Comments: 36"
+    "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 78 # Comments: 2"
    ],
    "source": "Hacker News",
-   "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
    "image": null,
-   "published_at": "2026-12-07T03:31:52Z",
+   "published_at": "2026-12-07T21:06:26Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "d8fbf81ea0c1ea447df54f712c77cff02a5202af",
-   "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+   "id": "8e8c2c00b599c8efbfbd24425a16215ec43555a9",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
    "summary": [
-    "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 118 # Comments: 79"
+    "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
    ],
-   "source": "Hacker News",
-   "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
    "image": null,
-   "published_at": "2026-12-07T03:19:31Z",
+   "published_at": "2026-12-07T20:00:00Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "68ad145706fc1afd23327403a6f56ac34966f7b4",
-   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "id": "4759b6d8f7a52a4a443b1b38ce1ce159f5f9cd0c",
+   "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
    "summary": [
-    "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 75 # Comments: 61"
+    "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed."
    ],
-   "source": "Hacker News",
-   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
    "image": null,
-   "published_at": "2026-12-07T03:10:45Z",
+   "published_at": "2026-12-07T19:56:22Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "9d79c17fb0e5611534beab888556fd234072a300",
-   "title": "The Proof in the Code",
+   "id": "a309e17eedca08fc99b44424d29ad084d3ef62fb",
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
    "summary": [
-    "Article URL: https://www.quantabooks.org/books/the-proof-in-the-code/ Comments URL: https://news.ycombinator.com/item?id=50790124 Points: 21 # Comments: 1"
+    "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 111 # Comments: 38"
    ],
    "source": "Hacker News",
-   "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+   "url": "https://cohere.com/blog/transcribe-2",
    "image": null,
-   "published_at": "2026-12-07T02:03:46Z",
+   "published_at": "2026-12-07T19:49:54Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "6eb8e07389651902588cbfe97f8dc6910fbe0f7e",
-   "title": "Anonymous Lean proof of resolution of singularities",
+   "id": "5ee9eea34e5709c9ab987cc153e8faea063fe71e",
+   "title": "Disruption with GitHub Actions",
    "summary": [
-    "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 331 # Comments: 184"
+    "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 70 # Comments: 32"
    ],
    "source": "Hacker News",
-   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
    "image": null,
-   "published_at": "2026-12-07T01:58:58Z",
+   "published_at": "2026-12-07T19:30:37Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "72e53e31ce8da109afc9b25a124d4320fd89dece",
-   "title": "\"ARR\" Stands for \"Fraud\"",
+   "id": "d07eeac9488366ff053a8249bf281120fb664c72",
+   "title": "Security Incident Follow-Up",
    "summary": [
-    "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 150 # Comments: 74"
+    "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 21 # Comments: 5"
    ],
    "source": "Hacker News",
-   "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+   "url": "https://hex.pm/blog/security-incident-follow-up",
    "image": null,
-   "published_at": "2026-12-06T23:45:32Z",
+   "published_at": "2026-12-07T18:57:37Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "4d9d58236b3d03e8f74f7d8cd3c1810a963931d8",
-   "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+   "id": "99e35b6d881b813cfb31179241c119c18299d89e",
+   "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
    "summary": [
-    "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 64 # Comments: 14"
+    "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027."
    ],
-   "source": "Hacker News",
-   "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
    "image": null,
-   "published_at": "2026-12-06T22:59:51Z",
+   "published_at": "2026-12-07T18:39:09Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "597141b7e5cc75ae790c0ee9e88888429201968a",
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "id": "485437bdd2ff4a982421d4d2ca6fedb09a7aa426",
+   "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
    "summary": [
-    "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 337 # Comments: 89"
+    "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms."
    ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
    "image": null,
-   "published_at": "2026-12-06T22:53:09Z",
+   "published_at": "2026-12-07T18:37:57Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "85480a1741f53b547d6edce1d2ddbed23d866e94",
-   "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: Is Learning a Waste of Time?",
    "summary": [
-    "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 228 # Comments: 72"
+    "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit.",
+    "How are we supposed to know what won't just be made obsolete by a smarter computer?The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them.",
+    "Do I start a poop scooping business or something?How am I supposed to know what to invest my time into career-wise when things are changing so quickly?"
    ],
    "source": "Hacker News",
-   "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+   "url": "https://news.ycombinator.com/item?id=50797973",
    "image": null,
-   "published_at": "2026-12-06T22:32:45Z",
+   "published_at": "2026-12-07T17:37:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f0a050573b820a8eedea992374b8cb07d76658bf",
+   "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+   "summary": [
+    "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.runconverge.com/careers/product-engineer",
+   "image": null,
+   "published_at": "2026-12-07T17:01:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5dac6f6675118c17c9bf07e712d1d735433b3a98",
+   "title": "They are vibecoding in the field",
+   "summary": [
+    "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 305 # Comments: 182"
+   ],
+   "source": "Hacker News",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "image": null,
+   "published_at": "2026-12-07T17:00:54Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "fda8ef71cc941d01e7d95279968dfbc49f4370ce",
+   "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+   "summary": [
+    "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile.",
+    "Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+   "image": null,
+   "published_at": "2026-12-07T17:00:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2835243cefc37b78fc3904cdb5698eef765e283f",
+   "title": "Reddit tightens teens’ access to chat, mature content, and more",
+   "summary": [
+    "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+   "image": null,
+   "published_at": "2026-12-07T17:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a145a27b7a1d36ad80da2e0ea93bfdb2cc827ae7",
+   "title": "GitHub needs collective moderation primitives",
+   "summary": [
+    "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 152 # Comments: 71"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+   "image": null,
+   "published_at": "2026-12-07T16:54:26Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6343e793567b4b19e9412c6d6a02bbebf2cb4771",
+   "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+   "summary": [
+    "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+   "image": null,
+   "published_at": "2026-12-07T16:46:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "54e6ee77c4abefcebc5934dc6db8d582a72024c3",
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "summary": [
+    "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 177 # Comments: 118"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "image": null,
+   "published_at": "2026-12-07T16:44:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4c5e91a61efa128ccb654523fda075972e2a2baf",
+   "title": "Little Snitch 7 is available",
+   "summary": [
+    "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 199 # Comments: 111"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.obdev.at/products/littlesnitch/index.html",
+   "image": null,
+   "published_at": "2026-12-07T16:35:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2431274af3c43b312a33ec5172e8df733624f9f1",
+   "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+   "summary": [
+    "Article URL: https://arxiv.org/abs/2612.07426 Comments URL: https://news.ycombinator.com/item?id=50797112 Points: 136 # Comments: 73"
+   ],
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.07426",
+   "image": null,
+   "published_at": "2026-12-07T16:26:54Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "dde32f4c696f7d721bc4f343889524e62f9f8dfb",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "summary": [
+    "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "image": null,
+   "published_at": "2026-12-07T15:47:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c89160626087da561aab5c09743fd0072d4ba209",
+   "title": "Bento: Take Software Apart",
+   "summary": [
+    "Article URL: https://takeitapart.app/ Comments URL: https://news.ycombinator.com/item?id=50796407 Points: 136 # Comments: 56"
+   ],
+   "source": "Hacker News",
+   "url": "https://takeitapart.app/",
+   "image": null,
+   "published_at": "2026-12-07T15:30:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "25748569bd8d9f9bccb2bacec5f358ace0dcf00d",
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "summary": [
+    "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 140 # Comments: 53"
+   ],
+   "source": "Hacker News",
+   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "image": null,
+   "published_at": "2026-12-07T15:19:41Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e5f514c5016496947dd5d59110d356283f1c8287",
+   "title": "The New York Times is acquiring Letterboxd for $330M",
+   "summary": [
+    "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+   "image": null,
+   "published_at": "2026-12-07T14:35:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "88d691279fe47f1c525007583b10853259e772d0",
+   "title": "DoorDash data breach leaks over 273M users’ addresses",
+   "summary": [
+    "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "image": null,
+   "published_at": "2026-12-07T14:33:53Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b8cf42f2cd084d35c19328bbca68bcb0fa4e9b0d",
+   "title": "Materia-UI: A Final Fantasy VII UI component library",
+   "summary": [
+    "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 660 # Comments: 133"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.materia-ui.com/",
+   "image": null,
+   "published_at": "2026-12-07T14:32:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5b0e26fca257d92a13fbda12e188970b9f73f4d5",
+   "title": "LG’s battery business resumes partial production after cyberattack",
+   "summary": [
+    "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+   "image": null,
+   "published_at": "2026-12-07T14:18:44Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "89b592d2572d180ba5df7c02058370a36f7746b5",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "summary": [
+    "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "image": null,
+   "published_at": "2026-12-07T14:09:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9f4d02c55133874143481a27803c77046c357c4f",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "summary": [
+    "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "image": null,
+   "published_at": "2026-12-07T14:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9358910592b9e3f99646be7d285f8488c7c873b5",
+   "title": "The Flattening of Culture Enters the A.I. Era",
+   "summary": [
+    "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 146 # Comments: 114"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "image": null,
+   "published_at": "2026-12-07T13:37:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "969bf6af002b9e01c2a80e5904393dbac4ffebf9",
+   "title": "AI is raising concerns over digital security: tell us how you are responding",
+   "summary": [
+    "How do you feel about the recent run of cyber-attacks and warnings?"
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
+   "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/559_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=ef031e74096f7c929ea68a07cb7d8ea8",
+   "published_at": "2026-12-07T13:16:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b1a40cbb30124a4131315fdc15d5658856753e5d",
+   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "summary": [
+    "Article URL: https://www.int08h.com/post/p-256-obituary/ Comments URL: https://news.ycombinator.com/item?id=50794739 Points: 244 # Comments: 91"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.int08h.com/post/p-256-obituary/",
+   "image": null,
+   "published_at": "2026-12-07T13:02:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "768d5fffc404c9e2cc75ff5b9840ee95d4f5cfc5",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "summary": [
+    "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "image": null,
+   "published_at": "2026-12-07T13:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "aeba406b47f224b641e18f8e4e48e55e32de7214",
+   "title": "Tesla and SpaceX end talks over merger",
+   "summary": [
+    "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-...https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...",
+    "Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 275 # Comments: 428"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "image": null,
+   "published_at": "2026-12-07T12:12:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f8744f43e4916c216ec9d962d853af325ae9e702",
+   "title": "Critical Vulnerability Chain in TeamViewer Clients",
+   "summary": [
+    "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 491 # Comments: 129"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "image": null,
+   "published_at": "2026-12-07T11:35:17Z",
    "category": "tech",
    "related": []
   },
@@ -180,47 +496,8 @@
    "related": []
   },
   {
-   "id": "080241bb61dfb215196222b49185eafb6e8242e4",
-   "title": "Show HN: German Enigma Machine Walkthrough",
-   "summary": [
-    "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 117 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://raemond.com/enigma/",
-   "image": null,
-   "published_at": "2026-12-06T21:36:50Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "84a18174b9ec90073464d1ef6d0eaba0e2c04659",
-   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-   "summary": [
-    "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 162 # Comments: 46"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/matu6968/open-mt7601u-fw",
-   "image": null,
-   "published_at": "2026-12-06T21:33:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a51d4415ac45dac8434964b9d7d1f12b0a0d28b0",
-   "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-   "summary": [
-    "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 130 # Comments: 30"
-   ],
-   "source": "Hacker News",
-   "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-   "image": null,
-   "published_at": "2026-12-06T21:26:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "57f715b73365de5925c5a76decefb04a4f094f24",
-   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
    "summary": [
     "This was probably inevitable."
    ],
@@ -245,45 +522,6 @@
    "related": []
   },
   {
-   "id": "cd4c629de4105b5998adc720a217ba96d762dd86",
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "summary": [
-    "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 277 # Comments: 274"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "image": null,
-   "published_at": "2026-12-06T20:29:13Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9365393c5cb822b2396b0d08bd9b01a663cc693e",
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "summary": [
-    "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 609 # Comments: 350"
-   ],
-   "source": "Hacker News",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "image": null,
-   "published_at": "2026-12-06T20:21:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0d84139e1919899a5604d5b8ecb750c03deea458",
-   "title": "How fast can you break an elliptic curve?",
-   "summary": [
-    "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 257 # Comments: 76"
-   ],
-   "source": "Hacker News",
-   "url": "https://ecdlp.live/",
-   "image": null,
-   "published_at": "2026-12-06T17:44:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "50fd1e7c83d750d7bba06a35332455827ec139e0",
    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
    "summary": [
@@ -297,19 +535,6 @@
    "related": []
   },
   {
-   "id": "489fd6c2b96bf4ebc0ad41ea1ec46f3a80094715",
-   "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-   "summary": [
-    "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 123 # Comments: 81"
-   ],
-   "source": "Hacker News",
-   "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-   "image": null,
-   "published_at": "2026-12-06T16:38:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "fb3623615be25da79a5e8b7820aa8643824c6ee8",
    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
    "summary": [
@@ -319,139 +544,6 @@
    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "image": null,
    "published_at": "2026-12-06T16:32:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "dd9280183a50a4058c6729306fd3aa0fa9d992c6",
-   "title": "Cracking the cryptogram in a Zürich law firm's window",
-   "summary": [
-    "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 499 # Comments: 79"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-   "image": null,
-   "published_at": "2026-12-06T16:20:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "51c7177b307cdd767665aee1d98d7f79a08b29d7",
-   "title": "Making open-source models reliable research assistants for mathematicians",
-   "summary": [
-    "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 868 # Comments: 307"
-   ],
-   "source": "Hacker News",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "image": null,
-   "published_at": "2026-12-06T16:04:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4c1cc20424b6a259e585d5facbe6de0bbc9957b8",
-   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-   "summary": [
-    "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-   "image": null,
-   "published_at": "2026-12-06T16:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0b000fe17a2b00d829cdd431d11193ec5dc4d2f4",
-   "title": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens",
-   "summary": [
-    "Uggs are still in, and you can’t go wrong with Olivia Rodrigo Legos, Lululemon, Roblox or a Lola blanketThe best gifts under $50 and best gifts under $10Get inspired by our full array of guides, including a gift guide for the person who has everything and a guide to cozy gifts.Ho"
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens",
-   "image": "https://i.guim.co.uk/img/media/17687fcdc263ed3f8d3f5808333d84613ae2ef65/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=4f530f465edb858fa0ffc05199781b17",
-   "published_at": "2026-12-06T15:15:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e9bbf077d115feb5fc9de6b9ae3cdf6ebdbeb81b",
-   "title": "UK business secretary rejects calls for new law to regulate AI",
-   "summary": [
-    "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at riskThe business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing.Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting-edge technology being developed abroad at risk."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-   "image": "https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=140&quality=85&auto=format&fit=max&s=d4c2111c8cf5a321cb58e56392802d2d",
-   "published_at": "2026-12-06T10:28:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "60e8cb1e11f104cc24e7e4a311f08a152929266d",
-   "title": "Hits, misses and hidden gems - the games that made 2026",
-   "summary": [
-    "These are the games that caught our attention, and what they told us about the wider video game industry."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-06T10:17:43Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "75a016122ea5a123d019bcad4be67b523d2d5c24",
-   "title": "JTX Sprint-9 Pro review: a powerful, easy-to-use treadmill – with punishing programmes",
-   "summary": [
-    "It shares many of the features of its Club-Pro commercial treadmill, but reduces some of the bulk with a narrower belt and lighter frame, which also help keep costs down.",
-    "The DC motor offers the same 4-horsepower (hp) max output as the Club-Pro’s AC unit, but is quieter and lighter – although not designed to handle continuous 10-16-hour daily operation like a commercial model."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter/2026/dec/06/jtx-sprint-9-pro-treadmill-review",
-   "image": "https://i.guim.co.uk/img/media/2dbe4ba6be0b7cb69551f98b2f8cb8fb6fc102b0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7b3b86e517b383a23467805d742bc100",
-   "published_at": "2026-12-06T10:00:52Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2bdd4de40c4955619e7a519fcfff2d23e5d1a4f4",
-   "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-   "summary": [
-    "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhereAuchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy.",
-    "Running at full capacity, it will consume every year the same amount of electricity as 1.6m typical households.",
-    "But palpable fear and fury are coursing around Auchtertool – and have not been eased by ILI’s offer of 120 jobs at the new datacentre, and 1,000 new apprenticeships."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
-   "image": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7e7dc6d64134e043531542227b73da08",
-   "published_at": "2026-12-06T06:00:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f2053faebd90f81d9861c2552c85aee4e1397ce1",
-   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-   "summary": [
-    "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-05T20:56:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4e3a8ed43e49733cbe3160d4831fcab2b74726ca",
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "summary": [
-    "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "image": null,
-   "published_at": "2026-12-05T20:22:40Z",
    "category": "tech",
    "related": []
   }
