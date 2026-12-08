@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:44:41.065428Z",
+ "generated_at": "2026-12-08T07:35:06.547240Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,6 +24,179 @@
  },
  "stories": [
   {
+   "id": "aef20cff86f621a7147c6f0423d4f65449c7cfac",
+   "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+   "summary": [
+    "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593 Comments URL: https://news.ycombinator.com/item?id=50805124 Points: 0 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+   "image": null,
+   "published_at": "2026-12-08T07:00:38Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "36b582f52c6c2bd3ecba049dcd7fb29999e56a49",
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "summary": [
+    "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 84 # Comments: 10"
+   ],
+   "source": "Hacker News",
+   "url": "https://zhoujingyu.com/nedo/",
+   "image": null,
+   "published_at": "2026-12-08T02:03:23Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ed76bd7023fcf893d62ae0e75884643d6d344685",
+   "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+   "summary": [
+    "Article URL: https://postbirdapp.com/ Comments URL: https://news.ycombinator.com/item?id=50803342 Points: 49 # Comments: 12"
+   ],
+   "source": "Hacker News",
+   "url": "https://postbirdapp.com/",
+   "image": null,
+   "published_at": "2026-12-08T01:55:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8727ab5949e28687638dfea53c0c197dbc35678f",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "summary": [
+    "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 152 # Comments: 22"
+   ],
+   "source": "Hacker News",
+   "url": "https://mrbruh.com/zoom/",
+   "image": null,
+   "published_at": "2026-12-08T01:32:55Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "92d990962796c55eddb71f5b943c07b5a1f9a572",
+   "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+   "summary": [
+    "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check.",
+    "It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
+    "Comments URL: https://news.ycombinator.com/item?id=50802686 Points: 69 # Comments: 24"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+   "image": null,
+   "published_at": "2026-12-08T00:30:19Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "188da2fdeac687715e91adce06308fe1feb8b175",
+   "title": "Beyond the Theorem Economy",
+   "summary": [
+    "Comments URL: https://news.ycombinator.com/item?id=50802424 Points: 84 # Comments: 24"
+   ],
+   "source": "Hacker News",
+   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+   "image": null,
+   "published_at": "2026-12-07T23:56:19Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "93430fa7fde9dda20133d509a488b2bbf5c91b13",
+   "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+   "summary": [
+    "Article URL: https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/ Comments URL: https://news.ycombinator.com/item?id=50802361 Points: 25 # Comments: 17"
+   ],
+   "source": "Hacker News",
+   "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+   "image": null,
+   "published_at": "2026-12-07T23:50:44Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "148977bb0fe7b6aad47f69a85145c19418e20b40",
+   "title": "Let's Make a Theremin",
+   "summary": [
+    "Article URL: https://blog.coredump.cx/p/lets-make-a-theremin Comments URL: https://news.ycombinator.com/item?id=50802312 Points: 35 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+   "image": null,
+   "published_at": "2026-12-07T23:45:13Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6776337bdd4d586b9fceb19590057e7b5e2699b8",
+   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+   "summary": [
+    "So, for the last 12 months I've been building Frostbyte to solve my own problem.Most of my code now is written by Claude or Codex.",
+    "The free plan is one project and 250 tasks to get started and see if Frostbyte works for you.",
+    "The agent only reads & writes plan data through the MCP tools (unless you connect GitHub to link pull requests and isues), and you can always export or delete your data anytime.I'm building it solo from Adelaide, Australia, and its definitely still evolving."
+   ],
+   "source": "Hacker News",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "image": null,
+   "published_at": "2026-12-07T23:38:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2343c14ddcd14833a9a044e3e7ddf4e40b70b45c",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "summary": [
+    "A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "image": null,
+   "published_at": "2026-12-07T23:21:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7cefd60b06a1b1fe4c7b3ee5d3499dd890ca6d6e",
+   "title": "Seven key questions about the UK's social media ban for under-16s",
+   "summary": [
+    "When will the social media ban come in, what's included, how will age checks work and other questions answered."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-07T22:30:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5b791b69acb654e671d83fd149f31a1097f3ccb5",
+   "title": "Social media to be banned for under-16s from May",
+   "summary": [
+    "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-07T22:30:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "81b7bc2ff08e1b9f0743b6c032ae4620178fadc8",
+   "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+   "summary": [
+    "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "image": null,
+   "published_at": "2026-12-07T21:52:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "efa09eb4f9bb97af2424f6e969c089bacd5b09c9",
    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
    "summary": [
@@ -38,9 +211,9 @@
   },
   {
    "id": "70f523d22d62c7b1a3d8e51886385d5f29456bd6",
-   "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
    "summary": [
-    "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 8 # Comments: 1"
+    "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 237 # Comments: 76"
    ],
    "source": "Hacker News",
    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
@@ -50,10 +223,23 @@
    "related": []
   },
   {
+   "id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "summary": [
+    "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-07T21:16:30Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "80c9984d9231569322e3f69c5d8d13789cfc9672",
    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
    "summary": [
-    "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 78 # Comments: 2"
+    "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 557 # Comments: 127"
    ],
    "source": "Hacker News",
    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
@@ -92,7 +278,7 @@
    "id": "a309e17eedca08fc99b44424d29ad084d3ef62fb",
    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
    "summary": [
-    "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 111 # Comments: 38"
+    "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 338 # Comments: 102"
    ],
    "source": "Hacker News",
    "url": "https://cohere.com/blog/transcribe-2",
@@ -102,28 +288,15 @@
    "related": []
   },
   {
-   "id": "5ee9eea34e5709c9ab987cc153e8faea063fe71e",
-   "title": "Disruption with GitHub Actions",
+   "id": "fc0bbad9bc8e110c484edb5118a47dd279989146",
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
    "summary": [
-    "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 70 # Comments: 32"
+    "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 299 # Comments: 69"
    ],
    "source": "Hacker News",
-   "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+   "url": "https://defyallchallenges.com/",
    "image": null,
-   "published_at": "2026-12-07T19:30:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d07eeac9488366ff053a8249bf281120fb664c72",
-   "title": "Security Incident Follow-Up",
-   "summary": [
-    "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 21 # Comments: 5"
-   ],
-   "source": "Hacker News",
-   "url": "https://hex.pm/blog/security-incident-follow-up",
-   "image": null,
-   "published_at": "2026-12-07T18:57:37Z",
+   "published_at": "2026-12-07T19:11:24Z",
    "category": "tech",
    "related": []
   },
@@ -154,30 +327,15 @@
    "related": []
   },
   {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Is Learning a Waste of Time?",
+   "id": "2b670a08f7cc20f6fa3d9f2b49fe16fc0b878056",
+   "title": "Elon Musk’s Tesla and SpaceX end merger talks",
    "summary": [
-    "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit.",
-    "How are we supposed to know what won't just be made obsolete by a smarter computer?The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them.",
-    "Do I start a poop scooping business or something?How am I supposed to know what to invest my time into career-wise when things are changing so quickly?"
+    "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies.In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported."
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50797973",
-   "image": null,
-   "published_at": "2026-12-07T17:37:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f0a050573b820a8eedea992374b8cb07d76658bf",
-   "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-   "summary": [
-    "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.runconverge.com/careers/product-engineer",
-   "image": null,
-   "published_at": "2026-12-07T17:01:25Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+   "image": "https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=3f159849b7bbe357d76f85f5eb830df0",
+   "published_at": "2026-12-07T18:08:42Z",
    "category": "tech",
    "related": []
   },
@@ -185,7 +343,7 @@
    "id": "5dac6f6675118c17c9bf07e712d1d735433b3a98",
    "title": "They are vibecoding in the field",
    "summary": [
-    "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 305 # Comments: 182"
+    "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 527 # Comments: 293"
    ],
    "source": "Hacker News",
    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
@@ -225,7 +383,7 @@
    "id": "a145a27b7a1d36ad80da2e0ea93bfdb2cc827ae7",
    "title": "GitHub needs collective moderation primitives",
    "summary": [
-    "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 152 # Comments: 71"
+    "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 202 # Comments: 111"
    ],
    "source": "Hacker News",
    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
@@ -251,38 +409,12 @@
    "id": "54e6ee77c4abefcebc5934dc6db8d582a72024c3",
    "title": "Small acts of kindness matter more than you think (2023)",
    "summary": [
-    "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 177 # Comments: 118"
+    "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 344 # Comments: 204"
    ],
    "source": "Hacker News",
    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
    "image": null,
    "published_at": "2026-12-07T16:44:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4c5e91a61efa128ccb654523fda075972e2a2baf",
-   "title": "Little Snitch 7 is available",
-   "summary": [
-    "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 199 # Comments: 111"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.obdev.at/products/littlesnitch/index.html",
-   "image": null,
-   "published_at": "2026-12-07T16:35:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2431274af3c43b312a33ec5172e8df733624f9f1",
-   "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-   "summary": [
-    "Article URL: https://arxiv.org/abs/2612.07426 Comments URL: https://news.ycombinator.com/item?id=50797112 Points: 136 # Comments: 73"
-   ],
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.07426",
-   "image": null,
-   "published_at": "2026-12-07T16:26:54Z",
    "category": "tech",
    "related": []
   },
@@ -300,28 +432,17 @@
    "related": []
   },
   {
-   "id": "c89160626087da561aab5c09743fd0072d4ba209",
-   "title": "Bento: Take Software Apart",
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "summary": [
-    "Article URL: https://takeitapart.app/ Comments URL: https://news.ycombinator.com/item?id=50796407 Points: 136 # Comments: 56"
+    "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes.",
+    "And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.I think the user's domain knowledge and the model's ability almost fully determine the quality of the work.",
+    "With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example)."
    ],
    "source": "Hacker News",
-   "url": "https://takeitapart.app/",
+   "url": "https://news.ycombinator.com/item?id=50796504",
    "image": null,
-   "published_at": "2026-12-07T15:30:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "25748569bd8d9f9bccb2bacec5f358ace0dcf00d",
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "summary": [
-    "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 140 # Comments: 53"
-   ],
-   "source": "Hacker News",
-   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "image": null,
-   "published_at": "2026-12-07T15:19:41Z",
+   "published_at": "2026-12-07T15:39:06Z",
    "category": "tech",
    "related": []
   },
@@ -348,19 +469,6 @@
    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
    "image": null,
    "published_at": "2026-12-07T14:33:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b8cf42f2cd084d35c19328bbca68bcb0fa4e9b0d",
-   "title": "Materia-UI: A Final Fantasy VII UI component library",
-   "summary": [
-    "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 660 # Comments: 133"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.materia-ui.com/",
-   "image": null,
-   "published_at": "2026-12-07T14:32:15Z",
    "category": "tech",
    "related": []
   },
@@ -404,19 +512,6 @@
    "related": []
   },
   {
-   "id": "9358910592b9e3f99646be7d285f8488c7c873b5",
-   "title": "The Flattening of Culture Enters the A.I. Era",
-   "summary": [
-    "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 146 # Comments: 114"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-   "image": null,
-   "published_at": "2026-12-07T13:37:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "969bf6af002b9e01c2a80e5904393dbac4ffebf9",
    "title": "AI is raising concerns over digital security: tell us how you are responding",
    "summary": [
@@ -426,19 +521,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
    "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/559_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=ef031e74096f7c929ea68a07cb7d8ea8",
    "published_at": "2026-12-07T13:16:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b1a40cbb30124a4131315fdc15d5658856753e5d",
-   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-   "summary": [
-    "Article URL: https://www.int08h.com/post/p-256-obituary/ Comments URL: https://news.ycombinator.com/item?id=50794739 Points: 244 # Comments: 91"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.int08h.com/post/p-256-obituary/",
-   "image": null,
-   "published_at": "2026-12-07T13:02:00Z",
    "category": "tech",
    "related": []
   },
@@ -456,33 +538,6 @@
    "related": []
   },
   {
-   "id": "aeba406b47f224b641e18f8e4e48e55e32de7214",
-   "title": "Tesla and SpaceX end talks over merger",
-   "summary": [
-    "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-...https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...",
-    "Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 275 # Comments: 428"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-   "image": null,
-   "published_at": "2026-12-07T12:12:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f8744f43e4916c216ec9d962d853af325ae9e702",
-   "title": "Critical Vulnerability Chain in TeamViewer Clients",
-   "summary": [
-    "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 491 # Comments: 129"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-   "image": null,
-   "published_at": "2026-12-07T11:35:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "7e6dd98f875f246f95bdc046740a3c425f3cbf94",
    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
    "summary": [
@@ -492,58 +547,6 @@
    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "image": null,
    "published_at": "2026-12-06T21:42:49Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "57f715b73365de5925c5a76decefb04a4f094f24",
-   "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-   "summary": [
-    "This was probably inevitable."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-   "image": null,
-   "published_at": "2026-12-06T21:03:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2a38e38936a20da8e7588da22249d0b6720346e8",
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "summary": [
-    "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-   "image": null,
-   "published_at": "2026-12-06T20:29:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "50fd1e7c83d750d7bba06a35332455827ec139e0",
-   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-   "summary": [
-    "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-   "image": null,
-   "published_at": "2026-12-06T17:05:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fb3623615be25da79a5e8b7820aa8643824c6ee8",
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-   "summary": [
-    "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-   "image": null,
-   "published_at": "2026-12-06T16:32:36Z",
    "category": "tech",
    "related": []
   }
