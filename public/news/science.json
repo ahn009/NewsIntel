@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T05:33:35.328872Z",
- "story_count": 17,
+ "generated_at": "2026-12-09T20:38:19.627523Z",
+ "story_count": 19,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,94 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "5a2b142184c55eb3c71d6d17c9b6775e7725642b",
+   "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+   "summary": [
+    "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away.",
+    "Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture.",
+    "This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed earthquakes."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+   "image": null,
+   "published_at": "2026-12-09T12:31:22Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "259d7f7a2d8898736e5508e484ee9f90b5ae24d1",
+   "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+   "summary": [
+    "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers.",
+    "Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down.",
+    "The findings suggest that these prehistoric predators used their powerful necks to slice through meat with remarkable efficiency."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+   "image": null,
+   "published_at": "2026-12-09T11:45:25Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "7e423f351a8077dad85c23cd6c60e0ac0905213e",
+   "title": "Tiny footprints lead to new nests of the elusive dormouse",
+   "summary": [
+    "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T11:25:28Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "ac07b674672b18914bca45e199cf323c00e3c490",
+   "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+   "summary": [
+    "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake.",
+    "A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measurements, and DNA analysis.",
+    "The newly identified species inhabits Mexico’s cloud forests, where it may already be threatened by habitat loss and climate change."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+   "image": null,
+   "published_at": "2026-12-09T11:23:12Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "9f2b4bf72b64d7055613a850a96b735057823a80",
+   "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+   "summary": [
+    "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects.",
+    "Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+   "image": null,
+   "published_at": "2026-12-09T11:01:58Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "ad82b0754395ea3ba74e51b16ce80b3059a3f048",
+   "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+   "summary": [
+    "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T06:04:41Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "3385ca83a4f5499bbe3faf766188fbdc36d51fdb",
    "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
@@ -102,6 +187,19 @@
    "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-08T16:16:32Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "c2779c84a218d866c8f19cb89f4843ceac033efe",
+   "title": "AI told the BBC how to build and detonate a bomb",
+   "summary": [
+    "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-08T15:35:55Z",
    "category": "science",
    "related": []
   },
@@ -186,76 +284,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-08T11:07:32Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "ee29415c7e404bdffaf68c848631524e030d8ded",
-   "title": "Popular sweeteners may have hidden effects that last for generations",
-   "summary": [
-    "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations.",
-    "Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety in humans."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-   "image": null,
-   "published_at": "2026-12-08T04:37:14Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "f20750b616429a72cf39376b7a0f2b6483a44bdf",
-   "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-   "summary": [
-    "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals.",
-    "The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-   "image": null,
-   "published_at": "2026-12-08T03:20:21Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "f7428314b5fd54be6b9dc88857a27ca3910bc2ff",
-   "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-   "summary": [
-    "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements.",
-    "Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a human hair.",
-    "The achievement pushes the boundaries of quantum physics and could help scientists finally determine whether gravity obeys quantum rules."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-   "image": null,
-   "published_at": "2026-12-08T00:42:14Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "6254857cd9c32f3d65e6a4adad39c813000b01bc",
-   "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-   "summary": [
-    "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability.",
-    "The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-   "image": null,
-   "published_at": "2026-12-08T00:25:16Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "9ed78abba355af297fef05a767406cece7ade5ed",
-   "title": "AI told the BBC how to build and detonate a bomb",
-   "summary": [
-    "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-07T23:02:57Z",
    "category": "science",
    "related": []
   }

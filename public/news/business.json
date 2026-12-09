@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T05:33:35.328599Z",
- "story_count": 14,
+ "generated_at": "2026-12-09T20:38:19.627240Z",
+ "story_count": 21,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,126 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "e52a76a8f1c841ea74ec972000528aa95f9286b6",
+   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+   "summary": [
+    "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T20:30:14Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "3a1a5401338e95df023ab45609603b3b250c5201",
+   "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+   "summary": [
+    "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T19:28:25Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "b62d51bc748bcc7ebb50373e72813f8b2dbd35e5",
+   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+   "summary": [
+    "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T19:12:42Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "8dae92accb6f583563c9852e8d8b7c9ce3f2fafb",
+   "title": "Third of adults struggle financially, survey says",
+   "summary": [
+    "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%)."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T15:52:06Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "cc6362d5eb07687ca9159a862f16a17eb567e721",
+   "title": "Living wage campaign sets higher rate for 2027",
+   "summary": [
+    "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T15:40:05Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "2e80cff6898270957ab93561c57729c7bee79669",
+   "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+   "summary": [
+    "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T14:44:10Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "77745cc3ce974d5599c8cf81e1cfd41e3e7d23b1",
+   "title": "L&G confirms it will lose more than 300 staff",
+   "summary": [
+    "The latest announcement is part of the company's job cuts plan unveiled in September."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T11:17:27Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "f1c3b134c7caf0d0e4a1f559dd2bce1bd7c16fce",
+   "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+   "summary": [
+    "Reports say Harp contacted members of central bank’s board days before vote that is expected to raise ratesAn aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the central bank was due to vote on borrowing costs, according to reports.Natalie Harp, the US president’s executive assistant, emailed members of the Federal Reserve’s board over the weekend, according to CNBC."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "image": "https://i.guim.co.uk/img/media/f5ba7fb9893245be78209a25dbfb677e5bcbc0a3/55_326_3682_2947/master/3682.jpg?width=140&quality=85&auto=format&fit=max&s=5ac76a9e46b7808132008baa4a52eb76",
+   "published_at": "2026-12-09T11:06:49Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "b856f65b4820d1d939842e13a09d6a40ced1ef2e",
+   "title": "Advocates push to delay Snap cuts as states brace for billions in costs",
+   "summary": [
+    "Cuts to Snap were shifted to states, which are expected to face billion-dollar bills as early as October 2027."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
+   "image": "https://i.guim.co.uk/img/media/09c1984ecc86e213bf887a48b27dff8b9394cb3b/604_0_3441_2753/master/3441.jpg?width=140&quality=85&auto=format&fit=max&s=9658970db78979e37a2a4ac185bab273",
+   "published_at": "2026-12-09T11:00:38Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "70ceee07030895ab13015695645d74b4f5091da4",
    "title": "Ferrari boss says controversial EV was launched in wrong colour",
@@ -32,22 +149,53 @@
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-09T04:23:48Z",
+   "published_at": "2026-12-09T09:57:07Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "807dd9728296b38eacde89552cd7200c21e11714",
+   "title": "'Oil costs are so high I boil a kettle to wash up'",
+   "summary": [
+    "With oil prices high, resident and businesses are having to find new ways to save money."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T06:38:04Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "b04aca7c46ab0bc90da8e4c7196c295b92c3b76d",
+   "title": "Could climate change push up sugar prices?",
+   "summary": [
+    "Slough sugar factory warns climate change could drive up prices."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-09T06:25:53Z",
    "category": "business",
    "related": []
   },
   {
    "id": "c6e7e2a8bbe08cba20d4d890782d6fd5c11d738d",
-   "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "title": "Are you one of the millions who will get a £10 Christmas bonus?",
    "summary": [
-    "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas."
+    "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas."
    ],
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-09T00:00:11Z",
    "category": "business",
-   "related": []
+   "related": [
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
   },
   {
    "id": "6199a2357748dcf28498a069e558a5cff06caee8",
@@ -63,15 +211,15 @@
    "related": []
   },
   {
-   "id": "4daba9c56ab96c68c6fb288ca202330f9c6bf0fc",
-   "title": "'Don't go without', says council in festive food offer",
+   "id": "fc62cb2742f4d022457f30ef25d1d377b28dad9e",
+   "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
    "summary": [
-    "Hot meals and free hampers are among the support on offer in Wolverhampton."
+    "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok."
    ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T13:56:50Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "image": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=140&quality=85&auto=format&fit=max&s=d919f3b69f16f534074bde87529dc821",
+   "published_at": "2026-12-08T14:52:05Z",
    "category": "business",
    "related": []
   },
@@ -150,58 +298,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
    "image": "https://i.guim.co.uk/img/media/fcb09a179f54c2f987f36d45f4211349cde01863/600_0_6000_4800/master/6000.jpg?width=140&quality=85&auto=format&fit=max&s=ced74c13cee0e1b642f7c3d29bed2f45",
    "published_at": "2026-12-08T11:00:48Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "f15eb0a94645458f1715834d2ce741dd6e5f64e0",
-   "title": "Moment French billionaire is slapped in the face as he arrives at court",
-   "summary": [
-    "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T02:05:35Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "34dab93657bd23bcb051d7808bb69bfd54c21412",
-   "title": "More than 10,000 homes built on flood-risk land this year",
-   "summary": [
-    "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T01:30:12Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "583b0758d7124b3cda259c9be67611169a3e819e",
-   "title": "Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’",
-   "summary": [
-    "£4.7bn Your first home plan will leave ownership out of reach for millions of private renters, says thinktank‘It’s hard to accept’: UK tenants despair as rising rents push buying a home further awayMost of those poised to benefit from Andy Burnham’s flagship scheme to help first-time buyers are already able to get on the property ladder, and it could encourage them to spend more on a “pricey” new-build, a leading thinktank has warned.The Resolution Foundation said on Tuesday that the way the government’s Your first home loan scheme for England had been designed meant that “home ownership will remain out of reach to millions of private renters with limited savings and without access to the bank of mum and dad”."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation",
-   "image": "https://i.guim.co.uk/img/media/06c0391205962d943942dedaaec068d59cff343a/804_685_2700_2161/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=ee395dc3eb51887946bbe4cb6d92d763",
-   "published_at": "2026-12-08T00:01:44Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "2b670a08f7cc20f6fa3d9f2b49fe16fc0b878056",
-   "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-   "summary": [
-    "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies.In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-   "image": "https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=3f159849b7bbe357d76f85f5eb830df0",
-   "published_at": "2026-12-07T18:08:42Z",
    "category": "business",
    "related": []
   }
