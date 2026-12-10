@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T20:38:19.627523Z",
- "story_count": 19,
+ "generated_at": "2026-12-10T09:24:59.685908Z",
+ "story_count": 11,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,22 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "737ef66f8b6d3e1c915a63529a1f0391cce5de15",
+   "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+   "summary": [
+    "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-10T00:31:09Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "5a2b142184c55eb3c71d6d17c9b6775e7725642b",
    "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
@@ -161,129 +174,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-09T01:21:51Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "b380659ff84d2262b9a8971a15850cc94a6fb0f6",
-   "title": "Why are data centres such a big deal in Scotland?",
-   "summary": [
-    "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T18:33:33Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "0cd37ddf4d6b2c2d269b7afd8bac266f005f87e3",
-   "title": "Huge clouds of river foam 'occurred naturally'",
-   "summary": [
-    "It comes after concerns were previously raised about pennywort in the same stretch of water."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T16:16:32Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "c2779c84a218d866c8f19cb89f4843ceac033efe",
-   "title": "AI told the BBC how to build and detonate a bomb",
-   "summary": [
-    "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T15:35:55Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "a828fe881e216c466736a8cf46645ed482c34bf2",
-   "title": "Saturn’s icy moon may be making alien life easier to find",
-   "summary": [
-    "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier.",
-    "Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains.",
-    "If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-   "image": null,
-   "published_at": "2026-12-08T13:42:23Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "ab9ae5118231fb1e06f25d2e1b49b60700bcdc66",
-   "title": "Your brain has a hidden filter that helps decide which memories to keep",
-   "summary": [
-    "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget.",
-    "The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-   "image": null,
-   "published_at": "2026-12-08T13:25:08Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "ff99adc36b4a7071e2dd8c1aad861c62ef412bd8",
-   "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
-   "summary": [
-    "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing.",
-    "The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-   "image": null,
-   "published_at": "2026-12-08T12:49:00Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "9e187bba8b9b38426cffd1ce53ec17f3aa2bd5d4",
-   "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-   "summary": [
-    "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated.",
-    "The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-   "image": null,
-   "published_at": "2026-12-08T12:19:50Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "0b9a30db3104191dbf705cd6916572035aabff00",
-   "title": "Scientists discover the body’s hidden “off switch” for inflammation",
-   "summary": [
-    "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease, and other chronic conditions.",
-    "The researchers discovered that tiny fat-derived molecules called epoxy-oxylipins act as natural brakes on the immune system, preventing the excessive buildup of immune cells that can drive chronic inflammation and tissue damage."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
-   "image": null,
-   "published_at": "2026-12-08T11:16:57Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "07e72990801bf8796b5d92e8424ee79e2a7e86e1",
-   "title": "'Serious concerns' over drone factory expansion plans",
-   "summary": [
-    "Some Semley residents say they fear for their safety over plans to expand a military drone factory."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T11:07:32Z",
    "category": "science",
    "related": []
   }

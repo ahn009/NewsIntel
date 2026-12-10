@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:38:19.626765Z",
+ "generated_at": "2026-12-10T09:24:59.684905Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,9 +20,375 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "85d2304eb2e9639a4f5d0ac782719db8fdfca59f",
+   "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "summary": [
+    "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-10T08:18:07Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7d1bbed6d41fa0675e897990825141a3664b6be7",
+   "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+   "summary": [
+    "Article URL: https://lapcatsoftware.com/articles/2026/12/3.html Comments URL: https://news.ycombinator.com/item?id=50834526 Points: 58 # Comments: 3"
+   ],
+   "source": "Hacker News",
+   "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+   "image": null,
+   "published_at": "2026-12-10T06:51:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c581b66a0838e30eab9f80b81317e8851de17112",
+   "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+   "summary": [
+    "Article URL: https://github.com/apple-aiml-research/ml-simplefold Comments URL: https://news.ycombinator.com/item?id=50834275 Points: 12 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/apple-aiml-research/ml-simplefold",
+   "image": null,
+   "published_at": "2026-12-10T06:20:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d06ed33b7941001895361ef091059ae7415d7bc6",
+   "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now?",
+   "summary": [
+    "Businesses from Woolworths to Australia Post are battling hacks."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained",
+   "image": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e19d07c550889f09a9c5abea2ef61a46",
+   "published_at": "2026-12-10T06:07:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "dc3278902414a25293ffa06442e013b3f312759e",
+   "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+   "summary": [
+    "an introduction to magical technology known as ultra-wideband(uwb).",
+    "Comments URL: https://news.ycombinator.com/item?id=50833907 Points: 24 # Comments: 12"
+   ],
+   "source": "Hacker News",
+   "url": "https://awill.co/uwb-pt1",
+   "image": null,
+   "published_at": "2026-12-10T05:26:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c90ae25b73dd280963fac0371bc86f377ca7a417",
+   "title": "Run iOS 27 as an App on Android",
+   "summary": [
+    "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 222 # Comments: 83"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/tiann/iDroid",
+   "image": null,
+   "published_at": "2026-12-10T04:39:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1eeca6e0621d7e85e9deaed34c40a9b34d51cbbd",
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "summary": [
+    "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 324 # Comments: 214"
+   ],
+   "source": "Hacker News",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "image": null,
+   "published_at": "2026-12-10T04:24:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e48dacd50913994f1ae318a049d24149d3f12e22",
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "summary": [
+    "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 211 # Comments: 121"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "image": null,
+   "published_at": "2026-12-10T02:39:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0ecba7bc17e68bd029649c5483d12fd0b80511ca",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "summary": [
+    "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "image": null,
+   "published_at": "2026-12-10T02:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f9807530e89321d2015523b521f749a36575c396",
+   "title": "Labour investigating after ‘cyber incident’ hits party systems",
+   "summary": [
+    "Spokesperson says some member systems and campaigning tools taken offline while party finds out if personal information affectedThe Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools.A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken steps to contain it”."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+   "image": "https://i.guim.co.uk/img/media/267d1653eb3db1b6889df9caeff4d4dbd268dc77/1705_0_8599_6880/master/8599.jpg?width=140&quality=85&auto=format&fit=max&s=7c0f55a85e8fd3abd94b0c7fa6936d70",
+   "published_at": "2026-12-10T01:10:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "32bd2eb2a5cc8197cd5e4a6d90db57576897075e",
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "summary": [
+    "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 165 # Comments: 36"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "image": null,
+   "published_at": "2026-12-10T01:10:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "31333bd81bd680c654ecf4f69e292d92b6feeb22",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "summary": [
+    "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "image": null,
+   "published_at": "2026-12-10T00:38:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c44557f980cb2e03f9851611458c7a60d5abfece",
+   "title": "Oil Wells Hidden in Plain Sight in L.A",
+   "summary": [
+    "Article URL: https://lamag.com/technology/hidden-oil-wells/ Comments URL: https://news.ycombinator.com/item?id=50831582 Points: 71 # Comments: 30"
+   ],
+   "source": "Hacker News",
+   "url": "https://lamag.com/technology/hidden-oil-wells/",
+   "image": null,
+   "published_at": "2026-12-10T00:34:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0fd77dbf1b86c06afb957d826609f95044fc114b",
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "summary": [
+    "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 173 # Comments: 71"
+   ],
+   "source": "Hacker News",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "image": null,
+   "published_at": "2026-12-10T00:10:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "11aa50837527b2a38eb7f11e7334783e7a4d1b78",
+   "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+   "summary": [
+    "Quarterly report reveals new pay structure for CEO and retention bonuses for executives handling the scandalNvidia filed its delayed quarterly report with the US securities regulator on Wednesday, meeting an extended deadline.",
+    "(Bloomberg estimates Huang’s net worth at $111bn.) Continue reading..."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+   "image": "https://i.guim.co.uk/img/media/a1b43c836560f7d0f025e7e43e37d7472e9ef9bf/648_0_6481_5185/master/6481.jpg?width=140&quality=85&auto=format&fit=max&s=e0876a6c46dabff584a23a72af65b571",
+   "published_at": "2026-12-09T23:38:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1db8ea321cad7f85874c6767bc97434a736e3eed",
+   "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+   "summary": [
+    "Communications minister Anika Wells says ban is having ‘real impact’, but for some teenagers the change has barely registered Get our breaking news email, free app or daily news podcastAddison Grant hasn’t thought about Australia’s under-16s social media ban in the past few months.“These days I don’t really think about it that much because it hasn’t really affected me,” the 14-year-old from Perth said."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+   "image": "https://i.guim.co.uk/img/media/ba4f4efc378ff6fd7354bd8d295fd49c598e41b2/916_0_4698_3761/master/4698.jpg?width=140&quality=85&auto=format&fit=max&s=a246a58034935513a88398d19125e571",
+   "published_at": "2026-12-09T22:43:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0dfeae552718287d797432d3c76f2b4c073997b3",
+   "title": "Amazon trials step-climbing robot delivery dog in Texas",
+   "summary": [
+    "Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial dronesIt has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+   "image": "https://i.guim.co.uk/img/media/a8ac0c628c0ea994b50764c2243764ad5f67d160/2196_0_2924_2339/master/2924.jpg?width=140&quality=85&auto=format&fit=max&s=3d3c4ecce75da78dd5cd05ad2a886b14",
+   "published_at": "2026-12-09T22:39:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ce6623aceb7dac4f70d6132616788822007e28de",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "summary": [
+    "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "image": null,
+   "published_at": "2026-12-09T22:26:39Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "386249681c5e7a2b357d5a6efca5bb4857f80e36",
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "summary": [
+    "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "image": null,
+   "published_at": "2026-12-09T22:19:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f4d0bb4938f25005f01da82093b5daf35fb150c8",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "summary": [
+    "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "image": null,
+   "published_at": "2026-12-09T21:48:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9331acf43550d4640a21447201f6d6c205df4a6e",
+   "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+   "summary": [
+    "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+   "image": null,
+   "published_at": "2026-12-09T21:43:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0308e45488a425aa6a3201238c72967bd6ac7e88",
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "summary": [
+    "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 417 # Comments: 201"
+   ],
+   "source": "Hacker News",
+   "url": "https://olo-desktop.com/",
+   "image": null,
+   "published_at": "2026-12-09T21:29:44Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0cbb3cff3688082296398fcbc5d39e1a88b85b58",
+   "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+   "summary": [
+    "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselvesExecutives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has said.The Democratic senator for Massachusetts – poised to become chair of the Senate banking committee – issued a stark warning against allowing technology companies and executives to regulate themselves in a speech on Wednesday."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+   "image": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=140&quality=85&auto=format&fit=max&s=1c48daa823bbdc70dd1dc1205882b33e",
+   "published_at": "2026-12-09T21:20:38Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6c9de9b35b721262ff0cbd18ee50a142c62d9d50",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "summary": [
+    "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "image": null,
+   "published_at": "2026-12-09T21:17:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1717187d115910c96bd9b94b74c42a147f663c02",
+   "title": "After Oakland installed classroom air purifiers, kids missed less school",
+   "summary": [
+    "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 586 # Comments: 281"
+   ],
+   "source": "Hacker News",
+   "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+   "image": null,
+   "published_at": "2026-12-09T21:16:45Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0032c2ba63d6c14abc6dc2568a3aa6cfa4a672d9",
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "summary": [
+    "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 234 # Comments: 97"
+   ],
+   "source": "Hacker News",
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "image": null,
+   "published_at": "2026-12-09T21:03:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1eb0fd16f6a873ddcd9bb94710fe538cb18e4a67",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "summary": [
+    "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "image": null,
+   "published_at": "2026-12-09T20:53:13Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a507283dc2b1daef87249a6451ea26430d42334a",
+   "title": "Plants That Live Off Fungi",
+   "summary": [
+    "Article URL: https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html Comments URL: https://news.ycombinator.com/item?id=50828344 Points: 108 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+   "image": null,
+   "published_at": "2026-12-09T20:29:36Z",
+   "category": "tech",
+   "related": []
+  },
   {
    "id": "ad9d8f6b5aa97927c0fdba4b9d94010dce64b251",
    "title": "You might be able to get an iPhone Duo for the holidays after all",
@@ -53,12 +419,25 @@
    "id": "01e446e724c0b8e22771bf0eefcb7338eb489436",
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
    "summary": [
-    "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 50 # Comments: 3"
+    "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 561 # Comments: 215"
    ],
    "source": "Hacker News",
    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
    "image": null,
    "published_at": "2026-12-09T19:55:07Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "04e613035d9a203233c6a63672ac7119d377616e",
+   "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
+   "summary": [
+    "Exclusive: Ellie Reeves promises support for victims targeted by AI and tech devices in England and WalesWomen and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said.Ellie Reeves has promised victims they will be supported by specially trained prosecutors in England and Wales to tackle a “rapidly evolving” landscape of tech-facilitated violence."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+   "image": "https://i.guim.co.uk/img/media/dadc0404a012f1337ee5302923a7bcae58f0cfcf/1120_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=403ed4d5fc536ffce4337af865601f47",
+   "published_at": "2026-12-09T19:30:06Z",
    "category": "tech",
    "related": []
   },
@@ -92,7 +471,7 @@
    "id": "0d82f49dcbda47c80289ae64c4d6a9aff8aff11b",
    "title": "GPUI Has Its Own Repository",
    "summary": [
-    "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 11 # Comments: 1"
+    "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 235 # Comments: 68"
    ],
    "source": "Hacker News",
    "url": "https://zed.dev/blog/gpui-own-repository",
@@ -133,28 +512,15 @@
    "related": []
   },
   {
-   "id": "68b157f66a25ede060b25be4f57b0504812c46c0",
-   "title": "France bill would jail Monero and crypto-mixer users for five years",
+   "id": "5f4091683812d8c6e67f77b21e3fc8a6af6f664c",
+   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
    "summary": [
-    "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s Comments URL: https://news.ycombinator.com/item?id=50826852 Points: 113 # Comments: 79"
+    "https://torrentfreak.com/images/concord-anthropic-tac.pdf Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 945 # Comments: 519"
    ],
    "source": "Hacker News",
-   "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
    "image": null,
-   "published_at": "2026-12-09T18:48:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "177911766bc54539ce92f11b29dc163eac260c00",
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "summary": [
-    "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435 Points: 81 # Comments: 28"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "image": null,
-   "published_at": "2026-12-09T18:24:12Z",
+   "published_at": "2026-12-09T18:43:50Z",
    "category": "tech",
    "related": []
   },
@@ -162,7 +528,7 @@
    "id": "f9f30098e3a72872c08bfac32d7615866d434b38",
    "title": "Proofs for Free",
    "summary": [
-    "Article URL: https://elm-lang.org/news/proofs-for-free Comments URL: https://news.ycombinator.com/item?id=50826406 Points: 81 # Comments: 18"
+    "Article URL: https://elm-lang.org/news/proofs-for-free Comments URL: https://news.ycombinator.com/item?id=50826406 Points: 210 # Comments: 63"
    ],
    "source": "Hacker News",
    "url": "https://elm-lang.org/news/proofs-for-free",
@@ -175,384 +541,12 @@
    "id": "b0a7e1f9bc06a6c3461304e16f0d48640f60dbfe",
    "title": "The internet needs new locks. Don't let NSA pick them",
    "summary": [
-    "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 268 # Comments: 71"
+    "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 1053 # Comments: 416"
    ],
    "source": "Hacker News",
    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
    "image": null,
    "published_at": "2026-12-09T18:16:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5c362c3d49b56d6da467482cfbf49cf878c3a1cc",
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "summary": [
-    "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "image": null,
-   "published_at": "2026-12-09T17:50:19Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4b1864f487e59a44f5bd143621304aff8853d2a4",
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "summary": [
-    "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "image": null,
-   "published_at": "2026-12-09T17:47:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1c64fd7c57edf8d8f894ecdd269462d49648f15d",
-   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-   "summary": [
-    "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-09T17:45:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "653aa9a9ff917456e70d140992318997c646c4ef",
-   "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-   "summary": [
-    "Article URL: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ Comments URL: https://news.ycombinator.com/item"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-   "image": null,
-   "published_at": "2026-12-09T17:39:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "204c03e4b3280b418573a8482b831b51809cb50a",
-   "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-   "summary": [
-    "Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-   "image": "https://i.guim.co.uk/img/media/81fcb075f5eb538d8327f56e2ea009632c7e7e2d/567_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=85d09134efd10a8d299801df79c8da5f",
-   "published_at": "2026-12-09T17:11:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7f8934d3c92924eee5e7f2ae21b534b64047f455",
-   "title": "Anthropic tries to block Claude from being used to crack security systems",
-   "summary": [
-    "Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 157 # Comments: 149"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-   "image": null,
-   "published_at": "2026-12-09T17:06:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0c723064f3e2e6a36d400237ee45eab52b8214f8",
-   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-   "summary": [
-    "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50825254 Points: 195 # Comments: 51"
-   ],
-   "source": "Hacker News",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-   "image": null,
-   "published_at": "2026-12-09T17:01:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3e4171c43afe7e24b43a6c8f30f7c91519b57cb4",
-   "title": "David Dorfman’s amazing journey from horror movies to the Nvidia spy scandal",
-   "summary": [
-    "Dorfman was best known for playing Naomi Watts’s creepy son in The Ring.",
-    "How did he end up grilling Jensen Huang about national security?Name: David Dorfman.Age: 33."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/09/david-dorfman-hollywood-horror-ring-jensen-huang-nvidia-hearing",
-   "image": "https://i.guim.co.uk/img/media/f02d7b3981ccddc67540e0fff8e93193d47b2e8b/321_0_2265_1812/master/2265.jpg?width=140&quality=85&auto=format&fit=max&s=a1e70647323f4ba1cefb0672f60c3fae",
-   "published_at": "2026-12-09T17:00:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3539a2a00d2b99380811c0d77e2e7f20293ad11f",
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "summary": [
-    "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-   "image": null,
-   "published_at": "2026-12-09T17:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d9b7fb6e0159739b5a359e46ff6e8cb2ce08880b",
-   "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-   "summary": [
-    "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-   "image": null,
-   "published_at": "2026-12-09T16:44:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e76564c414e579a90f632e6a7581d74e020c4b30",
-   "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-   "summary": [
-    "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Googl"
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-   "image": null,
-   "published_at": "2026-12-09T16:33:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "839ab3447bb19a154d112e2861b299082cf0c75b",
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "summary": [
-    "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "image": null,
-   "published_at": "2026-12-09T16:30:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "12ad480e3b51587858906683d3404987a70d38b8",
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "summary": [
-    "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "image": null,
-   "published_at": "2026-12-09T15:25:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "04378143fd1aa4fde764e5335294fbf1f542eeca",
-   "title": "​How to save Christmas when all the games consoles are sold out",
-   "summary": [
-    "As the festive season creeps closer, getting a console under the tree could be tricky – but there are still plenty of options, from secondhand machines to throwback gaming systems• Don’t get Pushing Buttons delivered to your inbox?",
-    "Or you realise that you’ve invited your extended family to stay and there will be nothing for the kids to do because your old PlayStation 2 just kicked the bucket.",
-    "Well, that depends on your budget, your patience and the vagaries of the global supply chain.If you’re hoping for a new PlayStation 5, good luck."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out",
-   "image": "https://i.guim.co.uk/img/media/58062b60733012b63c836a1df423f0181bd611a8/567_0_6497_5200/master/6497.jpg?width=140&quality=85&auto=format&fit=max&s=852f58852a1eb3a4e5226ce560af06b1",
-   "published_at": "2026-12-09T15:00:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5119909e5ae927f52a41f5ea43c3aaedaf180d47",
-   "title": "27 of the best UK Christmas gifts for 12-year-olds – chosen by 12-year-olds",
-   "summary": [
-    "Flip phones, lip balm, golf clubs and loungewear … tweens know exactly what they want• The best Christmas gifts for teenagers• The best Christmas giftsWhen I asked a group of 12-year-olds about the best gifts for tweens their age, they were very specific.",
-    "No ums and ahs – they knew exactly what they wanted, from lip balm to a new set of golf clubs.So, be warned: if your tween is keen on something, my advice would be to get them to spell it out for you – even better, get them to send you a link.",
-    "And if you have a child who’s a little less forthcoming with their Christmas gift expectations, be grateful to my panel of 12-year-olds for taking the time to help you out (I’m looking at you, kids from John Masefield high school)."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter/2026/dec/09/best-toys-gifts-twelve-year-olds-uk",
-   "image": "https://i.guim.co.uk/img/media/4c8e8139348243443239928bc0fc96429c517af9/0_0_4000_3201/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=631f88a5ff54731c88137e6d5447ca35",
-   "published_at": "2026-12-09T15:00:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ca703b2957d0a663797ce5fcfccafc8ec9bc4f1b",
-   "title": "Theta – A foundation model trained on neural network weights directly",
-   "summary": [
-    "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 386 # Comments: 140"
-   ],
-   "source": "Hacker News",
-   "url": "https://weightspacelabs.ai/theta/",
-   "image": null,
-   "published_at": "2026-12-09T14:59:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c3184c86bff881eacbb1962ced1df46d759446a8",
-   "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-   "summary": [
-    "Facility the size of 56 football pitches and called a ‘massacre’ of green belt land by Havering residents is projected to need £14.7bn in capital investmentAn east London datacentre set to be one of the biggest developments in Europe will be financed using a cryptocurrency firm linked to the US president, Donald Trump.Digital Reef, a UK developer, plans to build a datacentre the size of 56 football pitches on a 218-hectare (538-acre) swathe of farmland and pastures in east Havering."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
-   "image": "https://i.guim.co.uk/img/media/5e4995a896e3c857e647f342a61e99386d8893db/45_0_3078_2461/master/3078.jpg?width=140&quality=85&auto=format&fit=max&s=18addd14b5c70bd7649a045906ba5131",
-   "published_at": "2026-12-09T14:32:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c019b2654075fa038bf199ff1619a13d1de78c81",
-   "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
-   "summary": [
-    "Music streaming company says it is trimming 5% of its workforce, or about 400 ⁠employees, in a restructuringSpotify said on Wednesday it was trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring as the music industry faces new challenges with generative AI raising piracy concerns.The Swedish music streaming ⁠company also proposed ⁠changes in some ​countries that could affect about 250 roles in 2027, co-CEOs Alex Norström and Gustav Söderström said in a ⁠message to employees that the company later shared in a press release."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
-   "image": "https://i.guim.co.uk/img/media/aa0f6d995448360899574f5f8c796f57ef688aa8/498_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=3e7835148b48d9d62a0a1e3799d0f367",
-   "published_at": "2026-12-09T14:30:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8f15e3915103dea7cafd9ff974c2b531de2dcf68",
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "summary": [
-    "Google has launched its own breed of cute little AI helpers."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "image": null,
-   "published_at": "2026-12-09T14:30:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1db8ea321cad7f85874c6767bc97434a736e3eed",
-   "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
-   "summary": [
-    "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registeredAddison Grant hasn’t thought about Australia’s under-16s social media ban in the past few months.“These days I don’t really think about it that much because it hasn’t really affected me,” the 14-year-old from Perth said."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
-   "image": "https://i.guim.co.uk/img/media/ba4f4efc378ff6fd7354bd8d295fd49c598e41b2/916_0_4698_3761/master/4698.jpg?width=140&quality=85&auto=format&fit=max&s=a246a58034935513a88398d19125e571",
-   "published_at": "2026-12-09T14:00:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e47f2fbf6633cf97ec42d67528c4e22daa572bc2",
-   "title": "‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams",
-   "summary": [
-    "Scammers are everywhere and targeting everyone, experts say – and thinking ‘it won’t happen to me’ is a major risk factor “Mum, I can’t believe you fell for that!” I had nearly transferred more than $1,000 to an unknown bank account thinking it was for my daughter.",
-    "It all started with a text message that had me at “Hey mum”.",
-    "Contact nick.visser@theguardian.com Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
-   "image": "https://i.guim.co.uk/img/media/03b0e7b7ebdfafe03eed9a098d00e7739ea88821/0_0_6141_4912/master/6141.jpg?width=140&quality=85&auto=format&fit=max&s=d143588b6125a62720761c1cef6331ea",
-   "published_at": "2026-12-09T14:00:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a238565ab542e191d5c54f845fdf19b9a3c3ffa1",
-   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-   "summary": [
-    "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "image": null,
-   "published_at": "2026-12-09T14:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4b2c383141850ba1c27be0a8cb2d1d30fb0aa8b5",
-   "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
-   "summary": [
-    "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
-   "image": null,
-   "published_at": "2026-12-09T14:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "db76267bf55263d4aaa477230f84aed662c6d7cb",
-   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-   "summary": [
-    "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-09T13:09:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fc6f7cf2e956b2089d33dff27bda16a4da7a93aa",
-   "title": "Instagram launches algorithm offensive in push to maintain control of Australian feeds",
-   "summary": [
-    "After failing to persuade the government not to proceed with ‘my feed, my way’ reforms, Instagram is pitching the advantages of its algorithm to usersGet our breaking news email, free app or daily news podcastAustralians will be given the option to opt out of their Instagram algorithm from late 2027, but the Meta-owned company is hoping to win users over and maintain the status quo.Instagram has launched a video podcast, ReelTalk, with host and comedian Jimmy Rees discussing the algorithm with the company’s head of product, Tessa Lyons, and featuring questions from guests including singer Dannii Minogue and fitness entrepreneur Kayla Itsines."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/10/instagram-launches-algorithm-offensive-in-push-to-maintain-control-of-australian-feeds",
-   "image": "https://i.guim.co.uk/img/media/c951e833e397919ec46ac236ca6034246d2d7b50/0_0_3934_3149/master/3934.jpg?width=140&quality=85&auto=format&fit=max&s=a298a86d16e3bb77b2adf1378b0f8753",
-   "published_at": "2026-12-09T13:01:39Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "dc20b4ae2d33a1a7d81702935b747783d96f90e4",
-   "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
-   "summary": [
-    "Article URL: https://arxiv.org/abs/2612.13694 Comments URL: https://news.ycombinator.com/item?id=50821821 Points: 97 # Comments: 95"
-   ],
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.13694",
-   "image": null,
-   "published_at": "2026-12-09T12:34:13Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0a9462dc3e7667538be2030bf3596e322c3ee5e5",
-   "title": "Spotify lays off 400 people as part of broad restructuring exercise",
-   "summary": [
-    "Spotify is proposing structural changes that may impact 250 roles next year"
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
-   "image": null,
-   "published_at": "2026-12-09T12:15:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "97ab3d137e140d1f011121bf78f2d2b0dbe05821",
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "summary": [
-    "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach.",
-    "The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]"
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "image": null,
-   "published_at": "2026-12-09T12:00:00Z",
    "category": "tech",
    "related": []
   }

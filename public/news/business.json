@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T20:38:19.627240Z",
- "story_count": 21,
+ "generated_at": "2026-12-10T09:24:59.685574Z",
+ "story_count": 15,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,7 +20,7 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
@@ -32,7 +32,47 @@
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-09T20:30:14Z",
+   "published_at": "2026-12-10T09:23:30Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "360e6d56238522d96a676c8613e0e1291f97b289",
+   "title": "What Jensen Huang's $1 Nvidia salary actually means",
+   "summary": [
+    "In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed \"to reduce his annual base salary to $1\".",
+    "After returning to lead the company he co-founded, Huang agreed to have his base pay cut from a previous salary of $1.5m, and receive no bonuses until 2028."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-10T07:44:17Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "ea429a193e693f00a003518e6e52f91514e9b101",
+   "title": "Can you trim your Christmas food bill?",
+   "summary": [
+    "With the cost of living continuing to put pressure on household budgets, families are looking for ways to enjoy Christmas without spending a fortune."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-10T06:19:52Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "7846b23e5bcc84b6a2770f7d324ff638956bfff9",
+   "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+   "summary": [
+    "Sales of the state's wines have been falling, but dynamic smaller producers are still growing."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-10T00:00:10Z",
    "category": "business",
    "related": []
   },
@@ -45,7 +85,7 @@
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-09T19:28:25Z",
+   "published_at": "2026-12-09T21:05:59Z",
    "category": "business",
    "related": []
   },
@@ -167,19 +207,6 @@
    "related": []
   },
   {
-   "id": "b04aca7c46ab0bc90da8e4c7196c295b92c3b76d",
-   "title": "Could climate change push up sugar prices?",
-   "summary": [
-    "Slough sugar factory warns climate change could drive up prices."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-09T06:25:53Z",
-   "category": "business",
-   "related": []
-  },
-  {
    "id": "c6e7e2a8bbe08cba20d4d890782d6fd5c11d738d",
    "title": "Are you one of the millions who will get a £10 Christmas bonus?",
    "summary": [
@@ -196,110 +223,6 @@
      "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss"
     }
    ]
-  },
-  {
-   "id": "6199a2357748dcf28498a069e558a5cff06caee8",
-   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-   "summary": [
-    "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T15:47:05Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "fc62cb2742f4d022457f30ef25d1d377b28dad9e",
-   "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-   "summary": [
-    "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "image": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=140&quality=85&auto=format&fit=max&s=d919f3b69f16f534074bde87529dc821",
-   "published_at": "2026-12-08T14:52:05Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "78e4231fa89661426d818a53b5376f220990f9f5",
-   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-   "summary": [
-    "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T13:37:16Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "f17abe17082da1537e395005b056b99bb94c1f86",
-   "title": "Trump given NBA championship ring",
-   "summary": [
-    "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T12:59:47Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "179134b1b839805ec601e559af1718dec6a57d3e",
-   "title": "Tories pledge to scrap stamp duty on shares for most companies",
-   "summary": [
-    "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T12:40:14Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "60ab4078206872453445bac110e0057e38c4e246",
-   "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-   "summary": [
-    "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential filesBusiness live – latest updatesNestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the biggest food company in the world.The Swiss company came under attack by the hacking group Emperador, according to Cyberattaque.org."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-   "image": "https://i.guim.co.uk/img/media/a25606dd5a7b0c00c19e111ed675b3669af6b8f9/469_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=47a07251951e1255db3aa6ba6db5a715",
-   "published_at": "2026-12-08T12:00:31Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "e6ed472010244197ad1380b7f0b66a071d637f5e",
-   "title": "India to release bulk whisky held in trade tariff row",
-   "summary": [
-    "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-08T11:13:22Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "646a140862726a381fb0dd9439bf4dd6ca63be7e",
-   "title": "Americans split on whether their quality of life will improve under new Congress, poll finds",
-   "summary": [
-    "Exclusive: People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian foundThe majority of Americans, across party lines, are united in their hope that the new Congress will address affordability and government corruption, but nearly half of those surveyed in a new poll said they were not confident that the change in leadership would make a difference in their quality of life.The new Harris poll, conducted exclusively for the Guardian, shows the challenges Democrats will take on after a historic midterm election gave them control of Congress."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
-   "image": "https://i.guim.co.uk/img/media/fcb09a179f54c2f987f36d45f4211349cde01863/600_0_6000_4800/master/6000.jpg?width=140&quality=85&auto=format&fit=max&s=ced74c13cee0e1b642f7c3d29bed2f45",
-   "published_at": "2026-12-08T11:00:48Z",
-   "category": "business",
-   "related": []
   }
  ]
 }
