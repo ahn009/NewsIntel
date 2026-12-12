@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:43:08.723503Z",
+ "generated_at": "2026-12-12T10:58:34.586715Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,15 +24,230 @@
  },
  "stories": [
   {
-   "id": "33d0a34c992412dff3317e0a094d52ffc05754b3",
-   "title": "Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way",
+   "id": "ce720f7aaa532320a0c47ff94072f3111c09b76d",
+   "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
    "summary": [
-    "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn Comments URL: https://news.ycombinator.com/item?id=50858350 Points: 3 # Comments: 0"
+    "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 6 # Comments: 1"
    ],
    "source": "Hacker News",
-   "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+   "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
    "image": null,
-   "published_at": "2026-12-11T19:56:12Z",
+   "published_at": "2026-12-12T10:20:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "704abe9d6f54f3eeba069a343e770196eb664783",
+   "title": "Humans Have Rights. Machines Do Not",
+   "summary": [
+    "Article URL: https://spectrum.ieee.org/human-vs-machine-rights Comments URL: https://news.ycombinator.com/item?id=50863491 Points: 145 # Comments: 115"
+   ],
+   "source": "Hacker News",
+   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "image": null,
+   "published_at": "2026-12-12T07:46:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5756eef17ec6151349756d11f3f4c8e51a47ad34",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "summary": [
+    "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 131 # Comments: 35"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "image": null,
+   "published_at": "2026-12-12T06:09:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3c41d53a643347913847efbef95dca484003d074",
+   "title": "Notes on the TRACE Act",
+   "summary": [
+    "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 132 # Comments: 43"
+   ],
+   "source": "Hacker News",
+   "url": "https://neilmacintyre.com/posts/trace-act/",
+   "image": null,
+   "published_at": "2026-12-12T05:16:54Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "147cb4a759b2efa0cd49bf278689b410e5c02ed6",
+   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+   "summary": [
+    "Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world.",
+    "It's not a heaps serious idea, but I think it could be really fun!I've contributed to GollyGang/Ready, a VTK/OpenCL app that runs RD simulations from .vti scene files.",
+    "With Claude Code, I turned a lot of my Ready scenes into a web app, so now we can play with RD on any desktop (best with a GPU) or a newish phone."
+   ],
+   "source": "Hacker News",
+   "url": "https://rdui.app",
+   "image": null,
+   "published_at": "2026-12-12T03:38:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "02690a331a4ecd6b381813ee871478e873518941",
+   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+   "summary": [
+    "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 65 # Comments: 21"
+   ],
+   "source": "Hacker News",
+   "url": "https://eraofai.org/",
+   "image": null,
+   "published_at": "2026-12-12T01:34:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c92fdd8effabdc1380a56d57f7f884c7922bd8e7",
+   "title": "How Diplomats See the World",
+   "summary": [
+    "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 267 # Comments: 64"
+   ],
+   "source": "Hacker News",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "image": null,
+   "published_at": "2026-12-12T01:09:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f1c33b68d397ae590fea3d4d51bdabd798c160b9",
+   "title": "Tech Now",
+   "summary": [
+    "Adrienne Murray is in Finland to see how tech is helping reindeer herders."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-12T01:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f94172acd1ba216d42ca17a79b3fd49b43ebb89d",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "summary": [
+    "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "image": null,
+   "published_at": "2026-12-12T00:11:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "43c1d64630ad00f767d41e296219eeff9f56f683",
+   "title": "TensorFlow Enters Maintenance Mode",
+   "summary": [
+    "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 134 # Comments: 29"
+   ],
+   "source": "Hacker News",
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "image": null,
+   "published_at": "2026-12-11T23:26:07Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8d786372dc1e55a0292543c8b4b813bae69d4d8a",
+   "title": "Cosmopolitan v5.0",
+   "summary": [
+    "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 303 # Comments: 70"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "image": null,
+   "published_at": "2026-12-11T23:10:41Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
+    }
+   ]
+  },
+  {
+   "id": "12dc3acea084f60f1014892b199b56c8c612365d",
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "summary": [
+    "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-11T21:49:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6d7f393f599af4d4f6231ba6b7d7c8b7e5cb4cf2",
+   "title": "Detecting unreported random number generation in scientific papers",
+   "summary": [
+    "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 338 # Comments: 71"
+   ],
+   "source": "Hacker News",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "image": null,
+   "published_at": "2026-12-11T21:40:53Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "da950b84f568a330ad0d77c5b8c8617de2880e15",
+   "title": "Portable Markdown – A PDF Alternative",
+   "summary": [
+    "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 421 # Comments: 186"
+   ],
+   "source": "Hacker News",
+   "url": "https://portablemarkdown.com",
+   "image": null,
+   "published_at": "2026-12-11T21:32:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "afae50f19313ab7587e9ef464838ea0842fa2d32",
+   "title": "A kind thing more people should do",
+   "summary": [
+    "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 201 # Comments: 51"
+   ],
+   "source": "Hacker News",
+   "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+   "image": null,
+   "published_at": "2026-12-11T21:23:24Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "summary": [
+    "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 417 # Comments: 187"
+   ],
+   "source": "Hacker News",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "image": null,
+   "published_at": "2026-12-11T21:12:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3e6302f57c08327062430f8bb1e197a5323b23a4",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "summary": [
+    "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "image": null,
+   "published_at": "2026-12-11T20:57:05Z",
    "category": "tech",
    "related": []
   },
@@ -40,7 +255,7 @@
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
    "title": "GPT-6.3 Astra",
    "summary": [
-    "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/ Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 555 # Comments: 282"
+    "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1463 # Comments: 797"
    ],
    "source": "Hacker News",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -53,25 +268,12 @@
    "id": "09702cc7e7c3a749ddd99e5a793b5990d7bd6831",
    "title": "Jank is being renamed to ClojureNative",
    "summary": [
-    "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 126 # Comments: 17"
+    "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 381 # Comments: 71"
    ],
    "source": "Hacker News",
    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
    "image": null,
    "published_at": "2026-12-11T18:53:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b18db20529ba286b62739c98dae19b92b2924da1",
-   "title": "What insurance claims say about Waymo safety",
-   "summary": [
-    "Article URL: https://www.swissre.com/reinsurance/insights/waymo-safety.html Comments URL: https://news.ycombinator.com/item?id=50857341 Points: 107 # Comments: 64"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-   "image": null,
-   "published_at": "2026-12-11T18:51:46Z",
    "category": "tech",
    "related": []
   },
@@ -85,58 +287,6 @@
    "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
    "image": null,
    "published_at": "2026-12-11T18:35:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1190efacf424055bd1c683a3adc71f745b49a957",
-   "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-   "summary": [
-    "Article URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/ Comments URL: https://news.ycombinator.com/item?id=50856949 Points: 30 # Comments: 7"
-   ],
-   "source": "Hacker News",
-   "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-   "image": null,
-   "published_at": "2026-12-11T18:23:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Dark Mode for HN (Request)",
-   "summary": [
-    "Can we have the dark mode for the HN Comments URL: https://news.ycombinator.com/item?id=50856923 Points: 191 # Comments: 104"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50856923",
-   "image": null,
-   "published_at": "2026-12-11T18:20:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "671670422a766f28ea4af14d735103ef33dd6a26",
-   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-   "summary": [
-    "Article URL: https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/ Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 173 # Comments: 40"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-   "image": null,
-   "published_at": "2026-12-11T18:09:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ae19a88457b90da5b799ce9270f91c3634ffed9e",
-   "title": "Crush v1.0.0",
-   "summary": [
-    "Article URL: https://github.com/charmbracelet/crush/releases/tag/v1.0.0 Comments URL: https://news.ycombinator.com/item?id=50856699 Points: 84 # Comments: 63"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-   "image": null,
-   "published_at": "2026-12-11T18:05:42Z",
    "category": "tech",
    "related": []
   },
@@ -157,7 +307,7 @@
    "id": "e0d9baa5f0590c369ed066130b92bfc182fb75c0",
    "title": "Lean is cool, but have you heard of Dafny?",
    "summary": [
-    "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments URL: https://news.ycombinator.com/item?id=50856392 Points: 56 # Comments: 14"
+    "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments URL: https://news.ycombinator.com/item?id=50856392 Points: 218 # Comments: 61"
    ],
    "source": "Hacker News",
    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
@@ -167,49 +317,10 @@
    "related": []
   },
   {
-   "id": "22d7d2ce3f6a98684257ed19b0e3e619eeba756f",
-   "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-   "summary": [
-    "Article URL: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/ Comments URL: https://news.ycombinator.com/item?id=50856305 Points: 43 # Comments: 31"
-   ],
-   "source": "Hacker News",
-   "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-   "image": null,
-   "published_at": "2026-12-11T17:36:09Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8e5982917112e117453ed8c4637341e0f99910c6",
-   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-   "summary": [
-    "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T17:19:25Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1f7456f9b66125e1a6761d94cc06f7d16aa8414f",
-   "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
-   "summary": [
-    "Article URL: https://zeteo.uk/p/revealed-how-uk-police-use-phone Comments URL: https://news.ycombinator.com/item?id=50856029 Points: 337 # Comments: 211"
-   ],
-   "source": "Hacker News",
-   "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
-   "image": null,
-   "published_at": "2026-12-11T17:16:55Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
-   "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "summary": [
-    "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 101 # Comments: 20"
+    "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 208 # Comments: 40"
    ],
    "source": "Hacker News",
    "url": "https://arxiv.org/abs/2509.24372",
@@ -248,7 +359,7 @@
    "id": "0678083552b17b8c805105d497359f32a90a5591",
    "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
    "summary": [
-    "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollutionElon Musk’s massive artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study.Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US."
+    "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollutionElon Musk’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study.Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US."
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
@@ -302,7 +413,7 @@
    "id": "06709e64f54628cee97202b6fb7e0ac91216bf53",
    "title": "Jensen Huang had another bad day in Congress",
    "summary": [
-    "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters."
+    "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
@@ -312,54 +423,17 @@
    "related": []
   },
   {
-   "id": "710c69697d167766eb3d0ccb30c51a82752415f7",
-   "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: Technical books for learning AI?",
    "summary": [
-    "Article URL: https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/ Comments URL: https://news.ycombinator.com/item?id=50854844 Points: 218 # Comments: 79"
+    "I am just curious and wanted to see if anyone has any recommendations for books to learn about AI.",
+    "A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+    "Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 229 # Comments: 107"
    ],
    "source": "Hacker News",
-   "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+   "url": "https://news.ycombinator.com/item?id=50854831",
    "image": null,
-   "published_at": "2026-12-11T15:58:02Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "293e648852302487604b1fb58712cca33694dfd6",
-   "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
-   "summary": [
-    "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 41 # Comments: 2"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
-   "image": null,
-   "published_at": "2026-12-11T15:56:55Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d7a4ae83f47c7ccb745247d88ed3e8a95a0fc105",
-   "title": "Stop the STOP CSAM Act",
-   "summary": [
-    "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 664 # Comments: 210"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-   "image": null,
-   "published_at": "2026-12-11T15:49:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fe45bdcb06191391f6da28adc899c0b989f47a7c",
-   "title": "Radius",
-   "summary": [
-    "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 211 # Comments: 160"
-   ],
-   "source": "Hacker News",
-   "url": "https://earendil.com/posts/radius/",
-   "image": null,
-   "published_at": "2026-12-11T14:57:28Z",
+   "published_at": "2026-12-11T15:57:15Z",
    "category": "tech",
    "related": []
   },
@@ -368,25 +442,12 @@
    "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
    "summary": [
     "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blameAustralian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and servicesYour personal information has been stolen in a cyber-attack.",
-    "Can you sue?Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption.A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”."
+    "Can you sue?Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption systems.A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”."
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
    "image": "https://i.guim.co.uk/img/media/8c379c465b09f3b2941c4d170089bcd2642dfaf3/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f69cf38664ca8b4e32e2b42adaadd72a",
    "published_at": "2026-12-11T14:00:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f18a27d1f426ee29ffc7e4dcae5dc7d31ea59e17",
-   "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
-   "summary": [
-    "Article URL: https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/ Comments URL: https://news.ycombinator.com/item?id=50853105 Points: 39 # Comments: 15"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
-   "image": null,
-   "published_at": "2026-12-11T13:56:48Z",
    "category": "tech",
    "related": []
   },
@@ -400,37 +461,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-11T13:53:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "cf4d9ca11dea4a00f5c8a7fff7967effb212721d",
-   "title": "HashiCorp hasn't updated about the breach since 44 hours",
-   "summary": [
-    "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 306 # Comments: 115"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-   "image": null,
-   "published_at": "2026-12-11T13:44:03Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642"
-    }
-   ]
-  },
-  {
-   "id": "cbb4178523a266779998ceb8863aedd4941964d1",
-   "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
-   "summary": [
-    "Article URL: https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/ Comments URL: https://news.ycombinator.com/item?id=50852616 Points: 46 # Comments: 2"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
-   "image": null,
-   "published_at": "2026-12-11T13:28:31Z",
    "category": "tech",
    "related": []
   },
@@ -459,6 +489,19 @@
    "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
    "image": "https://i.guim.co.uk/img/media/8848b7e1676560b67d0372925eb857b135137cb7/936_0_4629_3704/master/4629.jpg?width=140&quality=85&auto=format&fit=max&s=faaec3831dd5184ef56a8020b9207c66",
    "published_at": "2026-12-11T12:00:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6ed573c85ce69fcdfa701bedeb35257be02c136d",
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "summary": [
+    "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-11T11:15:53Z",
    "category": "tech",
    "related": []
   },
@@ -514,46 +557,6 @@
    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
    "image": null,
    "published_at": "2026-12-11T07:41:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0fa035177b0aa5860dfeec9194377f8b788f7041",
-   "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
-   "summary": [
-    "Half of Dublin’s electricity and 23% of Ireland’s is swallowed by the power-hungry tech units, and anger is buildingLesley Cowper lives on the craggy Atlantic coastline of County Clare in the west of Ireland.",
-    "She has a decent job with a good salary, and yet says she can barely afford to make ends meet.“My energy bills are through the roof,” says Cowper, 57."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
-   "image": "https://i.guim.co.uk/img/media/111f50a433e69e83d2c88fa7f4a257a48e1e2999/330_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5380947c4b28d7f480c63e6416d8c0cf",
-   "published_at": "2026-12-11T07:00:50Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a4bc69d452224f9a51781ceed8a9986f64039906",
-   "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-   "summary": [
-    "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-   "image": null,
-   "published_at": "2026-12-11T06:13:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9c71436062f1c7dda6bc22bc33e6183f8a63df9f",
-   "title": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit",
-   "summary": [
-    "Exclusive: Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping servicesLIVE: Australia cyber-attacks –latest news and updatesAustralian attorney general’s department hit by cyber-attack as Woolworths remains offlineThe cyber-attack that shut down Woolworths’ online shopping was far more extensive than previously reported, Guardian Australia can reveal.Hackers not only forced the supermarket giant to take its website offline, but many of its internal systems were also hit following Tuesday’s cyber-attack on the company."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
-   "image": "https://i.guim.co.uk/img/media/282a5e1b6a7f0007001555046af47265450e9913/286_0_2864_2292/master/2864.jpg?width=140&quality=85&auto=format&fit=max&s=b02193a04d2e3ce5515512860fdab57e",
-   "published_at": "2026-12-11T01:56:36Z",
    "category": "tech",
    "related": []
   }
