@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T10:58:34.587071Z",
- "story_count": 12,
+ "generated_at": "2026-12-13T02:45:07.211451Z",
+ "story_count": 6,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,19 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "87c7978c780483cf7c405181c2944e239d0724d2",
+   "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+   "summary": [
+    "But over the years, Bernie, a palliative care practitioner and prolific home baker, has found her favorite brand, Betty Crocker, has shrunk its box in ways that alter the recipe entirely."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+   "image": "https://i.guim.co.uk/img/media/230381dfdd0827d380cf845e3efb73db90e2ef12/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=4f52e79892b9cfaa5f2e7190a0d1f6fa",
+   "published_at": "2026-12-12T12:00:33Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "dc49e433f109f452137da9137ec1f2c5248fda8d",
    "title": "Free kids' Christmas events at 'challenging time'",
@@ -50,6 +63,19 @@
    "related": []
   },
   {
+   "id": "70de2c08d5f6d88625ae39a10dcc744e66bb2a73",
+   "title": "Lego owner set to take over UK theme park giant",
+   "summary": [
+    "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-12T07:25:38Z",
+   "category": "business",
+   "related": []
+  },
+  {
    "id": "3cd11f1db23dc3a25521b4cdf9b5a5dd98bea7fa",
    "title": "Recycling centre looking to make Christmas more affordable",
    "summary": [
@@ -72,110 +98,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-12T07:05:38Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "f4b3587871c74f0f4beb15094998aebc245f04dd",
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "summary": [
-    "The competition regulator said garages charged more in areas where there were fewer retailers competing."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T13:47:05Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "a52ac117aa0cb4395e6827747074f38d31413e48",
-   "title": "NHS contract with Palantir to cost three times original estimate",
-   "summary": [
-    "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T13:44:53Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "ee9c22dcd4896eb53eed33389a488cd8c0b66617",
-   "title": "We are championing 'overlooked' independent businesses",
-   "summary": [
-    "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T12:29:12Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "9edda6fc5fd71d7f19c970dec8fededae3322723",
-   "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-   "summary": [
-    "Global stock markets fall over fears US will continue to raise interest ratesOil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.The US House of Representatives approved a resolution on Thursday for a fourth time seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-   "image": "https://i.guim.co.uk/img/media/cbd2239021c7a720e039aaa674a556ead408e066/797_0_3867_3094/master/3867.jpg?width=140&quality=85&auto=format&fit=max&s=1d69c713adf034a33f90a5980ed8e88d",
-   "published_at": "2026-12-11T10:10:35Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "296edf304e1b594db8a76d6437ec01c47d330967",
-   "title": "UK economy stalls in October but overall growth robust",
-   "summary": [
-    "The economy failed to grow in October, which was weaker than analysts had expected."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T10:07:51Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "4a40b7158d0f58dba52f18a2cfbf7ebb88ca33f9",
-   "title": "What GWR renationalisation means for passengers",
-   "summary": [
-    "GWR is returning to public ownership, but will fares, delays and overcrowding improve?"
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T06:20:05Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "d04214f03dd774614401427477cea12f42e93724",
-   "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-   "summary": [
-    "MPs want a full investigation into claims of corruption and favouritism in procurement contracts."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T01:34:21Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "60182dd0dab1376c14a77193cb53dc446a28070e",
-   "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
-   "summary": [
-    "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T00:01:36Z",
    "category": "business",
    "related": []
   }

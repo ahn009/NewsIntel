@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:58:34.586715Z",
+ "generated_at": "2026-12-13T02:45:07.210844Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,95 +24,417 @@
  },
  "stories": [
   {
-   "id": "ce720f7aaa532320a0c47ff94072f3111c09b76d",
-   "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+   "id": "f44c2232bc72c4ec72cb1bc5bb780521ba65ece3",
+   "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
    "summary": [
-    "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 6 # Comments: 1"
+    "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL: https://news.y"
    ],
    "source": "Hacker News",
-   "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+   "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
    "image": null,
-   "published_at": "2026-12-12T10:20:18Z",
+   "published_at": "2026-12-13T01:05:38Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "704abe9d6f54f3eeba069a343e770196eb664783",
-   "title": "Humans Have Rights. Machines Do Not",
+   "id": "e07a944f637190eb184dca701a31dbf7c3e76100",
+   "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
    "summary": [
-    "Article URL: https://spectrum.ieee.org/human-vs-machine-rights Comments URL: https://news.ycombinator.com/item?id=50863491 Points: 145 # Comments: 115"
+    "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/ Comments URL: https://news.ycombinator.com/item?id=50871717 Points: 12 # Comments: 1"
    ],
    "source": "Hacker News",
-   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
    "image": null,
-   "published_at": "2026-12-12T07:46:51Z",
+   "published_at": "2026-12-13T01:03:29Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "5756eef17ec6151349756d11f3f4c8e51a47ad34",
-   "title": "Search smuggling: AI rigs its research to prove its point",
+   "id": "9bc498fc8cc77c36f6e1e21f6543c49079ec089e",
+   "title": "Installing PWA just became way easier",
    "summary": [
-    "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 131 # Comments: 35"
+    "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 62 # Comments: 8"
    ],
    "source": "Hacker News",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
    "image": null,
-   "published_at": "2026-12-12T06:09:21Z",
+   "published_at": "2026-12-13T00:21:40Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "3c41d53a643347913847efbef95dca484003d074",
-   "title": "Notes on the TRACE Act",
+   "id": "9bb58167b7f28530ef91004df65cba85f49a9533",
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "summary": [
-    "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 132 # Comments: 43"
+    "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 174 # Comments: 100"
    ],
    "source": "Hacker News",
-   "url": "https://neilmacintyre.com/posts/trace-act/",
+   "url": "https://math.mit.edu/~drew/erh/",
    "image": null,
-   "published_at": "2026-12-12T05:16:54Z",
+   "published_at": "2026-12-12T22:48:46Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "147cb4a759b2efa0cd49bf278689b410e5c02ed6",
-   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+   "id": "02c2a0890221bc37df41887ec4867743867d6043",
+   "title": "Algebraic Independence of Odd Zeta Values [pdf]",
    "summary": [
-    "Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world.",
-    "It's not a heaps serious idea, but I think it could be really fun!I've contributed to GollyGang/Ready, a VTK/OpenCL app that runs RD simulations from .vti scene files.",
-    "With Claude Code, I turned a lot of my Ready scenes into a web app, so now we can play with RD on any desktop (best with a GPU) or a newish phone."
+    "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 39 # Comments: 10"
    ],
    "source": "Hacker News",
-   "url": "https://rdui.app",
+   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
    "image": null,
-   "published_at": "2026-12-12T03:38:42Z",
+   "published_at": "2026-12-12T22:26:36Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    }
+   ]
+  },
+  {
+   "id": "301bc62a4456935950f2268e6f917a077117340d",
+   "title": "BMDS – Bare Metal Do Stuff",
+   "summary": [
+    "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 45 # Comments: 10"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/jthwho/bmds",
+   "image": null,
+   "published_at": "2026-12-12T22:17:45Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "02690a331a4ecd6b381813ee871478e873518941",
-   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+   "id": "65d4aee7d96a1966f36de47ce85275b1cf89bce8",
+   "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
    "summary": [
-    "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 65 # Comments: 21"
+    "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir."
    ],
-   "source": "Hacker News",
-   "url": "https://eraofai.org/",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
    "image": null,
-   "published_at": "2026-12-12T01:34:36Z",
+   "published_at": "2026-12-12T22:10:44Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "c92fdd8effabdc1380a56d57f7f884c7922bd8e7",
-   "title": "How Diplomats See the World",
+   "id": "5a7841d2cc85b9f62167a8bd2c70db21983111b2",
+   "title": "I found re-used images in Alzheimer's papers",
    "summary": [
-    "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 267 # Comments: 64"
+    "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 328 # Comments: 140"
    ],
    "source": "Hacker News",
-   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "url": "https://science.caseyhandmer.com/alzheimers/",
    "image": null,
-   "published_at": "2026-12-12T01:09:04Z",
+   "published_at": "2026-12-12T21:44:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0467fb6745cf83d663c3fd9af3ff88b86542c9b1",
+   "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+   "summary": [
+    "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 95 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+   "image": null,
+   "published_at": "2026-12-12T21:13:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "06204b9f9f1cf95651bf730772ded90cd1a04146",
+   "title": "The Making of a Market Maker (2025)",
+   "summary": [
+    "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/ Comments URL: https://news.ycombinator.com/item?id=50869526 Points: 28 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://colossus.com/article/thomas-peterffy-market-maker/",
+   "image": null,
+   "published_at": "2026-12-12T20:57:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "534a152f98bc5a769a41ba31d8347220b425d4b2",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "summary": [
+    "The news is ostensibly unrelated to accusations about Mercor's business in China."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "image": null,
+   "published_at": "2026-12-12T20:50:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "468cea1b1f563b780a5d1e25db8f2d92ac354b68",
+   "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+   "summary": [
+    "Article URL: https://github.com/Pauli1Go/a12z-linux Comments URL: https://news.ycombinator.com/item?id=50869295 Points: 50 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/Pauli1Go/a12z-linux",
+   "image": null,
+   "published_at": "2026-12-12T20:33:39Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "dd8257127485ce29ac656f08360caf4cc6eb1047",
+   "title": "Cat Petting Simulator",
+   "summary": [
+    "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 129 # Comments: 55"
+   ],
+   "source": "Hacker News",
+   "url": "https://pet-the-cat.pages.dev/",
+   "image": null,
+   "published_at": "2026-12-12T20:19:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6b13f0f6433e8e64954c34f917d2d4847ac7c3f8",
+   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+   "summary": [
+    "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+   "image": null,
+   "published_at": "2026-12-12T20:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c916c64f99f3560f42e2df882aa443281dd7806d",
+   "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+   "summary": [
+    "Article URL: https://github.com/tuct/alpstuga-esphome Comments URL: https://news.ycombinator.com/item?id=50868134 Points: 71 # Comments: 21"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/tuct/alpstuga-esphome",
+   "image": null,
+   "published_at": "2026-12-12T18:35:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3afd0e19b3656a80815947208eb5b75a9209fcee",
+   "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+   "summary": [
+    "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+   "image": null,
+   "published_at": "2026-12-12T18:06:17Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "77fc56c4ac3c2f613be64dd54cab4a99b406c75c",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "summary": [
+    "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "image": null,
+   "published_at": "2026-12-12T18:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c6debaae69c319357f5f49fceb1530beae02a83a",
+   "title": "QEMU is wasting your time",
+   "summary": [
+    "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 145 # Comments: 58"
+   ],
+   "source": "Hacker News",
+   "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+   "image": null,
+   "published_at": "2026-12-12T17:52:08Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://wherewelive.bogachev.fr/"
+    }
+   ]
+  },
+  {
+   "id": "3b0b58cb76cb03d0b3100722071a8262a9b27bfd",
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "summary": [
+    "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 282 # Comments: 81"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "image": null,
+   "published_at": "2026-12-12T17:42:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ee664cb86545b692d7236cc3c6e7737ca48873a3",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "summary": [
+    "OpenAI reportedly missed most of its revenue targets in November."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "image": null,
+   "published_at": "2026-12-12T17:27:55Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cbd5fc9c9ef3e108482ec6900103f71a96506db0",
+   "title": "Critical security update in Home Assistant 2026.12.2",
+   "summary": [
+    "https://lwn.net/Articles/1113166/https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
+    "Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 175 # Comments: 135"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "image": null,
+   "published_at": "2026-12-12T17:04:55Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b802c9540d9250662f1428dcb327108369a6ab0b",
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "summary": [
+    "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 280 # Comments: 58"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "image": null,
+   "published_at": "2026-12-12T17:02:50Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "55fae04ab5390ce8b585eeae10894b317009d013",
+   "title": "The best apps for tracking your reading and discovering new books",
+   "summary": [
+    "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+   "image": null,
+   "published_at": "2026-12-12T16:35:55Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "aa76b4dad7907cf21404d656ad70001b964bd113",
+   "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+   "summary": [
+    "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+   "image": null,
+   "published_at": "2026-12-12T16:12:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d86cc47dac698b51481c135fc93ea25efd27c550",
+   "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+   "summary": [
+    "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 102 # Comments: 32"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/dadanobel/ptolemy",
+   "image": null,
+   "published_at": "2026-12-12T14:46:13Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: What are your favorite niche books?",
+   "summary": [
+    "Comments URL: https://news.ycombinator.com/item?id=50865757 Points: 251 # Comments: 320"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50865757",
+   "image": null,
+   "published_at": "2026-12-12T14:19:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b4c4c7d861e4a146b07eb46b6def9dffe564796c",
+   "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+   "summary": [
+    "The scandal continues to loom over Nvidia’s future while potentially carrying policy implications for how the US federal government regulates AI chips, an issue with immense geopolitical implications for the AI race with China."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+   "image": "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=43f9b8a2dfe890dc0af28f32e4945e89",
+   "published_at": "2026-12-12T12:00:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6c3d3c13dca3964578d414ad6125877f3a5755dc",
+   "title": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+   "summary": [
+    "Yet they keep arriving at her front door."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+   "image": "https://i.guim.co.uk/img/media/5d846a3f46298f2a41ea445483977c96c84308b9/480_0_4982_3985/master/4982.jpg?width=140&quality=85&auto=format&fit=max&s=19da9b0309b197220a3ba2f0c6509b40",
+   "published_at": "2026-12-12T12:00:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c83db6fbb37796cdce895d6d0d8639f318c2e855",
+   "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+   "summary": [
+    "Experts have warned that AI is making these attacks more numerous."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+   "image": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=a97e9ed627c6ee66e7fd9f421a86cf99",
+   "published_at": "2026-12-12T11:22:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9a1063c2764c0dddb0a88cd1466d51734d88e3cc",
+   "title": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
+   "summary": [
+    "But as the AI revolution gathers pace, there are fears that Salford’s Haredi Jews – many of whom restrict their use of technology by religious custom – will be left behind.Europe’s fastest-growing Orthodox Jewish community faces a cost of living crisis.",
+    "An Orthodox Jewish baby boom means large families – some with as many as 11 children – are not unusual, bringing rocketing food and energy costs for Yiddish-speaking households that struggle with paperwork in English and lack the digital skills to argue with chatbots."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world",
+   "image": "https://i.guim.co.uk/img/media/496157bb960f57455b6fa960faf442ec1e5f4250/160_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb65ff5c783ba53641725dacf12ea58c",
+   "published_at": "2026-12-12T10:00:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "485471e41fc548fa537b79fa922e22d8b0665b99",
+   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "summary": [
+    "Governor Wes Moore declares emergency as state shut down unemployment insurance portalMaryland’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days.Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+   "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f",
+   "published_at": "2026-12-12T03:13:27Z",
    "category": "tech",
    "related": []
   },
@@ -143,37 +465,6 @@
    "related": []
   },
   {
-   "id": "43c1d64630ad00f767d41e296219eeff9f56f683",
-   "title": "TensorFlow Enters Maintenance Mode",
-   "summary": [
-    "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 134 # Comments: 29"
-   ],
-   "source": "Hacker News",
-   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-   "image": null,
-   "published_at": "2026-12-11T23:26:07Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8d786372dc1e55a0292543c8b4b813bae69d4d8a",
-   "title": "Cosmopolitan v5.0",
-   "summary": [
-    "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 303 # Comments: 70"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-   "image": null,
-   "published_at": "2026-12-11T23:10:41Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
-    }
-   ]
-  },
-  {
    "id": "12dc3acea084f60f1014892b199b56c8c612365d",
    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
    "summary": [
@@ -183,58 +474,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-11T21:49:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6d7f393f599af4d4f6231ba6b7d7c8b7e5cb4cf2",
-   "title": "Detecting unreported random number generation in scientific papers",
-   "summary": [
-    "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 338 # Comments: 71"
-   ],
-   "source": "Hacker News",
-   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-   "image": null,
-   "published_at": "2026-12-11T21:40:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "da950b84f568a330ad0d77c5b8c8617de2880e15",
-   "title": "Portable Markdown – A PDF Alternative",
-   "summary": [
-    "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 421 # Comments: 186"
-   ],
-   "source": "Hacker News",
-   "url": "https://portablemarkdown.com",
-   "image": null,
-   "published_at": "2026-12-11T21:32:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "afae50f19313ab7587e9ef464838ea0842fa2d32",
-   "title": "A kind thing more people should do",
-   "summary": [
-    "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 201 # Comments: 51"
-   ],
-   "source": "Hacker News",
-   "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-   "image": null,
-   "published_at": "2026-12-11T21:23:24Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "summary": [
-    "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 417 # Comments: 187"
-   ],
-   "source": "Hacker News",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "image": null,
-   "published_at": "2026-12-11T21:12:51Z",
    "category": "tech",
    "related": []
   },
@@ -252,28 +491,15 @@
    "related": []
   },
   {
-   "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
-   "title": "GPT-6.3 Astra",
+   "id": "8e5982917112e117453ed8c4637341e0f99910c6",
+   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
    "summary": [
-    "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1463 # Comments: 797"
+    "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
    ],
-   "source": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-11T18:57:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "09702cc7e7c3a749ddd99e5a793b5990d7bd6831",
-   "title": "Jank is being renamed to ClojureNative",
-   "summary": [
-    "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 381 # Comments: 71"
-   ],
-   "source": "Hacker News",
-   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-   "image": null,
-   "published_at": "2026-12-11T18:53:40Z",
+   "published_at": "2026-12-11T20:56:01Z",
    "category": "tech",
    "related": []
   },
@@ -304,32 +530,6 @@
    "related": []
   },
   {
-   "id": "e0d9baa5f0590c369ed066130b92bfc182fb75c0",
-   "title": "Lean is cool, but have you heard of Dafny?",
-   "summary": [
-    "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments URL: https://news.ycombinator.com/item?id=50856392 Points: 218 # Comments: 61"
-   ],
-   "source": "Hacker News",
-   "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-   "image": null,
-   "published_at": "2026-12-11T17:42:32Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-   "summary": [
-    "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 208 # Comments: 40"
-   ],
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2509.24372",
-   "image": null,
-   "published_at": "2026-12-11T17:12:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "7f00cb24c582a134fecd6fc65c2152d2c3a5a99c",
    "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
    "summary": [
@@ -352,211 +552,6 @@
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "image": null,
    "published_at": "2026-12-11T16:10:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0678083552b17b8c805105d497359f32a90a5591",
-   "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-   "summary": [
-    "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollutionElon Musk’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study.Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-   "image": "https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=90a1d17489631f3688130eeeeef66c99",
-   "published_at": "2026-12-11T16:07:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fd1350157aecac818a8def514e4e878ef61d4a57",
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "summary": [
-    "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "image": null,
-   "published_at": "2026-12-11T16:05:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ffcfcddb1297310d9b3385476fa2ed403295d7d1",
-   "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-   "summary": [
-    "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T16:02:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d6f56cb3771843597dcf172438d6f77c01fe7b64",
-   "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
-   "summary": [
-    "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento MoriWhen you need troubled games shipped, you call Rod Fergusson.",
-    "Earning a reputation as the industry’s “closer”, having wrapped up stalled titles from Bulletstorm to Gears of War to Diablo IV, Fergusson has made a career of parachuting in and getting fraught productions over the finish line.",
-    "In 2012-13, Fergusson was drafted in to help complete BioShock Infinite, which was just months away from its targeted date."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
-   "image": "https://i.guim.co.uk/img/media/d3a3f7f7b573659492f86ee7c8dfec504e50a35f/284_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=cf00fcb2044a982c119578c74e69e47a",
-   "published_at": "2026-12-11T16:00:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "06709e64f54628cee97202b6fb7e0ac91216bf53",
-   "title": "Jensen Huang had another bad day in Congress",
-   "summary": [
-    "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "image": null,
-   "published_at": "2026-12-11T15:59:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Technical books for learning AI?",
-   "summary": [
-    "I am just curious and wanted to see if anyone has any recommendations for books to learn about AI.",
-    "A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
-    "Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 229 # Comments: 107"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "image": null,
-   "published_at": "2026-12-11T15:57:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "807546ecab26826165a371f41de5f410d725e4ca",
-   "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
-   "summary": [
-    "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blameAustralian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and servicesYour personal information has been stolen in a cyber-attack.",
-    "Can you sue?Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption systems.A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
-   "image": "https://i.guim.co.uk/img/media/8c379c465b09f3b2941c4d170089bcd2642dfaf3/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f69cf38664ca8b4e32e2b42adaadd72a",
-   "published_at": "2026-12-11T14:00:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6029f52a2320f19d4505f513af130026ab69c11d",
-   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "summary": [
-    "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T13:53:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2d89c181f9f143f25fd07fb5a1c638f370376f5f",
-   "title": "The seven best video games to play with your kids this Christmas",
-   "summary": [
-    "2026 has been an incredible year for family-friendly gaming, but it’s also been a disastrously expensive one with the rising cost of living.",
-    "If your festive budget will stretch to just one game this year, here are seven we think your family is sure to enjoy."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/11/the-seven-best-video-games-to-play-with-your-kids-this-christmas",
-   "image": "https://i.guim.co.uk/img/media/8a2d98784a3e1b4f40da5a86e375407c004b7753/586_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=fe11e3e06720c8a2f3672e6cf08d447f",
-   "published_at": "2026-12-11T12:30:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c9d045da766ff6f1c06ede1fab07d59038cf6470",
-   "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
-   "summary": [
-    "Huang had proudly declared: “We don’t need any new laws.",
-    "We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws.The good news is that we’ve dealt with challenges like this before Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
-   "image": "https://i.guim.co.uk/img/media/8848b7e1676560b67d0372925eb857b135137cb7/936_0_4629_3704/master/4629.jpg?width=140&quality=85&auto=format&fit=max&s=faaec3831dd5184ef56a8020b9207c66",
-   "published_at": "2026-12-11T12:00:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6ed573c85ce69fcdfa701bedeb35257be02c136d",
-   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "summary": [
-    "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-11T11:15:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c5599a149ee7e88a2fbad1906a6431659ef6054a",
-   "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
-   "summary": [
-    "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing gameBioShock, The Simpsons and … Lady Gaga?"
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
-   "image": "https://i.guim.co.uk/img/media/89937696d47d4abc649849ac5d9afb4594c6c660/21_0_1781_1425/master/1781.jpg?width=140&quality=85&auto=format&fit=max&s=dc629ab6b241ef7c62617b753a53a4b9",
-   "published_at": "2026-12-11T11:14:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d3c3908bf4333fee86efb875ff8f3729715bbb0e",
-   "title": "BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026",
-   "summary": [
-    "It’s a lavish spectacle, drawing in a worldwide audience via digital platforms such as Twitch, YouTube and Disney+.",
-    "But unlike the Oscars, much of the running time is devoted to announcements and trailers of forthcoming titles.",
-    "Here are the most exciting revelations from last night’s event.The Simpsons: Hit & Run is back Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026",
-   "image": "https://i.guim.co.uk/img/media/fc0e4e448b38e9d7fb6f282f061283f5c173b302/686_23_2671_2137/master/2671.jpg?width=140&quality=85&auto=format&fit=max&s=a087e641ef68f59ef679a7398d29f1bc",
-   "published_at": "2026-12-11T11:01:55Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "43cc46385e1857f0d88cfeeaea9a6b84ceedad09",
-   "title": "AI is about to bestow income inequality we’ve never seen before",
-   "summary": [
-    "While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines.Eduardo Porter is a journalist focused on economics and politics.",
-    "He writes the newsletter Being There on Substack Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "image": "https://i.guim.co.uk/img/media/5e56a06c8f69a24970ea798c875d539935199750/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=cdd8fea0dccd1a2de5967b019885726a",
-   "published_at": "2026-12-11T11:00:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f5ce7f711bc089bb5164d24b836ec49f63817e7a",
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "summary": [
-    "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "image": null,
-   "published_at": "2026-12-11T07:41:20Z",
    "category": "tech",
    "related": []
   }
