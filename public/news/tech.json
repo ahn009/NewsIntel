@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T07:42:03.288497Z",
- "story_count": 37,
+ "generated_at": "2026-12-15T04:56:52.717266Z",
+ "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,497 +20,533 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
   {
-   "id": "bbb4033bb0c63ed0664fd4171c34308bdff97430",
-   "title": "Instagram, WhatsApp, Muse, and other Meta products down",
+   "id": "46ebddb109ba848864175d5df82ef7c7f0090470",
+   "title": "Kill Your Darlings: Your Network Edge Needs to Go",
    "summary": [
-    "Article URL: https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/ Comments URL: https://news.ycombinator.com/item?id=50886001 Points: 51 # Comments: 4"
+    "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 43 # Comments: 9"
    ],
    "source": "Hacker News",
-   "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+   "url": "https://taggart-tech.com/edge/",
    "image": null,
-   "published_at": "2026-12-14T06:06:12Z",
+   "published_at": "2026-12-15T01:44:10Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "34a971fcb38eb7a7c4981758b7e4979ae5151750",
-   "title": "High Disruption WhatsApp Business API",
+   "id": "87ab4847990020551e640be7b17928bfa509ce39",
+   "title": "Haiku Activity and Contract Report, November 2026",
    "summary": [
-    "Article URL: https://metastatus.com/whatsapp-business-api Comments URL: https://news.ycombinator.com/item?id=50885734 Points: 32 # Comments: 16"
+    "Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026 Comments URL: https://news.ycombinator.com/item?id=50899849 Points: 46 # Comments: 12"
    ],
    "source": "Hacker News",
-   "url": "https://metastatus.com/whatsapp-business-api",
+   "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
    "image": null,
-   "published_at": "2026-12-14T05:34:22Z",
+   "published_at": "2026-12-15T01:41:33Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "14b937b280ea72c9bd2f1cdc24331896ec86a69d",
-   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "id": "5c56532b5ab4a9b2974c35cf478e079c1e943be3",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
    "summary": [
-    "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
+    "Article URL: https://nu-mcp.nubank.com.br/?lang=en Comments URL: https://news.ycombinator.com/item?id=50899739 Points: 12 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "image": null,
+   "published_at": "2026-12-15T01:24:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "638a887fc7bee5a9b09fe4ee2d45a9351a4ff98d",
+   "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+   "summary": [
+    "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud.",
+    "But the database giant says it had the last, profitable laugh."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+   "image": null,
+   "published_at": "2026-12-15T01:06:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "375bba7ee0e5e4a08db9ba625835457714f4328e",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "summary": [
+    "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "image": null,
+   "published_at": "2026-12-15T00:46:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "fbc22b808a87df474f05b760346d5934a5118f72",
+   "title": "Vaught's Conjecture Is False",
+   "summary": [
+    "Article URL: https://hexagonmath.org/2612.01919v1 Comments URL: https://news.ycombinator.com/item?id=50899414 Points: 22 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://hexagonmath.org/2612.01919v1",
+   "image": null,
+   "published_at": "2026-12-15T00:42:17Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ee9a46c1cdcaac1cc0bd9f0a4bc696695acf5d92",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "summary": [
+    "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 301 # Comments: 139"
+   ],
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "image": null,
+   "published_at": "2026-12-15T00:41:50Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1135b00329c4d01f73cc23043ff3c731882a760e",
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "summary": [
+    "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html Comments URL: https://news.ycombinator.com/item?id=50899093 Points: 57 # Comments: 50"
+   ],
+   "source": "Hacker News",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "image": null,
+   "published_at": "2026-12-15T00:05:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7d17fb698a0a273f443425405d2ff7007ce7bb2f",
+   "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+   "summary": [
+    "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+   "image": null,
+   "published_at": "2026-12-14T23:13:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "529a583d41c5816e4c4af757f23492e90963df65",
+   "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+   "summary": [
+    "Article URL: https://deepcybo-physai.github.io/360-JEPA/ Comments URL: https://news.ycombinator.com/item?id=50897868 Points: 45 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://deepcybo-physai.github.io/360-JEPA/",
+   "image": null,
+   "published_at": "2026-12-14T22:02:43Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3c2b790e6b7838912ab27dc3412a29883d22a490",
+   "title": "Unauthorized access to the information system of France's Ministry of Finance",
+   "summary": [
+    "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 161 # Comments: 40"
+   ],
+   "source": "Hacker News",
+   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+   "image": null,
+   "published_at": "2026-12-14T21:12:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a93e48f134112a98f9fa893e9abced5e97c23eb3",
+   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "summary": [
+    "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 237 # Comments: 75"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/ds-kimi/keytremor",
+   "image": null,
+   "published_at": "2026-12-14T20:43:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1efe0262721335417a1974bd29c50196a4d6f66d",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "summary": [
+    "Perplexity's pivot to enterprise AI is working."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "image": null,
+   "published_at": "2026-12-14T20:41:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "34a2aa26c8041a24869fc64cfcc0d982c29fd389",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "summary": [
+    "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "image": null,
+   "published_at": "2026-12-14T19:38:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "359b4009f9ec8ec64474e5f21b7284768c02a8c7",
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "summary": [
+    "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "image": null,
+   "published_at": "2026-12-14T19:32:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f82cca77255a2bd913afe38eeb0b86a8d792ba1e",
+   "title": "Technical Review at Oxide",
+   "summary": [
+    "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 267 # Comments: 79"
+   ],
+   "source": "Hacker News",
+   "url": "https://rfd.shared.oxide.computer/rfd/0801",
+   "image": null,
+   "published_at": "2026-12-14T19:25:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "dacb6311c2bbd471b3a06d8925aa56651db33d7c",
+   "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+   "summary": [
+    "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+   "image": null,
+   "published_at": "2026-12-14T19:20:57Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8c968238b42b64d968064d8dd342b8f7268b335a",
+   "title": "I got hacked and now treat local security with more care",
+   "summary": [
+    "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 223 # Comments: 78"
+   ],
+   "source": "Hacker News",
+   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+   "image": null,
+   "published_at": "2026-12-14T19:14:50Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6672cd2dc0b690d4be357faca9c274fa8b7fbecc",
+   "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+   "summary": [
+    "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+   "image": null,
+   "published_at": "2026-12-14T19:13:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
+   "title": "Skydive",
+   "summary": [
+    "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1204 # Comments: 1076"
+   ],
+   "source": "Hacker News",
+   "url": "https://openai.com/index/meet-skydive/",
+   "image": null,
+   "published_at": "2026-12-14T19:02:44Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://ethanmarcotte.com/wrote/no-home/"
+    }
+   ]
+  },
+  {
+   "id": "946b2566fade52724b0f389d50f9d802628c2873",
+   "title": "Simulating iOS and Android",
+   "summary": [
+    "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 177 # Comments: 28"
+   ],
+   "source": "Hacker News",
+   "url": "https://peachsim.com/why",
+   "image": null,
+   "published_at": "2026-12-14T18:45:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e6efe33a083e8a553950e662757bced84dac4180",
+   "title": "Permission received from Arm to keep running this site",
+   "summary": [
+    "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 746 # Comments: 87"
+   ],
+   "source": "Hacker News",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
+   "image": null,
+   "published_at": "2026-12-14T18:28:49Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d56d88630d630d24ae8df19999bc9f3e8e82e4e0",
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "summary": [
+    "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 121 # Comments: 133"
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/paulg/status/2132515722815316160",
+   "image": null,
+   "published_at": "2026-12-14T18:25:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "80da7dff31f6e8a5ceb91080d21cbdf9936b73a6",
+   "title": "Disney+ will soon include TikTok videos from fans and creators",
+   "summary": [
+    "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+   "image": null,
+   "published_at": "2026-12-14T18:17:53Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "38a27cda5d40aea599980817fb63a932bc50f204",
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "summary": [
+    "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 302 # Comments: 122"
+   ],
+   "source": "Hacker News",
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "image": null,
+   "published_at": "2026-12-14T18:00:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9c9349ea0bb481a4cf9b915c2bb341ac61372998",
+   "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+   "summary": [
+    "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+   "image": null,
+   "published_at": "2026-12-14T17:49:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b1c2e8d5cdfe972e72417171ebc6d586a2eae9ff",
+   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+   "summary": [
+    "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 233 # Comments: 25"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+   "image": null,
+   "published_at": "2026-12-14T17:30:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a23d8ac84e77d5f48c17163debdba5e530732493",
+   "title": "Show HN: Grad – open-source post-training stack for developers",
+   "summary": [
+    "Comments URL: https://news.ycombinator.com/item?id=50893397 Points: 174 # Comments: 16"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/gradiated/grad",
+   "image": null,
+   "published_at": "2026-12-14T17:25:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7887a50cfe26f2fc00c730dc3c329fb9060d1072",
+   "title": "Gemini Agent",
+   "summary": [
+    "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 466 # Comments: 230"
+   ],
+   "source": "Hacker News",
+   "url": "https://gemini.google/overview/agent/",
+   "image": null,
+   "published_at": "2026-12-14T17:12:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "159b9c9c724dd41ef5001a73ad5804b6deffa578",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "summary": [
+    "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "image": null,
+   "published_at": "2026-12-14T17:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b9eb9198d54061564d659d096abde8241859a7c6",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "summary": [
+    "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "image": null,
+   "published_at": "2026-12-14T17:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8cef7c894020bdc241669a43d054ff78b088ef62",
+   "title": "Vay is bringing its remotely driven cars to robotaxi country",
+   "summary": [
+    "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+   "image": null,
+   "published_at": "2026-12-14T16:42:43Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "bf28bff3806a8d0f3f7a8ad7dc952e8e55ffb9ad",
+   "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+   "summary": [
+    "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease.",
+    "Researchers say there are hundreds of exposed systems."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "image": null,
+   "published_at": "2026-12-14T16:38:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8685264d368a92962f4e03f9ef8492633b224009",
+   "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+   "summary": [
+    "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+   "image": null,
+   "published_at": "2026-12-14T16:21:38Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "769f0ae4ab3e78471d1022efccb038bc445a3ac3",
+   "title": "UK must build more data centres to support AI, says ex-PM Blair",
+   "summary": [
+    "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal."
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-14T04:45:19Z",
+   "published_at": "2026-12-14T15:57:56Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "aa1b61e8b5e62ce3d8e1dbea66457e305c69b116",
-   "title": "Young viewers are losing interest in AI-made content",
+   "id": "604efc74468cbedfa31a43deff96e816b059ca36",
+   "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
    "summary": [
-    "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 413 # Comments: 478"
-   ],
-   "source": "Hacker News",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "image": null,
-   "published_at": "2026-12-14T01:37:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1e1e90cba2d3da73cec8a235eb99bebd40e64069",
-   "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-   "summary": [
-    "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 69 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://colo.to/vtv.html",
-   "image": null,
-   "published_at": "2026-12-14T00:45:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "83028c37bf6f097b8f7d65654873fa8fcebdc7cc",
-   "title": "Be sure to clean up your SPF records when moving hosts",
-   "summary": [
-    "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=50883376 Points: 58 # Comments: 21"
-   ],
-   "source": "Hacker News",
-   "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-   "image": null,
-   "published_at": "2026-12-14T00:33:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "292fc8532a3172e1bfaccb6b516088c3e7c44a32",
-   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-   "summary": [
-    "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431 Comments URL: https://news.ycombinator.com/item?id=50883369 Points: 245 # Comments: 86"
-   ],
-   "source": "Hacker News",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "image": null,
-   "published_at": "2026-12-14T00:31:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f91055a0633c9a65e8c167879f00130f02018334",
-   "title": "MIT CADR Lisp Machine Emulator in the Browser",
-   "summary": [
-    "Article URL: https://stass.github.io/webcadr/ Comments URL: https://news.ycombinator.com/item?id=50883325 Points: 43 # Comments: 4"
-   ],
-   "source": "Hacker News",
-   "url": "https://stass.github.io/webcadr/",
-   "image": null,
-   "published_at": "2026-12-14T00:25:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2468dc43ad8e57507bbca51e6d9790d3a5e794be",
-   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-   "summary": [
-    "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 306 # Comments: 68"
-   ],
-   "source": "Hacker News",
-   "url": "https://vurt.org/articles/leaving-canonical/",
-   "image": null,
-   "published_at": "2026-12-13T23:31:19Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "af72f9870d1f5ea752d504d0595bbe170be6c510",
-   "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
-   "summary": [
-    "Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbookThe best holiday gifts – obsessively tested Logging off is en vogue.",
-    "From touting analog bags to playing vinyl records, many of us are tired of living life behind a screen.",
-    "So 2026 may be the ideal year to gift some low-tech entertainment instead of the newest iPhone."
+    "Merriam-Webster’s editor at large says the word speaks to a ‘fundamental understanding of what it means to be human’In a year of AI doomsday scenarios that prompted some people to stockpile food, water and generators, Merriam-Webster chose a word of the year aligned with those fears: “agency”.While Merriam-Webster’s dictionary lists multiple definitions of “agency”, the key one in this context is the “ability to create an effect or result through one’s actions” – and especially “the ability and freedom to exert one’s own will.” It is a decidedly more existential word of the year than 2025’s, which was “slop” – the low-quality content produced by AI."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
-   "image": "https://i.guim.co.uk/img/media/39315886bd6d22fce36c1249c9ce152e0d5d9375/66_0_2359_1887/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=33635aef5949b6278841ac99c4ee7bb1",
-   "published_at": "2026-12-13T22:15:47Z",
+   "url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+   "image": "https://i.guim.co.uk/img/media/fde69296de6af13d74b7d228d2fac0f46182e9ad/226_0_1774_1419/master/1774.jpg?width=140&quality=85&auto=format&fit=max&s=459893829079fcf50e611aff8f260b59",
+   "published_at": "2026-12-14T14:41:21Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "e92df6d024851bcad87acbed5f733a526e05f85b",
-   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "id": "bbd04a14557fcd2da79cc88db32349caf412efdc",
+   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
    "summary": [
-    "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
    ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-13T21:51:05Z",
+   "published_at": "2026-12-14T12:53:07Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "0786e71d42a925e32bb218d0fe29a5ac7502e3ce",
-   "title": "Native macOS on OnePlus Pad 2 Pro",
+   "id": "6a752d016cc5a9d01fae5ee0ab4b31441ebc6663",
+   "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
    "summary": [
-    "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 175 # Comments: 72"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-   "image": null,
-   "published_at": "2026-12-13T21:00:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c3d3554316a40217084733baeae457c9aeaad050",
-   "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-   "summary": [
-    "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-   "image": null,
-   "published_at": "2026-12-13T21:00:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3839d832235b3b97408b1d7a2a5e6b23a24dbd66",
-   "title": "The best apps to make new friends right now",
-   "summary": [
-    "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-   "image": null,
-   "published_at": "2026-12-13T20:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9fc7dd53bac8cf0477de0e882ed85cf17cb313c7",
-   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-   "summary": [
-    "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 481 # Comments: 209"
-   ],
-   "source": "Hacker News",
-   "url": "https://gravitylinux.org/blog/m4-release/",
-   "image": null,
-   "published_at": "2026-12-13T19:39:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "009ee34a540fc70489cf83f3835731766bcdf2fa",
-   "title": "Claude users’ biggest request is AI safety",
-   "summary": [
-    "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "image": null,
-   "published_at": "2026-12-13T19:33:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fe4aa110542702e3d8f9e73dfe9003055b1a0174",
-   "title": "Google Fi adds Verizon as a second 5G network",
-   "summary": [
-    "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...https://arstechnica.com/google/2026/11/google-fi-adds-suppor...",
-    "Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 233 # Comments: 168"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-   "image": null,
-   "published_at": "2026-12-13T18:56:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2a01d3ebdf405e69a5da833c5a8b01de16815c9f",
-   "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-   "summary": [
-    "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-   "image": null,
-   "published_at": "2026-12-13T18:46:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8d55fb037cc5ff028679062ffc5e6ac01247db5c",
-   "title": "A very tiny gift guide: 19 little things that we’re not calling stocking stuffers",
-   "summary": [
-    "It’s often associated with the random socks or chocolate bar you haphazardly add to a gift at the 11th hour.",
-    "I myself am guilty of using the term when describing those small, cheap add-ons that get tossed into a gift bag."
+    "The proposed legislation, which has passed the Senate, would allow victims of sexually explicit deepfakes to seek civil damages from the people who created or distributed the AI-generated images."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
-   "image": "https://i.guim.co.uk/img/media/44c544f3191c03d4623fc5f337df69386680fd45/0_0_1999_1600/master/1999.jpg?width=140&quality=85&auto=format&fit=max&s=d2ffcc0dc2cf8cf6c64482948a337db0",
-   "published_at": "2026-12-13T17:33:15Z",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
+   "image": "https://i.guim.co.uk/img/media/738dd16c9266bb194bf1e8b35aea5a7739cfd36c/228_0_5908_4727/master/5908.jpg?width=140&quality=85&auto=format&fit=max&s=04d6be922a07c3fe6403b0734451f28d",
+   "published_at": "2026-12-14T12:00:52Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "0b6d8e46795b5c47a2e9f46d73c50d92e96d4f6d",
-   "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+   "id": "064e9515f2d56f62ae8e47060b2aacb6a20cb6bb",
+   "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
    "summary": [
-    "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-   "image": null,
-   "published_at": "2026-12-13T17:05:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "20e7485230e4f27fe1e7a8c1aa7b6f8c5cda2386",
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
-   "summary": [
-    "These videos echo Viking-inspired imagery that lingers around far-right political movements."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-   "image": null,
-   "published_at": "2026-12-13T16:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "892a9c7ca9afe82f86ead31de99c62e47daf5e75",
-   "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-   "summary": [
-    "Jeff Bezos’s Blue Origin and others are also seeking similar FCC authorization amid the early stages of a boom in the commercial space industry."
+    "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacksWorld leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda.The leaders of G20 middle powers Australia, Canada, Germany and Mexico met with top tech CEOs including OpenAI’s Sam Altman, Anthropic’s Dario Amodei and Google’s Sundar Pichai on Sunday, calling on them to help governments resist cyber-attacks being supercharged by frontier AI models."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-   "image": "https://i.guim.co.uk/img/media/c73e8082de267e924dff4cc25ce35251dec32145/394_0_3035_2429/master/3035.jpg?width=140&quality=85&auto=format&fit=max&s=afe937060dd7cddeb84a2f144acfb455",
-   "published_at": "2026-12-13T15:54:09Z",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+   "image": "https://i.guim.co.uk/img/media/a3b637068fa03a08aeb3003d6600e95ef471ae88/463_0_4628_3703/master/4628.jpg?width=140&quality=85&auto=format&fit=max&s=8bea2ac75a730cfab2da255895f9b9f9",
+   "published_at": "2026-12-14T12:00:22Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "88d2f0568a25d78c5129201ad36147c878d0e9a5",
-   "title": "Rust Needs to Decentralize",
+   "id": "4f97bb760a715ca3b102141a62431f9d165a7b8e",
+   "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
    "summary": [
-    "Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 225 # Comments: 130"
-   ],
-   "source": "Hacker News",
-   "url": "https://jyn.dev/rust-needs-to-decentralize/",
-   "image": null,
-   "published_at": "2026-12-13T15:46:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c47aaf8789a7f6482a2669d5ea243a59091f18e5",
-   "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
-   "summary": [
-    "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuckThis July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs.",
-    "A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a two-day saga without adequate food or water."
+    "Nexfibre’s takeover of Netomnia could have led to higher prices and worse services, says CMABusiness live – latest updatesThe UK competition watchdog has blocked a £2bn takeover proposed by the owners of Virgin Media O2 to buy the country’s fourth largest broadband operator, dashing plans to create a rival to challenge BT-owned Openreach.The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the wholesale broadband market because of the overlap in the two companies’ networks."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
-   "image": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=6516fa5f0931f88676d0361a90758f6a",
-   "published_at": "2026-12-13T15:00:07Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "19c6a327d78a4daf0b6faa477232b0c7d464b197",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "summary": [
-    "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "image": null,
-   "published_at": "2026-12-13T15:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "48fc1824148fd7684150347aaae4afb099cfc55a",
-   "title": "First steps on a new server",
-   "summary": [
-    "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 486 # Comments: 230"
-   ],
-   "source": "Hacker News",
-   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-   "image": null,
-   "published_at": "2026-12-13T14:28:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9b5140f983a4a83ca1a2e56679b5cda5f2a201b4",
-   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-   "summary": [
-    "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 285 # Comments: 46"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-   "image": null,
-   "published_at": "2026-12-13T14:26:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f6b56b6d7f0c14b74fe5c4c6e3e961618d25bd38",
-   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-   "summary": [
-    "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 347 # Comments: 150"
-   ],
-   "source": "Hacker News",
-   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-   "image": null,
-   "published_at": "2026-12-13T14:14:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Best podcasts of 2026?",
-   "summary": [
-    "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This!",
-    "- Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 306 # Comments: 372"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50876124",
-   "image": null,
-   "published_at": "2026-12-13T13:22:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "560b7ce49ff46592aa3c853365ea093e1b4f1ee9",
-   "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
-   "summary": [
-    "The AI-generated music video, in which a Norseman sings to his son about his future as a fearless warrior, is certainly unsettling.Knut, the boy, is dressed in what appears to be a Spirit Halloween Thor costume.",
-    "His father, Ivar, in motorcycle boots and leather jacket, looks as if he is heading to a Creed show.",
-    "The duo duets on a stage fit for Eurovision, as an arena-sized crowd claps along in adoration."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
-   "image": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=e8a8e5509a97363505137571eb71d58b",
-   "published_at": "2026-12-13T13:00:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fd3daa4334dfdaec4bd3837d8dc647c64eb1b460",
-   "title": "Disappearing White Christmas",
-   "summary": [
-    "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 438 # Comments: 240"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-   "image": null,
-   "published_at": "2026-12-13T10:33:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2f687e3438751bf20e0bb230bd42f74d01bac716",
-   "title": "Download with care: fake mobile apps can cost you dear",
-   "summary": [
-    "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at childrenYour son wants to play Roblox on your phone.",
-    "You don’t have the app installed so you hand over the handset and let him download it and sign in.Shortly afterwards, he asks you for your credit card details saying he wants to buy more coins.",
-    "You look at the phone and see that there is a request for $49.99 (£38.73) waiting to be processed."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
-   "image": "https://i.guim.co.uk/img/media/c04fe207ec7c779f74130cd3c1ee1d624dde1649/1349_715_4090_3271/master/4090.jpg?width=140&quality=85&auto=format&fit=max&s=f055cff0c9576a0d4d77175d106e100c",
-   "published_at": "2026-12-13T07:00:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "de820f3f86951d52783105046e8bcaae223cddee",
-   "title": "A guide through civil court for people who show up alone",
-   "summary": [
-    "Article URL: https://free.law/justice-initiatives/litigant-portal/ Comments URL: https://news.ycombinator.com/item?id=50872748 Points: 154 # Comments: 43"
-   ],
-   "source": "Hacker News",
-   "url": "https://free.law/justice-initiatives/litigant-portal/",
-   "image": null,
-   "published_at": "2026-12-13T04:08:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "564005f230ad766737c3bcbe17f9f9161b5ec40c",
-   "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
-   "summary": [
-    "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida propertiesAnthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’ summit, hosted across two of the US president’s own properties in Florida.The prime minister touched down in Miami on Sunday for a meeting of the world’s 20 biggest economies, hosted by Donald Trump."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-   "image": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=140&quality=85&auto=format&fit=max&s=fe7452e71949f63a20827cd3f742142f",
-   "published_at": "2026-12-13T03:46:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "65d4aee7d96a1966f36de47ce85275b1cf89bce8",
-   "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-   "summary": [
-    "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-   "image": null,
-   "published_at": "2026-12-12T22:10:44Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "534a152f98bc5a769a41ba31d8347220b425d4b2",
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "summary": [
-    "The news is ostensibly unrelated to accusations about Mercor's business in China."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "image": null,
-   "published_at": "2026-12-12T20:50:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6b13f0f6433e8e64954c34f917d2d4847ac7c3f8",
-   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-   "summary": [
-    "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-   "image": null,
-   "published_at": "2026-12-12T20:00:00Z",
+   "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+   "image": "https://i.guim.co.uk/img/media/11ca09553dba2e23298b6d58c2b5dc7c355fb2f7/345_0_5155_4125/master/5155.jpg?width=140&quality=85&auto=format&fit=max&s=c17230b24f6798e54f369ce3c65b06e5",
+   "published_at": "2026-12-14T11:35:29Z",
    "category": "tech",
    "related": []
   }
