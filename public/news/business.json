@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T01:02:00.260319Z",
- "story_count": 25,
+ "generated_at": "2026-12-16T12:15:54.610804Z",
+ "story_count": 24,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,62 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "f9dc272c2b374f9d4f304cb5c97ce541bdd1aa30",
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "summary": [
+    "The parent company of the High Street retailers said an unauthorised third party accessed its systems."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T12:01:59Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "0e806da2f259943923427a8c9db619689250f747",
+   "title": "Is Christmas more expensive this year?",
+   "summary": [
+    "One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”.",
+    "The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T11:50:47Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "066f350b31f445aef5b6121ed1ba692416c5218d",
+   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+   "summary": [
+    "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T09:11:30Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "2717d233c983fc34d3b1f73df2567bcea734e5e9",
+   "title": "Government to propose £150 fee on all households to fund BBC",
+   "summary": [
+    "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T09:09:25Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "f73fe744ccab5ff2feafaf7af8d5e8652bb90241",
    "title": "Tesco plans grocery deliveries by drone",
@@ -32,7 +85,33 @@
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-16T00:16:03Z",
+   "published_at": "2026-12-16T07:44:32Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "18b9ae240ae92760dd76e3a6906ef2da510b23e9",
+   "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+   "summary": [
+    "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T07:41:22Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "628e37f04008ce801c55a424afb3bf6f9456efb3",
+   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+   "summary": [
+    "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T03:00:46Z",
    "category": "business",
    "related": []
   },
@@ -98,19 +177,6 @@
    "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-15T16:46:39Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "28399fd9b1850e1a78d25bd242230bfaffdc0ca1",
-   "title": "Families rethink festive spend as budgets tighten",
-   "summary": [
-    "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-15T15:59:28Z",
    "category": "business",
    "related": []
   },
@@ -267,84 +333,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
    "image": "https://i.guim.co.uk/img/media/d74524224e6cbb5f4aedae46565b2c2d2ecbdd5a/0_0_2839_2272/master/2839.jpg?width=140&quality=85&auto=format&fit=max&s=ed2c0c09dd71dfa38e2a070acff60da7",
    "published_at": "2026-12-15T00:34:43Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "b6b6508c6180829d0d23d29ec48cebf47005b493",
-   "title": "Business Daily",
-   "summary": [
-    "Billions are left unspent on gift cards worldwide."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct8gry?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-14T21:30:00Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "42c282c3303979820983fc41e0bb76ae32c0c89f",
-   "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-   "summary": [
-    "The firm says it has \"identified a security incident\" and is contacting affected customers."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-14T17:52:09Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "96a18fafdebbc25c5f91cbab3e3d31abd20418ad",
-   "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-   "summary": [
-    "In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-   "image": "https://i.guim.co.uk/img/media/5d13158b9f63ef0edb2e6a14ae7ba733b68fb7d4/1080_0_6078_4864/master/6078.jpg?width=140&quality=85&auto=format&fit=max&s=fd20a7f79eeac7fae73cf949ad2f1831",
-   "published_at": "2026-12-14T17:21:14Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "fe907b3c402aea34b35a097826ae83bb275cf563",
-   "title": "Trade wars, real wars and the economics of the G20",
-   "summary": [
-    "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-14T15:44:55Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "0404b0b036acca82559be30bf5f0672082ffedb0",
-   "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-   "summary": [
-    "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state.The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Russia."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-   "image": "https://i.guim.co.uk/img/media/a2ae25a5b6e927e97e8e128af4cdd0018ccb3eeb/663_503_3689_2952/master/3689.jpg?width=140&quality=85&auto=format&fit=max&s=7731c2895f2382b846155a59b70cfe46",
-   "published_at": "2026-12-14T15:35:35Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "5ef9678788a758253f463b22ecd0d24bcf16873e",
-   "title": "What's happening with BP's sell-off in the North Sea?",
-   "summary": [
-    "BP agrees $3.6bn deal to exit North Sea after 60 years."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-14T14:38:35Z",
    "category": "business",
    "related": []
   }

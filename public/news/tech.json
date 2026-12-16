@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:02:00.259904Z",
+ "generated_at": "2026-12-16T12:15:54.610245Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,14 +20,334 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
-   "id": "99279744a8b41a7f086de5feae5fc1548cfc5008",
-   "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+   "id": "385cfc2db8cabe3f55266212b5d89250170dcc68",
+   "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
    "summary": [
-    "Article URL: https://openintelligence.foundation/protect-open-models/ Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 22 # Comments: 2"
+    "Article URL: https://www.ycombinator.com/companies/truevault Comments URL: https://news.ycombinator.com/item?id=50918333 Points: 0 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.ycombinator.com/companies/truevault",
+   "image": null,
+   "published_at": "2026-12-16T12:00:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d9443923fe83ab546b1b633ed08d20d288077fb9",
+   "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+   "summary": [
+    "A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+   "image": "https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=140&quality=85&auto=format&fit=max&s=b1c1ea9c07b98d477d9e971a2c3d758a",
+   "published_at": "2026-12-16T11:08:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ec9656834597b0882ca799932d72c4702a985c79",
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "summary": [
+    "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 160 # Comments: 96"
+   ],
+   "source": "Hacker News",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "image": null,
+   "published_at": "2026-12-16T11:02:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5158caa58845e6557b1614c793e5621d534ade4d",
+   "title": "Pwned Rewind: Your Data Breach History in Review",
+   "summary": [
+    "Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/ Comments URL: https://news.ycombinator.com/item?id=50917420 Points: 22 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+   "image": null,
+   "published_at": "2026-12-16T10:19:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "946892eff3d29af03f1bc12358366cefd77c9037",
+   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+   "summary": [
+    "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 89 # Comments: 12"
+   ],
+   "source": "Hacker News",
+   "url": "https://cloud-lab-lovis.vercel.app",
+   "image": null,
+   "published_at": "2026-12-16T10:14:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f231300e60a89402d5b6c670b50d982e3911008f",
+   "title": "Fiat EV for €9990",
+   "summary": [
+    "Article URL: https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore Comments URL: https://news.ycombinator.com/item?id=50917218 Points: 91 # Comments: 150"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+   "image": null,
+   "published_at": "2026-12-16T09:57:20Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9632286c019d02aa84ef5ad9bcf74d5519a4e09a",
+   "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+   "summary": [
+    "Revelations expected to raise further questions over ability to lead world’s most valuable AI chip companyA timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his returnBusiness live – latest updatesNvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public.Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+   "image": "https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/408_21_2750_2200/master/2750.jpg?width=140&quality=85&auto=format&fit=max&s=d27d7eae5e2ad1c50504bff326b93a58",
+   "published_at": "2026-12-16T09:47:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8bdfbfb95bdb466f16775b7c76020c7ef9f8aeec",
+   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+   "summary": [
+    "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444 Comments URL: https://news.ycombinator.com/item?id=50916885 Points: 52 # Comments: 16"
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+   "image": null,
+   "published_at": "2026-12-16T09:15:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c75ca95122f5d46403eb09206074ff30bd041725",
+   "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+   "summary": [
+    "Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://news.ycombinator.com/item?id=50916849 Points: 95 # Comments: 45"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+   "image": null,
+   "published_at": "2026-12-16T09:09:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8353dcf49c1feb21502352e8e58b2b98ef2f47c0",
+   "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
+   "summary": [
+    "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale.Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the profession more accessible to women, people with disabilities and older workers."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+   "image": "https://i.guim.co.uk/img/media/afa236bfe8a45f18d8ca6433ecba4efe1cf87f62/1388_228_3268_2616/master/3268.jpg?width=140&quality=85&auto=format&fit=max&s=a8b209408218af57b610d327c3b46c1c",
+   "published_at": "2026-12-16T08:00:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c0d7775c006a939c8128b2aa3c333e826b1104e7",
+   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+   "summary": [
+    "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T07:42:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "855b52b4c7dd6a272fee9f6bd0f7ea1302e83027",
+   "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+   "summary": [
+    "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+   "image": null,
+   "published_at": "2026-12-16T06:45:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6e82a0514e68ae7da8c6018d3d86ebf9362f509e",
+   "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+   "summary": [
+    "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T06:21:05Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a95665c6cec7d1da48fa5a87319f45a85334e5ae",
+   "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+   "summary": [
+    "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeksCyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash.Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential for a catastrophic event to happen within weeks."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+   "image": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8",
+   "published_at": "2026-12-16T06:02:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5ba4b0238f6b40c9a765e7b8a8a3a114a367d597",
+   "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
+   "summary": [
+    "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggestsIt was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence.HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harrison Sullivan, had invited fellow influencers to face off in a boxing ring in Kilkenny, Ireland."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
+   "image": "https://i.guim.co.uk/img/media/24eea1b769f61223bde450462027a785135f5eb8/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=5ccc6cba9285272dbebd712421738b20",
+   "published_at": "2026-12-16T06:00:30Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "107786b0f1e0599df36596fb85dcf327731b1cbe",
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "summary": [
+    "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-16T05:55:59Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ab84f88280bf595ba9093fdaf5b50f2579426e8d",
+   "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+   "summary": [
+    "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be savedApple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a discussion, after privacy concerns.Earlier this year, Apple unveiled plans to allow owners of its Watch Series 12 and Watch Ultra 4 products to use “audio intelligence” to have its AI assistant Siri listen to conversations in the immediate vicinity of a watch wearer, and recap those conversations in the Siri app in the form of an AI-generated high-level summary."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
+   "image": "https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=e8f8dc25c3b34a42d44f891bdb85bb30",
+   "published_at": "2026-12-16T05:21:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "36c4e3a57063e71101baeecd6683e2b47f06f07d",
+   "title": "I figured out how to handle cell phones in my classroom",
+   "summary": [
+    "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 402 # Comments: 319"
+   ],
+   "source": "Hacker News",
+   "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+   "image": null,
+   "published_at": "2026-12-16T04:54:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "34e4b3aaf7c67af6d48f3731048b6ec98da281e6",
+   "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+   "summary": [
+    "hey everyone, I built this tryin to explore different ways of devices communicating with each other.",
+    "The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation.",
+    "Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone."
+   ],
+   "source": "Hacker News",
+   "url": "https://sparkyniner.github.io/undertone/",
+   "image": null,
+   "published_at": "2026-12-16T04:43:43Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "40124d16157869f7b156624bfb642e7310651429",
+   "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+   "summary": [
+    "Article URL: https://github.com/yazinsai/localgpt Comments URL: https://news.ycombinator.com/item?id=50914919 Points: 23 # Comments: 7"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/yazinsai/localgpt",
+   "image": null,
+   "published_at": "2026-12-16T04:35:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "add62e83b1af4ae53c051b2477d7553df128e57f",
+   "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+   "summary": [
+    "Article URL: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 Comments URL: https://news.ycombinator.com/item?id=50914594 Points: 133 # Comments: 42"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+   "image": null,
+   "published_at": "2026-12-16T03:48:24Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b4a7dbed6aa8a1cdc6c79255da96efc7d2365aa7",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "summary": [
+    "Muse app will be available only on iOS in India at launch"
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "image": null,
+   "published_at": "2026-12-16T03:42:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "69aa693c4a92cd92bb9a975824195a487d0e3d32",
+   "title": "AI attack tools are making margin calls on tech debt",
+   "summary": [
+    "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 264 # Comments: 184"
+   ],
+   "source": "Hacker News",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "image": null,
+   "published_at": "2026-12-16T03:26:39Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1137d186a2f031a3d793971fddc1b10bdff9a45d",
+   "title": "Way faster lossless compression with LLMs",
+   "summary": [
+    "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 147 # Comments: 75"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "image": null,
+   "published_at": "2026-12-16T01:42:12Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://blog.comma.ai/openpilot1.0/"
+    }
+   ]
+  },
+  {
+   "id": "99279744a8b41a7f086de5feae5fc1548cfc5008",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "summary": [
+    "https://web.archive.org/web/20261216004833/https://openintel...",
+    "Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 879 # Comments: 299"
    ],
    "source": "Hacker News",
    "url": "https://openintelligence.foundation/protect-open-models/",
@@ -66,7 +386,7 @@
    "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
    "summary": [
-    "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 33 # Comments: 7"
+    "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 763 # Comments: 204"
    ],
    "source": "Hacker News",
    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
@@ -79,7 +399,7 @@
    "id": "01ffacc937cb1d465d277065e0f2d8998713e6ef",
    "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
    "summary": [
-    "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 12 # Comments: 2"
+    "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 140 # Comments: 91"
    ],
    "source": "Hacker News",
    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
@@ -132,7 +452,7 @@
    "title": "Gemini Decision 2",
    "summary": [
     "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-    "Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 133 # Comments: 52"
+    "Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 458 # Comments: 137"
    ],
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -145,7 +465,7 @@
    "id": "2a27334f1ceab0cc37f3d7e273aabb9f0b0afd64",
    "title": "AI was cheap until we couldn't work without it",
    "summary": [
-    "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 46 # Comments: 84"
+    "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 285 # Comments: 316"
    ],
    "source": "Hacker News",
    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
@@ -181,19 +501,6 @@
    "related": []
   },
   {
-   "id": "921024d77d80f7d7810ed99aa4bc9b09f7ded56d",
-   "title": "Statement on Blacklight Findings",
-   "summary": [
-    "Article URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/ Comments URL: https://news.ycombinator.com/item?id=50910904 Points: 56 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-   "image": null,
-   "published_at": "2026-12-15T21:21:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "f8822b9794be4596674f2d1763419c273b4091df",
    "title": "Tech Life",
    "summary": [
@@ -210,7 +517,7 @@
    "id": "6efa88f56a07fb957520f8a4d712b6c5551e620b",
    "title": "A new kind of cyberattack is targeting coding agents",
    "summary": [
-    "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session."
+    "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
@@ -221,27 +528,14 @@
   },
   {
    "id": "dd4f3b58134abc3696c8aaea94dc05d3fa59c4e2",
-   "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
    "summary": [
-    "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 311 # Comments: 96"
+    "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 376 # Comments: 107"
    ],
    "source": "Hacker News",
    "url": "https://www.health100.com/phr_privacy_policy",
    "image": null,
    "published_at": "2026-12-15T20:48:44Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7d28291dadfd9d7d9cc8bceb002efbcc36207c91",
-   "title": "Cornell-born detector that sees atoms now on the market",
-   "summary": [
-    "Article URL: https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market Comments URL: https://news.ycombinator.com/item?id=50910359 Points: 39 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-   "image": null,
-   "published_at": "2026-12-15T20:34:56Z",
    "category": "tech",
    "related": []
   },
@@ -255,299 +549,6 @@
    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
    "image": null,
    "published_at": "2026-12-15T20:28:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8084db0a1cc2ddb9919395824da5773606f067f4",
-   "title": "AI agents are running into a busywork problem",
-   "summary": [
-    "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "image": null,
-   "published_at": "2026-12-15T19:48:51Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f962ec35468e7a183ec2522fa4105de1547d37fd",
-   "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-   "summary": [
-    "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-   "image": null,
-   "published_at": "2026-12-15T18:55:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5a2bdaead8eea39e484270788b9a760a0536067b",
-   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-   "summary": [
-    "The fund will value Stripe at $159 billion."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-   "image": null,
-   "published_at": "2026-12-15T18:44:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c061f56dae5cd3203af0e79394595bfbdb1d62eb",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "summary": [
-    "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ Comments URL: https://news.ycombinator.com/item?id=50908817 Points: 68 # Comments: 57"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-   "image": null,
-   "published_at": "2026-12-15T18:36:08Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9a048984816e998fa65f6da530b1b64f6a1f4e82",
-   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-   "summary": [
-    "Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 140 # Comments: 40"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/rfgplk/fibmalloc",
-   "image": null,
-   "published_at": "2026-12-15T17:26:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6ff99b8b42d9c0e24af89cdbd68f48f80df3b5fc",
-   "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-   "summary": [
-    "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-   "image": null,
-   "published_at": "2026-12-15T17:25:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e160a7dd62574eddd310d895edfb67bcfcb76493",
-   "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-   "summary": [
-    "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-   "image": null,
-   "published_at": "2026-12-15T16:50:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b6d78612078b6c61c22ddf867c580cb6732c5563",
-   "title": "Sprites 2",
-   "summary": [
-    "Article URL: https://docs.fly.io/sprites/sprites-2/overview Comments URL: https://news.ycombinator.com/item?id=50906969 Points: 106 # Comments: 63"
-   ],
-   "source": "Hacker News",
-   "url": "https://docs.fly.io/sprites/sprites-2/overview",
-   "image": null,
-   "published_at": "2026-12-15T16:32:53Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://rewind.haveibeenpwned.com/"
-    }
-   ]
-  },
-  {
-   "id": "8929de08e238cd1ae440050dac7ac14daab8c4b5",
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "summary": [
-    "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 160 # Comments: 100"
-   ],
-   "source": "Hacker News",
-   "url": "https://jo3-l.dev/posts/chonky-sdk/",
-   "image": null,
-   "published_at": "2026-12-15T16:19:24Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "56ce82c4ff785fb53598a396a79a17d8cb668ea8",
-   "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-   "summary": [
-    "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas foodSainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses.The UK’s second biggest supermarket chain said the hack was linked to its Christmas food pre-ordering site, where shoppers can order turkey, cheeses and desserts for pick-up in store."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-   "image": "https://i.guim.co.uk/img/media/fbaf59ce12ee3edef5ca35f8f2ccc0457b5ec7f4/414_192_3995_3197/master/3995.jpg?width=140&quality=85&auto=format&fit=max&s=e2e41a11f70e969a4fb89e0f26797859",
-   "published_at": "2026-12-15T16:08:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "13d7205a59df304cf7f1c4e205577bc36307e118",
-   "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-   "summary": [
-    "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-   "image": null,
-   "published_at": "2026-12-15T16:07:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "summary": [
-    "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1738 # Comments: 883"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/lostfnm/hotd0g",
-   "image": null,
-   "published_at": "2026-12-15T16:03:32Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fb3a44555b3fd0a3c0ba2da15c57000b4fbc8fad",
-   "title": "ZRuby: A Ruby Implementation in Zig",
-   "summary": [
-    "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 195 # Comments: 37"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/tenderlove/zruby",
-   "image": null,
-   "published_at": "2026-12-15T15:31:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0f14ce5d69155a1c5ab9413208d9591febd61bef",
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "summary": [
-    "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "image": null,
-   "published_at": "2026-12-15T15:11:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-   "summary": [
-    "The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules.",
-    "So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry.What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is.When I'm not using it, it should cost nothing.",
-    "And it's a real VM with its own kernel, root, Docker and /dev/kvm, so yes, DMs inside your DM.Here's how it works...I took inspiration from the database folks and disaggregated the compute layer from the storage layer."
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50905886",
-   "image": null,
-   "published_at": "2026-12-15T15:10:39Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b289428c25f969fd63076fd886fb6a628552f744",
-   "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-   "summary": [
-    "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
-   "image": null,
-   "published_at": "2026-12-15T15:02:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "eb2dec38b007e4b133aea4b486bc95356c887e98",
-   "title": "This Weight Does Not Spark Joy",
-   "summary": [
-    "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 109 # Comments: 15"
-   ],
-   "source": "Hacker News",
-   "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-   "image": null,
-   "published_at": "2026-12-15T14:54:02Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2f84b23656d7c49354d0f32fed2d40af1d467d7c",
-   "title": "MetLife confirms data breach after November cyberattack",
-   "summary": [
-    "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-   "image": null,
-   "published_at": "2026-12-15T14:28:43Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
-   "title": "Tesla's self-driving system approved for whole of EU",
-   "summary": [
-    "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-15T14:06:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2451a939ecd75c64bd3c10efbf5c33cce8b62ca6",
-   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "summary": [
-    "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "image": null,
-   "published_at": "2026-12-15T14:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "158640d8aea63d0637c4b5b59ecd5666507ef88d",
-   "title": "Dangerous AI incident could be weeks away, warns PM",
-   "summary": [
-    "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-15T13:21:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1f08388b0c54f0b1131e3be846dcaf96e4102716",
-   "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-   "summary": [
-    "Or the World Cup coverage on Fox, where the “Match Momentum” graphic lent mathematical import to an observation (which team looks more threatening) that can only otherwise be perceived by watching the game."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-   "image": "https://i.guim.co.uk/img/media/e94fbefdd2ad2005631b43759e4a6b0a1db4bd5a/0_239_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=ea1fca63509c0bfc8ace8216e47fac80",
-   "published_at": "2026-12-15T13:00:09Z",
    "category": "tech",
    "related": []
   }

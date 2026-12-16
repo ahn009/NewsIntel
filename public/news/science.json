@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:02:00.260614Z",
+ "generated_at": "2026-12-16T12:15:54.611176Z",
  "story_count": 13,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,9 +20,38 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "aca6f42cda024e6d0e5c229f7d53ced7bf40cac0",
+   "title": "Scientists discover the brain’s secret weapon against cancer",
+   "summary": [
+    "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors.",
+    "While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite.",
+    "By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+   "image": null,
+   "published_at": "2026-12-16T03:15:28Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "5ce6b624df291c9616ca57f3b046b2ddc01e1f2f",
+   "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+   "summary": [
+    "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph.",
+    "The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+   "image": null,
+   "published_at": "2026-12-16T00:19:24Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "57184ba27b3150c3fe45daf8762c769895d63963",
    "title": "Ursid meteor shower to light up the night sky this week",
@@ -175,34 +204,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
    "image": null,
    "published_at": "2026-12-15T02:53:57Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "e13aaddb06dc38022b36f80382279f881b07ce59",
-   "title": "New environment minister appointed to tackle climate change challenge",
-   "summary": [
-    "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-14T19:30:30Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "de9356a0ebd64fc563ba021436881d3fece7d33e",
-   "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-   "summary": [
-    "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System.",
-    "Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune.",
-    "The proposed planet is distinct from the larger and better-known Planet Nine hypothesis."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
-   "image": null,
-   "published_at": "2026-12-14T13:02:35Z",
    "category": "science",
    "related": []
   }
