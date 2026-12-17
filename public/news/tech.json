@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:14:47.187749Z",
+ "generated_at": "2026-12-17T09:37:36.216528Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,9 +20,109 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "e36e1dc619212c5779d119b3c81e67b9daec481d",
+   "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+   "summary": [
+    "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street.",
+    "Big, bold, brushstroke fonts, always in whites, yellows and reds against black backgrounds, with perfectly lit, hyperreal images of burgers and pizzas and fireworks.",
+    "The colours are so warm, the messaging so clear, the imagery so perfect – it’s so right, so familiar, that it feels somehow unreal."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+   "image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=140&quality=85&auto=format&fit=max&s=4e9b81b3ddb1513ca031a438cd77e2fc",
+   "published_at": "2026-12-17T08:36:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "141627e02de90bad3f478ae25117addcb2fd70d8",
+   "title": "Our buildings have grown uglier",
+   "summary": [
+    "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture Comments URL: https://news.ycombinator.com/item?id=50932572 Points: 36 # Comments: 14"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+   "image": null,
+   "published_at": "2026-12-17T08:09:41Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "66aafe16a068e45880e2664f6ca54fb64306f51a",
+   "title": "Show HN: Math 3.0 – Math textbooks with Lean",
+   "summary": [
+    "Article URL: https://math3.tamnd.com/ Comments URL: https://news.ycombinator.com/item?id=50932503 Points: 3 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://math3.tamnd.com/",
+   "image": null,
+   "published_at": "2026-12-17T08:01:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "559fc16076293982309fcff8b33da5a14117b0a6",
+   "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+   "summary": [
+    "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to.",
+    "The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be making two points very clear: “One, I am the only person who can run my company.",
+    "The world’s greatest business leader was also the world’s biggest billion-dollar schmuck."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+   "image": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=140&quality=85&auto=format&fit=max&s=9fa305c17ec08304ad6c640564044635",
+   "published_at": "2026-12-17T06:00:05Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e3d04393efb3455a8e37134495ccb4973995c1a7",
+   "title": "Reflections on xkcd's “Internet Friends”",
+   "summary": [
+    "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/ Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 122 # Comments: 63"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+   "image": null,
+   "published_at": "2026-12-17T05:55:27Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://www.ownyourphone.org/"
+    }
+   ]
+  },
+  {
+   "id": "05d1211086e2e6b62a1c79d4f709c1a40c93eddf",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "summary": [
+    "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "image": null,
+   "published_at": "2026-12-17T04:53:24Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b7862217bd52fba4b023b23c973ee467a5949408",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "summary": [
+    "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T03:28:01Z",
+   "category": "tech",
+   "related": []
+  },
   {
    "id": "107786b0f1e0599df36596fb85dcf327731b1cbe",
    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
@@ -32,7 +132,20 @@
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-17T01:55:34Z",
+   "published_at": "2026-12-17T02:23:09Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "296a8e4acdadb748c5388525b1be93d16d937384",
+   "title": "A woman buried in France 23k years ago carried Siberian DNA",
+   "summary": [
+    "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 85 # Comments: 29"
+   ],
+   "source": "Hacker News",
+   "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+   "image": null,
+   "published_at": "2026-12-17T01:49:38Z",
    "category": "tech",
    "related": []
   },
@@ -66,7 +179,7 @@
    "id": "8413eb71c88fe4add95bda0467f49fbda800b672",
    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
    "summary": [
-    "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 17 # Comments: 1"
+    "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 184 # Comments: 34"
    ],
    "source": "Hacker News",
    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
@@ -102,23 +215,10 @@
    "related": []
   },
   {
-   "id": "468d0ec93efff492a927425e180ff59c41762734",
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "summary": [
-    "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T00:18:13Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "b5bd8a025f35173b6ba67256eed24997e0662bcd",
    "title": "Linux privilege escalation on every kernel from v4.20",
    "summary": [
-    "Article URL: https://seclists.org/oss-sec/2026/q4/1214 Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 96 # Comments: 21"
+    "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 404 # Comments: 148"
    ],
    "source": "Hacker News",
    "url": "https://seclists.org/oss-sec/2026/q4/1214",
@@ -128,30 +228,15 @@
    "related": []
   },
   {
-   "id": "62e74e333cd06f5fc0a21bb3fc2ce4ae3613d920",
-   "title": "CU scientists discover first new land mammal from the US in 8 decades",
-   "summary": [
-    "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 35 # Comments: 3"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-   "image": null,
-   "published_at": "2026-12-16T23:45:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "I don't want your goddamn Claude output",
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "summary": [
-    "I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet.“Does this make sense?”Fuck off.",
-    "If you don’t understand what Claude wrote you shouldn’t even be part of the conversation.“Is there anything here we should act on?”Oh you want me to verify your multiple pages of bullshit?",
-    "What makes you think your Claude gets to assign me work?"
+    "No judicial authorization is required, and these obligations can be imposed in secret.This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure."
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50927814",
+   "url": "https://news.ycombinator.com/item?id=50927980",
    "image": null,
-   "published_at": "2026-12-16T23:28:40Z",
+   "published_at": "2026-12-16T23:44:46Z",
    "category": "tech",
    "related": []
   },
@@ -172,7 +257,7 @@
   },
   {
    "id": "c19ea328851bbb2208d8a5daa40590e92e1ec67b",
-   "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
    "summary": [
     "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target."
    ],
@@ -193,6 +278,19 @@
    "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
    "image": null,
    "published_at": "2026-12-16T22:30:49Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "be901542c0f01a55ae01915690fba8d8f67a8ca9",
+   "title": "Windscribe Is Leaving Canada",
+   "summary": [
+    "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 428 # Comments: 66"
+   ],
+   "source": "Hacker News",
+   "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+   "image": null,
+   "published_at": "2026-12-16T22:05:48Z",
    "category": "tech",
    "related": []
   },
@@ -291,7 +389,7 @@
    "id": "a71bd5054116df992548ad68c40080e454e1d092",
    "title": "Muse Ember 1.1",
    "summary": [
-    "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 127 # Comments: 52"
+    "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 183 # Comments: 81"
    ],
    "source": "Hacker News",
    "url": "https://dev.meta.ai/models/muse-ember",
@@ -314,23 +412,10 @@
    "related": []
   },
   {
-   "id": "46a107ca0988dae486e0a907e02b24a63c3604e2",
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "summary": [
-    "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 232 # Comments: 96"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "image": null,
-   "published_at": "2026-12-16T20:07:25Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "a495c873ee90a1de66353322ef297af6223fe055",
    "title": "Upcoming Critical PHP Security Release",
    "summary": [
-    "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 119 # Comments: 74"
+    "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 272 # Comments: 154"
    ],
    "source": "Hacker News",
    "url": "https://www.php.net/archive/2026.php",
@@ -343,7 +428,7 @@
    "id": "0ec7b7a90b0186e7219edef90f77736c6a2dd7b5",
    "title": "Xorg-Server 26.1.0",
    "summary": [
-    "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 142 # Comments: 51"
+    "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 185 # Comments: 105"
    ],
    "source": "Hacker News",
    "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
@@ -353,41 +438,15 @@
    "related": []
   },
   {
-   "id": "1cd70642b23979cf8b3ed6a3b6628f12f69027fb",
-   "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-   "summary": [
-    "Article URL: https://github.com/ClickHouse/ClickHouse/pull/140426 Comments URL: https://news.ycombinator.com/item?id=50924795 Points: 43 # Comments: 22"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-   "image": null,
-   "published_at": "2026-12-16T19:34:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "6d4819b4d7e63a3aad250bb9bc08b15f1c6fd13f",
    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
    "summary": [
-    "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 336 # Comments: 95"
+    "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 456 # Comments: 127"
    ],
    "source": "Hacker News",
    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
    "image": null,
    "published_at": "2026-12-16T19:19:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c2d84007833d23a23309e492d6f8cd9bdd27dd29",
-   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-   "summary": [
-    "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 132 # Comments: 90"
-   ],
-   "source": "Hacker News",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-   "image": null,
-   "published_at": "2026-12-16T19:15:05Z",
    "category": "tech",
    "related": []
   },
@@ -405,10 +464,23 @@
    "related": []
   },
   {
+   "id": "0f0c0fb8ebca91a44e0f7b0f7d46f0944e14d04c",
+   "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+   "summary": [
+    "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on studentsGoogle has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools.As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+   "image": "https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=140&quality=85&auto=format&fit=max&s=1fe5e2166d51fd41e14779aa17f05d8d",
+   "published_at": "2026-12-16T19:09:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "9d4497b24d3ec8dd29880fee90fc9b88111db4d4",
    "title": "The end of Anna's Archive",
    "summary": [
-    "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2390 # Comments: 576"
+    "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 3149 # Comments: 747"
    ],
    "source": "Hacker News",
    "url": "https://annas-archive.gl/",
@@ -418,10 +490,24 @@
    "related": []
   },
   {
+   "id": "3292557a0d55b586aab76d52e947ba4901d35740",
+   "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+   "summary": [
+    "A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale.",
+    "Two suspects have been arrested in connection with the investigation."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+   "image": "https://i.guim.co.uk/img/media/4d2f46cb73e869174dbbe9bb140d67ea4497db23/646_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=bade19e95373b0caa6d8cb7d310d3f89",
+   "published_at": "2026-12-16T18:58:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "82c50b68cd11c9c40cff81d22178aec5c3911b4a",
    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
    "summary": [
-    "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 268 # Comments: 74"
+    "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 360 # Comments: 87"
    ],
    "source": "Hacker News",
    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
@@ -457,19 +543,6 @@
    "related": []
   },
   {
-   "id": "225e0b0a3596056cf5a5b9fad449bb10a309c34c",
-   "title": "SDR32 – A Modern RTL-SDR Alternative",
-   "summary": [
-    "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 130 # Comments: 35"
-   ],
-   "source": "Hacker News",
-   "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-   "image": null,
-   "published_at": "2026-12-16T17:54:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "7df2261b845ab5397850266c0f851f3985f288db",
    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
    "summary": [
@@ -481,78 +554,6 @@
    "published_at": "2026-12-16T17:39:53Z",
    "category": "tech",
    "related": []
-  },
-  {
-   "id": "7129fd8700b37c7ef1e8e74bd223e28933746923",
-   "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-   "summary": [
-    "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google.",
-    "It could eventually grow to 1 GW of capacity."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-   "image": null,
-   "published_at": "2026-12-16T17:17:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "46bea58caf21c0bea719582083e0e6ce257dcc96",
-   "title": "They were laid off in the AI boom. But they’re still betting on tech",
-   "summary": [
-    "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AIWhen Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed.",
-    "She worried she’d be too upset to write them if she was cut, so she decided to get ahead.A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-   "image": "https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=140&quality=85&auto=format&fit=max&s=8982e0bb08444646fd46b89b967c4a5a",
-   "published_at": "2026-12-16T17:00:49Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "847323c08d5c54701271a356b62cb5df5b10777f",
-   "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-   "summary": [
-    "Article URL: https://www.workatastartup.com/jobs/130698 Comments URL: https://news.ycombinator.com/item?id=50922351 Points: 0 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.workatastartup.com/jobs/130698",
-   "image": null,
-   "published_at": "2026-12-16T17:00:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d46bf1f101ad494319a9c9ed76d819634abc81de",
-   "title": "AI undermines decades of research on effective problem solving",
-   "summary": [
-    "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 378 # Comments: 168"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "image": null,
-   "published_at": "2026-12-16T16:23:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "bc9e82c2ed0c54f0994e1aa678118a71951a2f05",
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "summary": [
-    "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 424 # Comments: 329"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.allstate.com/serviceupdate",
-   "image": null,
-   "published_at": "2026-12-16T16:22:03Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.ownyourphone.org/"
-    }
-   ]
   }
  ]
 }

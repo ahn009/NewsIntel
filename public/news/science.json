@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T02:14:47.188655Z",
- "story_count": 12,
+ "generated_at": "2026-12-17T09:37:36.217201Z",
+ "story_count": 11,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,12 +20,25 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
   {
+   "id": "b48bdcfe0ee66a19b3a555d4cc78f78309f077e4",
+   "title": "2026 will be UK's hottest year on record",
+   "summary": [
+    "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T07:12:25Z",
+   "category": "science",
+   "related": []
+  },
+  {
    "id": "69b48644aee1092746673b57bb15aac8c1c85a36",
-   "title": "2026 will be warmest year ever for UK, Met Office says",
+   "title": "2026 expected to be warmest year on record, Met Office says",
    "summary": [
     "This year is expected to beat the record average annual temperature for the second year in a row."
    ],
@@ -158,32 +171,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
    "image": null,
    "published_at": "2026-12-16T00:19:24Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "56355b5a8cc20f9d569df4def815d29c63340296",
-   "title": "Europe votes to develop independent astronaut programme",
-   "summary": [
-    "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-15T16:49:01Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "57184ba27b3150c3fe45daf8762c769895d63963",
-   "title": "Ursid meteor shower to light up the night sky this week",
-   "summary": [
-    "How, when and where can I best view the Ursid meteor shower?"
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-15T16:26:57Z",
    "category": "science",
    "related": []
   }
