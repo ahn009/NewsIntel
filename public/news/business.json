@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T16:27:25.439409Z",
- "story_count": 21,
+ "generated_at": "2026-12-17T21:07:28.859035Z",
+ "story_count": 23,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,32 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "87732631c4d760594e9730fd74b6e8a122dd95a9",
+   "title": "Christmas joy for Poundland workers after jobs are saved",
+   "summary": [
+    "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T18:35:47Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "d764cb1952dca0db60ac14bf5dde6e17b1bceb1b",
+   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "summary": [
+    "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T16:30:26Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "a641ac9f1faa94dc914a730f00082f4ab5a7b5c5",
    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -271,6 +297,19 @@
    "related": []
   },
   {
+   "id": "a3838441ba7b3cffc50a36761e8cf183b9a8a23b",
+   "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+   "summary": [
+    "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP)."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "image": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=140&quality=85&auto=format&fit=max&s=c5eb9c266a2f368fca5a507ff59436c0",
+   "published_at": "2026-12-16T11:01:36Z",
+   "category": "business",
+   "related": []
+  },
+  {
    "id": "066f350b31f445aef5b6121ed1ba692416c5218d",
    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
    "summary": [
@@ -280,19 +319,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-16T09:11:30Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "f73fe744ccab5ff2feafaf7af8d5e8652bb90241",
-   "title": "Tesco plans grocery deliveries by drone",
-   "summary": [
-    "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-16T07:44:32Z",
    "category": "business",
    "related": []
   }
