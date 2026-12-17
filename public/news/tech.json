@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:37:36.216528Z",
+ "generated_at": "2026-12-17T16:27:25.438845Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,9 +20,300 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "4f282129605c245a04da924731689cb098cc023d",
+   "title": "Mistral 5 Flash and Nano",
+   "summary": [
+    "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 30 # Comments: 10"
+   ],
+   "source": "Hacker News",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "image": null,
+   "published_at": "2026-12-17T16:05:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4ac2263e71ba2d17a2c4596ccbd24a047e2fb81a",
+   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+   "summary": [
+    "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup.",
+    "But to get there, it'll need a profitable market for its devices."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+   "image": null,
+   "published_at": "2026-12-17T16:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ed2ff309407ae54cbc5da3986ffd250a5a7181e2",
+   "title": "New Mistral Model",
+   "summary": [
+    "Article URL: https://twitter.com/MistralAI/status/2133584867233268201 Comments URL: https://news.ycombinator.com/item?id=50937281 Points: 59 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+   "image": null,
+   "published_at": "2026-12-17T15:30:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "dd7959584f006e0f690684cd549f27ed85e3f20e",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "summary": [
+    "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "image": null,
+   "published_at": "2026-12-17T15:21:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8590f9f1609fcd47500538410206e0644dd2aac7",
+   "title": "USB Lidar",
+   "summary": [
+    "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 26 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "image": null,
+   "published_at": "2026-12-17T15:17:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "695fec034297bbcad867b30d32151e5bd78d4adc",
+   "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+   "summary": [
+    "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+   "image": null,
+   "published_at": "2026-12-17T15:14:50Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "883d468a91081744858f2ba3b8004522c3e7ff34",
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "summary": [
+    "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 203 # Comments: 110"
+   ],
+   "source": "Hacker News",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "image": null,
+   "published_at": "2026-12-17T15:01:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e35030fd167adddbf3e4910b48481dabdb09403b",
+   "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+   "summary": [
+    "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+   "image": null,
+   "published_at": "2026-12-17T15:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9ee026a2d1dfcb55c1b9e82dd73c0d7c8fa21425",
+   "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+   "summary": [
+    "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id=50936494 Points: 86 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "image": null,
+   "published_at": "2026-12-17T14:45:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "badb078204e263d2363091c687a25b6186ed70bd",
+   "title": "Spotify now lets users upload and stream their own audio across devices",
+   "summary": [
+    "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+   "image": null,
+   "published_at": "2026-12-17T14:39:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "37aec233da59b458d222f10caa8360f2e6758c7f",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "summary": [
+    "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "image": null,
+   "published_at": "2026-12-17T14:30:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7de9dcb6406d2604d1e9e945a6265a6d5844411a",
+   "title": "JavaScript: Designing a Language in 10 Days",
+   "summary": [
+    "Article URL: https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA Comments URL: https://news.ycombinator.com/item?id=50936201 Points: 10 # Comments: 19"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+   "image": null,
+   "published_at": "2026-12-17T14:26:09Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "45a93c46fa75e2399a19f9eb9948899e894d6af8",
+   "title": "Bill C-22's passage is a generational mistake",
+   "summary": [
+    "Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 454 # Comments: 84"
+   ],
+   "source": "Hacker News",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "image": null,
+   "published_at": "2026-12-17T14:24:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "867f4f31e36a85c67c64563df247adb1e3ee12d1",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "summary": [
+    "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 117 # Comments: 35"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "image": null,
+   "published_at": "2026-12-17T14:22:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cf7263c76277a5ab4665bbc44c290186f29f26de",
+   "title": "The campaign to push Northstar web browser into Linux distributions",
+   "summary": [
+    "Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 20 # Comments: 8"
+   ],
+   "source": "Hacker News",
+   "url": "https://lwn.net/Articles/1102738/",
+   "image": null,
+   "published_at": "2026-12-17T14:06:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "dd59bb9586aabd45fcb83fdf5401fd8ef562f783",
+   "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+   "summary": [
+    "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the originalGet our weekend culture and lifestyle emailNas Nakarus’s video game is tedious – which is why it’s kind of genius.",
+    "It’s called Needle in a Haystack Simulator.",
+    "He wanted to poke fun at an emerging genre he dubs “sort-slop”, where players “do mundane things like stack shelves or sort books in a library”."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+   "image": "https://i.guim.co.uk/img/media/434aa4aecd14c13dcc5542b4e7e0cede2117273c/0_0_1130_904/master/1130.jpg?width=140&quality=85&auto=format&fit=max&s=99f0bb07d27907c4cb4794afd524ea07",
+   "published_at": "2026-12-17T14:00:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d049358ad7469e3d67365f835b9fd12e75a9d55d",
+   "title": "Cybersecurity leaders are not alright",
+   "summary": [
+    "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+   "image": null,
+   "published_at": "2026-12-17T13:45:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c4a1d21246b9174f465b39f60a3bcf2390a224d2",
+   "title": "England's esports team crowned champions of Europe",
+   "summary": [
+    "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T13:05:17Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f9bde772213f6f47449b1064716dc87592e517e6",
+   "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+   "summary": [
+    "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set storyAn AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers.According to Entertainment Weekly, Gable, who died in 1960 aged 59, will appear in a short-form story The King of Hollywood alongside the licensed image of Bettie Page, the celebrated 1950s model, on the Shortical platform."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+   "image": "https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=42aec50d8c3e0f42e28705e0f0b48031",
+   "published_at": "2026-12-17T12:02:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f38de2bfc4d9c07bfd7081f405a16668770a7574",
+   "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+   "summary": [
+    "Maryland store was first to unionize, and after Apple shut it down workers decided to stay togetherFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service.The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in the Hampden community of Baltimore, though Apple workers are planning on launching workshops throughout the community before a formal opening."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+   "image": "https://i.guim.co.uk/img/media/814b236505dc3fdbf27cbdb13dbc3a56978467e4/472_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=872d3ffc931b12de99dc43ca804ac91b",
+   "published_at": "2026-12-17T12:00:38Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8648e61c6537d01eca0fc80151b4572d9fb806e9",
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "summary": [
+    "As more firms fall victim to data breaches, here's what you can do to protect yourself."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T10:07:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "34d12a8eed5cc3f73b7a049af7e79cba082cf7e2",
+   "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
+   "summary": [
+    "Simba’s premium mattress just got an upgrade.",
+    "Here’s what impressed me – and what could be better• The best mattresses, tested• The best mattresses for side sleepersTwo years ago, I put in months of hard sleep to test this bed-in-a-box Simba mattress.",
+    "It ultimately lost that crown to the Otty Original Hybrid but, goodness me, it gave me some glorious sleep along the way.As with other hybrid mattresses, the Simba Hybrid Pro combines pocket springs with various types of memory foam to offer a balance of support and softness."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
+   "image": "https://i.guim.co.uk/img/media/413b74686ce88d2bbda85db2d05164ae6aeb0b36/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=88b12798f85f9a8ed63863f04355a057",
+   "published_at": "2026-12-17T10:00:08Z",
+   "category": "tech",
+   "related": []
+  },
   {
    "id": "e36e1dc619212c5779d119b3c81e67b9daec481d",
    "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
@@ -39,28 +330,15 @@
    "related": []
   },
   {
-   "id": "141627e02de90bad3f478ae25117addcb2fd70d8",
-   "title": "Our buildings have grown uglier",
+   "id": "539ae284f57e2d8c7f219a5fa5bf933ef2586909",
+   "title": "The case of the bug that caused network cards to catch fire",
    "summary": [
-    "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture Comments URL: https://news.ycombinator.com/item?id=50932572 Points: 36 # Comments: 14"
+    "Article URL: https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/ Comments URL: https://news.ycombinator.com/item?id=50932698 Points: 61 # Comments: 30"
    ],
    "source": "Hacker News",
-   "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+   "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
    "image": null,
-   "published_at": "2026-12-17T08:09:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "66aafe16a068e45880e2664f6ca54fb64306f51a",
-   "title": "Show HN: Math 3.0 – Math textbooks with Lean",
-   "summary": [
-    "Article URL: https://math3.tamnd.com/ Comments URL: https://news.ycombinator.com/item?id=50932503 Points: 3 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://math3.tamnd.com/",
-   "image": null,
-   "published_at": "2026-12-17T08:01:56Z",
+   "published_at": "2026-12-17T08:25:49Z",
    "category": "tech",
    "related": []
   },
@@ -78,24 +356,6 @@
    "published_at": "2026-12-17T06:00:05Z",
    "category": "tech",
    "related": []
-  },
-  {
-   "id": "e3d04393efb3455a8e37134495ccb4973995c1a7",
-   "title": "Reflections on xkcd's “Internet Friends”",
-   "summary": [
-    "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/ Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 122 # Comments: 63"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-   "image": null,
-   "published_at": "2026-12-17T05:55:27Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.ownyourphone.org/"
-    }
-   ]
   },
   {
    "id": "05d1211086e2e6b62a1c79d4f709c1a40c93eddf",
@@ -137,19 +397,6 @@
    "related": []
   },
   {
-   "id": "296a8e4acdadb748c5388525b1be93d16d937384",
-   "title": "A woman buried in France 23k years ago carried Siberian DNA",
-   "summary": [
-    "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 85 # Comments: 29"
-   ],
-   "source": "Hacker News",
-   "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-   "image": null,
-   "published_at": "2026-12-17T01:49:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "fab1c43fbee64ab2bd1b3deca48ca563e693c1c5",
    "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
    "summary": [
@@ -179,7 +426,7 @@
    "id": "8413eb71c88fe4add95bda0467f49fbda800b672",
    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
    "summary": [
-    "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 184 # Comments: 34"
+    "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 274 # Comments: 80"
    ],
    "source": "Hacker News",
    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
@@ -215,10 +462,23 @@
    "related": []
   },
   {
+   "id": "468d0ec93efff492a927425e180ff59c41762734",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "summary": [
+    "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T00:18:13Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "b5bd8a025f35173b6ba67256eed24997e0662bcd",
    "title": "Linux privilege escalation on every kernel from v4.20",
    "summary": [
-    "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 404 # Comments: 148"
+    "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 566 # Comments: 243"
    ],
    "source": "Hacker News",
    "url": "https://seclists.org/oss-sec/2026/q4/1214",
@@ -285,273 +545,12 @@
    "id": "be901542c0f01a55ae01915690fba8d8f67a8ca9",
    "title": "Windscribe Is Leaving Canada",
    "summary": [
-    "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 428 # Comments: 66"
+    "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 737 # Comments: 154"
    ],
    "source": "Hacker News",
    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
    "image": null,
    "published_at": "2026-12-16T22:05:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0e555d8606ec1bbe26433017886d92984c3ed49c",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "summary": [
-    "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "image": null,
-   "published_at": "2026-12-16T22:01:11Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "30a5624212c7eacbd733e8205a8cd99d1cc255e7",
-   "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
-   "summary": [
-    "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
-   "image": null,
-   "published_at": "2026-12-16T21:51:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "cefe6658d20530274b3f823b88e5cf9da014d399",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "summary": [
-    "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-16T21:15:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "57e55e4fa5c803377d77df359b77738280a84781",
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "summary": [
-    "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "image": null,
-   "published_at": "2026-12-16T20:48:54Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3757a2e5eca86cc7ba8ab6be3a5e75271a169a60",
-   "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-   "summary": [
-    "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-   "image": null,
-   "published_at": "2026-12-16T20:40:08Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "85874d110fabd7d7fbdae32253d78bb69a773b37",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "summary": [
-    "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "image": null,
-   "published_at": "2026-12-16T20:40:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5e3329be4c562f014cc6ba5c7a27028d704b660f",
-   "title": "Muse arrives on Meta AI glasses in the US",
-   "summary": [
-    "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "image": null,
-   "published_at": "2026-12-16T20:38:07Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a71bd5054116df992548ad68c40080e454e1d092",
-   "title": "Muse Ember 1.1",
-   "summary": [
-    "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 183 # Comments: 81"
-   ],
-   "source": "Hacker News",
-   "url": "https://dev.meta.ai/models/muse-ember",
-   "image": null,
-   "published_at": "2026-12-16T20:31:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ade7bfe91c8a9cdcd2777354f4cc07f5a780653e",
-   "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-   "summary": [
-    "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-   "image": null,
-   "published_at": "2026-12-16T20:22:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a495c873ee90a1de66353322ef297af6223fe055",
-   "title": "Upcoming Critical PHP Security Release",
-   "summary": [
-    "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 272 # Comments: 154"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.php.net/archive/2026.php",
-   "image": null,
-   "published_at": "2026-12-16T19:56:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0ec7b7a90b0186e7219edef90f77736c6a2dd7b5",
-   "title": "Xorg-Server 26.1.0",
-   "summary": [
-    "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 185 # Comments: 105"
-   ],
-   "source": "Hacker News",
-   "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-   "image": null,
-   "published_at": "2026-12-16T19:55:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6d4819b4d7e63a3aad250bb9bc08b15f1c6fd13f",
-   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-   "summary": [
-    "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 456 # Comments: 127"
-   ],
-   "source": "Hacker News",
-   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-   "image": null,
-   "published_at": "2026-12-16T19:19:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "21428610be6257222a3972fe41884f1b0d3b9301",
-   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "summary": [
-    "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "image": null,
-   "published_at": "2026-12-16T19:13:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0f0c0fb8ebca91a44e0f7b0f7d46f0944e14d04c",
-   "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-   "summary": [
-    "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on studentsGoogle has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools.As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-   "image": "https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=140&quality=85&auto=format&fit=max&s=1fe5e2166d51fd41e14779aa17f05d8d",
-   "published_at": "2026-12-16T19:09:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9d4497b24d3ec8dd29880fee90fc9b88111db4d4",
-   "title": "The end of Anna's Archive",
-   "summary": [
-    "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 3149 # Comments: 747"
-   ],
-   "source": "Hacker News",
-   "url": "https://annas-archive.gl/",
-   "image": null,
-   "published_at": "2026-12-16T18:58:40Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3292557a0d55b586aab76d52e947ba4901d35740",
-   "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "summary": [
-    "A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale.",
-    "Two suspects have been arrested in connection with the investigation."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-   "image": "https://i.guim.co.uk/img/media/4d2f46cb73e869174dbbe9bb140d67ea4497db23/646_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=bade19e95373b0caa6d8cb7d310d3f89",
-   "published_at": "2026-12-16T18:58:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "82c50b68cd11c9c40cff81d22178aec5c3911b4a",
-   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-   "summary": [
-    "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 360 # Comments: 87"
-   ],
-   "source": "Hacker News",
-   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-   "image": null,
-   "published_at": "2026-12-16T18:45:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "89e5c34f5b2b599d07c749ac6418641747f771d0",
-   "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-   "summary": [
-    "The physical copies were set to be destroyed in a process known as “destructive scanning”, in which a book’s spine is cut off so its pages can be fed through a scanner."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-   "image": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=b23d872e4fb4f0f35f1506e88007e2cb",
-   "published_at": "2026-12-16T18:39:55Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c8e5bc1811e8896ef78c7141ef48cf53965c895d",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "summary": [
-    "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "image": null,
-   "published_at": "2026-12-16T18:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7df2261b845ab5397850266c0f851f3985f288db",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "summary": [
-    "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "image": null,
-   "published_at": "2026-12-16T17:39:53Z",
    "category": "tech",
    "related": []
   }

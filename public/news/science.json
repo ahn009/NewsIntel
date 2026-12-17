@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T09:37:36.217201Z",
- "story_count": 11,
+ "generated_at": "2026-12-17T16:27:25.439784Z",
+ "story_count": 17,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,78 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "d18a9baa6930c4c198e4f062837105799cf03d35",
+   "title": "Delight at first peat bog beaver release",
+   "summary": [
+    "Craddocks Moss is the first lowland raised bog in England where beavers have been released."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T12:38:11Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "4349a8f51f505cf24b1929ea8dce584cc04dbb36",
+   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+   "summary": [
+    "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals.",
+    "Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight.",
+    "This unusual combination may help it thrive in nutrient-poor Arctic waters."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "image": null,
+   "published_at": "2026-12-17T12:15:25Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "ae2ead4d76a30dd04b991fb3ef71a8ec3a23e9c8",
+   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+   "summary": [
+    "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years.",
+    "A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+   "image": null,
+   "published_at": "2026-12-17T11:43:09Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "9cbd4e38622883e0d2a7e34f932bb5b42630681c",
+   "title": "Why it matters that 2026 will become UK's warmest year on record",
+   "summary": [
+    "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-17T11:41:37Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "256b76e9a4fd5be5ef57d38eba33f29bd0c3736b",
+   "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+   "summary": [
+    "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang.",
+    "The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+   "image": null,
+   "published_at": "2026-12-17T08:16:48Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "b48bdcfe0ee66a19b3a555d4cc78f78309f077e4",
    "title": "2026 will be UK's hottest year on record",
@@ -37,8 +106,50 @@
    "related": []
   },
   {
+   "id": "b520a24ca34e9ae979bec5c99f91471b1310287e",
+   "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+   "summary": [
+    "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable.",
+    "The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+   "image": null,
+   "published_at": "2026-12-17T05:50:58Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "92179a827a0ff2cbab0e44848a21775e7d5bfad2",
+   "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+   "summary": [
+    "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper.",
+    "The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+   "image": null,
+   "published_at": "2026-12-17T02:57:16Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "3cc2202b044e2cea3fcdb9c2e7152e9eaf63008f",
+   "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+   "summary": [
+    "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people.",
+    "The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+   "image": null,
+   "published_at": "2026-12-17T02:04:31Z",
+   "category": "science",
+   "related": []
+  },
+  {
    "id": "69b48644aee1092746673b57bb15aac8c1c85a36",
-   "title": "2026 expected to be warmest year on record, Met Office says",
+   "title": "2026 expected to be UK's warmest year on record, Met Office says",
    "summary": [
     "This year is expected to beat the record average annual temperature for the second year in a row."
    ],
@@ -142,35 +253,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
    "image": null,
    "published_at": "2026-12-16T11:12:40Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "aca6f42cda024e6d0e5c229f7d53ced7bf40cac0",
-   "title": "Scientists discover the brain’s secret weapon against cancer",
-   "summary": [
-    "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors.",
-    "While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite.",
-    "By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-   "image": null,
-   "published_at": "2026-12-16T03:15:28Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "5ce6b624df291c9616ca57f3b046b2ddc01e1f2f",
-   "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-   "summary": [
-    "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph.",
-    "The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-   "image": null,
-   "published_at": "2026-12-16T00:19:24Z",
    "category": "science",
    "related": []
   }
