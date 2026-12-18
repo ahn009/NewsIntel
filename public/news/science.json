@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T08:01:57.550533Z",
- "story_count": 16,
+ "generated_at": "2026-12-18T14:55:12.373321Z",
+ "story_count": 23,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,93 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "a29e16f099b6e9d3f633d2621f7c2465b7cf6490",
+   "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+   "summary": [
+    "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state.",
+    "Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+   "image": null,
+   "published_at": "2026-12-18T12:40:54Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "92ef0a24971d7d3202c5293aaa0d377d4017ccc7",
+   "title": "Ancient Romans may have loved this mysterious plant into extinction",
+   "summary": [
+    "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor.",
+    "The elusive herb resisted cultivation and eventually disappeared, possibly because of excessive demand, environmental changes, and overgrazing.",
+    "A giant fennel found in modern-day Turkey bears a remarkable resemblance to the lost plant."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+   "image": null,
+   "published_at": "2026-12-18T12:08:57Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "52e1dde8fb50e70394da660e972196b5f189799e",
+   "title": "How prehistoric poop may have changed life on Earth forever",
+   "summary": [
+    "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop.",
+    "Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+   "image": null,
+   "published_at": "2026-12-18T11:32:48Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "64b01c38ce2a6cef49e13306b910e16597faf108",
+   "title": "Volunteer 'goat checkers' wanted in city park",
+   "summary": [
+    "The volunteers will monitor 10 goats that are being released to manage a park landscape."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T11:27:07Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "57184ba27b3150c3fe45daf8762c769895d63963",
+   "title": "Ursid meteor shower to light up the night sky this week",
+   "summary": [
+    "How, when and where can I best view the Ursid meteor shower?"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T11:23:49Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "6c0f5ffbbce0da8a0d92ddc637d57a54f1f0db26",
+   "title": "Your voice may reveal how fast your brain and body are aging",
+   "summary": [
+    "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia.",
+    "Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function.",
+    "Speech even reflected the cumulative effects of lifelong social hardships."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+   "image": null,
+   "published_at": "2026-12-18T10:47:39Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "5cd3f9d0f94638e253be559502adf22c60c8900e",
    "title": "Heath's restoration to 'cut fire and flood risk'",
@@ -59,6 +143,48 @@
    "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-18T06:03:26Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "2e882446d967f3724522d596d03ac99bbf00db97",
+   "title": "This australian frog has a hidden color-shifting superpower",
+   "summary": [
+    "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green.",
+    "The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+   "image": null,
+   "published_at": "2026-12-18T04:27:59Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "07ee247a4e1028b35132f827aecc0c93be8b8f63",
+   "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+   "summary": [
+    "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes.",
+    "Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+   "image": null,
+   "published_at": "2026-12-18T02:54:17Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "373974405aa2219f553cfdee333e4a31635dcb25",
+   "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+   "summary": [
+    "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24.",
+    "Scientists suspect that persistent changes to the gut microbiome may help explain this connection, with certain antibiotics showing particularly strong associations."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+   "image": null,
+   "published_at": "2026-12-18T00:41:36Z",
    "category": "science",
    "related": []
   },
@@ -208,33 +334,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
    "image": null,
    "published_at": "2026-12-17T02:57:16Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "3cc2202b044e2cea3fcdb9c2e7152e9eaf63008f",
-   "title": "Ancient cave walls have been hiding human DNA for thousands of years",
-   "summary": [
-    "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people.",
-    "The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-   "image": null,
-   "published_at": "2026-12-17T02:04:31Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "69b48644aee1092746673b57bb15aac8c1c85a36",
-   "title": "2026 expected to be UK's warmest year on record, Met Office says",
-   "summary": [
-    "This year is expected to beat the record average annual temperature for the second year in a row."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T00:51:09Z",
    "category": "science",
    "related": []
   }

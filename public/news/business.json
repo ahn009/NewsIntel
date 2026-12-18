@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T08:01:57.550265Z",
- "story_count": 19,
+ "generated_at": "2026-12-18T14:55:12.373057Z",
+ "story_count": 23,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,87 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "a925c36db8e2f211a1d8bedaad6f3f8719de62d0",
+   "title": "Free activities for families over Christmas",
+   "summary": [
+    "Almost 100 activities are on offer across Hull for free or at low cost for families."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T13:30:41Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "3ab5adf2437dcdf8bee4049a0c11ee4633db90b8",
+   "title": "Woman struggles to raise cash to keep elderly warm",
+   "summary": [
+    "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T13:17:13Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "b3942bf524c750a7e9557ef43b1732027c0df915",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "summary": [
+    "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T12:20:42Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "7197969275009f8328f35edff564c5a6f4a904c4",
+   "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+   "summary": [
+    "CEOs called her a “bully” (and much worse) as the agency pursued companies like Meta and Epic Games, blocked a huge merger between the grocers Krogers and Albertsons and banned junk fees."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "image": "https://i.guim.co.uk/img/media/8b056e0da6d89cd780ac9ca0e63a3191ef09a005/100_508_2667_2132/master/2667.jpg?width=140&quality=85&auto=format&fit=max&s=e5f8604162393f6269968d8b2d2ff8ca",
+   "published_at": "2026-12-18T11:00:05Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "5c629a005ca7441ae52c8881fc8016bf1a03827e",
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "summary": [
+    "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T10:28:56Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "1269c0ba4da781dba284431f9892c393555c8d62",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "summary": [
+    "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T08:12:12Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "e85d103e93729417a105326ecac9d410d5db28d5",
    "title": "'Judge me on the cost of living' says PM",
@@ -33,6 +111,32 @@
    "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-18T06:00:23Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "31721e6b30998393c2cc22bd847cad78f9868892",
+   "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
+   "summary": [
+    "The vote comes as California grapples with a dramatic increase in cases of silicosis, a lung disease caused by breathing in toxic airborne silica dust particles 100 times smaller than ordinary sand."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+   "image": "https://i.guim.co.uk/img/media/9433492dc35aeecbbbc9376480365500744936ec/132_0_3001_2400/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=9b6d6f53452b51bfb843c4b0767dc9a0",
+   "published_at": "2026-12-18T01:28:32Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "c214967c789f4d6db6c73b9e627ea52369ea018f",
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "summary": [
+    "There are hopes this year's blockbuster productions could mean more jobs in film for young people."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T00:42:47Z",
    "category": "business",
    "related": []
   },
@@ -50,6 +154,19 @@
    "related": []
   },
   {
+   "id": "2330afbf26d61cca8ff11b81261cb9a008ee2b72",
+   "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+   "summary": [
+    "Bill would limit current practice of hiring outside delivery companies, providing stronger worker protectionsThe New York City council approved legislation Thursday aimed at overhauling Amazon’s delivery operations, with a landmark bill meant to improve street safety and enhance worker protections across the city.The council voted 41-8 to pass the Delivery Protection Act, which makes New York the first city in the US to regulate Amazon’s delivery operations, restricting the company’s reliance on third-party contractors responsible for delivering most packages to New Yorkers."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+   "image": "https://i.guim.co.uk/img/media/3afb89cdfa4b7a5387c91c21642e40dede179a97/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ce0e13a7834a71b8ef468cda5d9470ed",
+   "published_at": "2026-12-17T23:08:01Z",
+   "category": "business",
+   "related": []
+  },
+  {
    "id": "b25508c93ebf5882e73684430177256f2eabd0bf",
    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
    "summary": [
@@ -59,19 +176,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-17T20:47:12Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "dc4d4192a8d0db79bff3ffe7e5d05996d6c35be5",
-   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "summary": [
-    "Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "image": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=138be425c7ba5f67ba3556bdfbce3613",
-   "published_at": "2026-12-17T19:15:50Z",
    "category": "business",
    "related": []
   },
@@ -111,6 +215,19 @@
    "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-17T16:30:26Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "4811e94dd90cebccc5fd4ff78ee7da8d61c42045",
+   "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+   "summary": [
+    "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppersFor the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware and household items, later fashion, furniture and almost everything else in between.It has traditionally celebrated Christmas with its historic facade decked with colourful lights and animated window displays drawing crowds of enchanted children."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+   "image": "https://i.guim.co.uk/img/media/e110958ccfeae5c06aa6371d34f8bd9837635657/46_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c64b78e653fb1ced50b2c69a1c58303e",
+   "published_at": "2026-12-17T15:49:29Z",
    "category": "business",
    "related": []
   },
@@ -167,19 +284,6 @@
    "related": []
   },
   {
-   "id": "6a383742a38d4db26d106382c65d1b9c0ffd6de4",
-   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "summary": [
-    "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect usersThe European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading to “excessive and compulsive use of the app”."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "image": "https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=417cb9837e650c48ad1697c86efba4f6",
-   "published_at": "2026-12-17T13:16:11Z",
-   "category": "business",
-   "related": []
-  },
-  {
    "id": "020f255fa0ed70846a5c0e1d327b6ceef7d33425",
    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
    "summary": [
@@ -193,28 +297,15 @@
    "related": []
   },
   {
-   "id": "e1b626177199ea2afa221b9614c677b9b2f0819b",
-   "title": "Rising demand for charity's food and fuel vouchers",
+   "id": "f38de2bfc4d9c07bfd7081f405a16668770a7574",
+   "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
    "summary": [
-    "The charity Caring Cooks says an increasing number of working families are asking for support."
+    "Maryland store was first to unionize, and after Apple shut it down workers decided to stay togetherFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service.The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in the Hampden community of Baltimore, though Apple workers are planning on launching workshops throughout the community before a formal opening."
    ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T09:36:04Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "a6890fe44a3ac19df667b34e6cacde57a7bbed6f",
-   "title": "What we know about Andy Burnham's 10-year plan",
-   "summary": [
-    "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\"."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T07:10:05Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+   "image": "https://i.guim.co.uk/img/media/814b236505dc3fdbf27cbdb13dbc3a56978467e4/472_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=872d3ffc931b12de99dc43ca804ac91b",
+   "published_at": "2026-12-17T12:00:38Z",
    "category": "business",
    "related": []
   },
@@ -228,45 +319,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-17T06:22:05Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "5ca8c353d1508dcc136425aabef3f1d2da9460f3",
-   "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-   "summary": [
-    "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T00:01:02Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "05e941e160b20d7fbbb626c2df5bb992adfad338",
-   "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-   "summary": [
-    "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-16T21:27:42Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "d71e908abc99c4cbf612a6798101eafa34a5d3d6",
-   "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-   "summary": [
-    "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential electionSmartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down on efforts to get details on the network’s decision to abruptly part ways with longtime host Maria Bartiromo, a co-defendant in the case.In a filing on Tuesday, Smartmatic asked David B Cohen, the New York state supreme court justice, to overturn a determination last week by a judicial hearing officer that the company was not entitled to further discovery regarding Bartiromo’s unexplained departure, as the voting technology company had requested in September."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-   "image": "https://i.guim.co.uk/img/media/9ad4c770401b8fdef9c530f6ab8ca341bdee05d3/0_92_2386_1909/master/2386.jpg?width=140&quality=85&auto=format&fit=max&s=93518907ecab3bdf8b504ade4a0f9b90",
-   "published_at": "2026-12-16T20:59:39Z",
    "category": "business",
    "related": []
   }

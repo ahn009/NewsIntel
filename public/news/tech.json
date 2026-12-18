@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:01:57.549823Z",
+ "generated_at": "2026-12-18T14:55:12.372626Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,14 +20,236 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "172f78a57eee363cc1082f4188fad3ac9290576f",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "summary": [
+    "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T14:00:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "fdc91593f3925427124857435905d01ee66886c3",
+   "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+   "summary": [
+    "Lauded as the best Bond game since GoldenEye 007 in the 1990s, First Light has sold five million copies so far.",
+    "There’s no release window yet, but Gibson returns as the star, and the game will take him further down the road as an MI6 agent."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+   "image": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=6df29c25abea7df1864234725fcf3bb4",
+   "published_at": "2026-12-18T14:00:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e0581570da590e66c3e8fc088075d3ff068dfd69",
+   "title": "Using Apple's foundation models in Wolfram Language sessions",
+   "summary": [
+    "Article URL: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659 Comments URL: https://news.ycombinator.com/item?id=50951473 Points: 12 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+   "image": null,
+   "published_at": "2026-12-18T13:52:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c6dacd8825f07aeacf770bc39583a0d67db19c62",
+   "title": "Anthropic paid UK staff £1.2m on average last year",
+   "summary": [
+    "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights.It is almost double what the AI developer spent on staff pay in the UK the year prior, when the average package stood at £560,000."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+   "image": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7",
+   "published_at": "2026-12-18T13:45:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3deb4702086e2cbd24d83f8b5debfd66805c6dbd",
+   "title": "Long Live Anna's Archive",
+   "summary": [
+    "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 124 # Comments: 40"
+   ],
+   "source": "Hacker News",
+   "url": "https://murugappan.com/long-live-annas-archive/",
+   "image": null,
+   "published_at": "2026-12-18T13:33:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6fcaad83a4bba18bed6c48ec8c775cf739227218",
+   "title": "Doctors fear AI could hurt patients, but they’re still training it",
+   "summary": [
+    "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose diseaseFor roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist.Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+   "image": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=140&quality=85&auto=format&fit=max&s=273aa0d4bb29f16ca8310a5b59574cd1",
+   "published_at": "2026-12-18T12:51:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "74e66f6ffe4d85dbadf1635f3eb093458b18b07f",
+   "title": "The irony behind Anna's Archive shutdown",
+   "summary": [
+    "Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 73 # Comments: 15"
+   ],
+   "source": "Hacker News",
+   "url": "https://carette.xyz/posts/money_vs_justice/",
+   "image": null,
+   "published_at": "2026-12-18T12:27:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e2ef6912a0fd33c92f8396a1d1046417a42bbd60",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "summary": [
+    "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T12:26:05Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "summary": [
+    "Comments URL: https://news.ycombinator.com/item?id=50950472 Points: 98 # Comments: 59"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50950472",
+   "image": null,
+   "published_at": "2026-12-18T12:25:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "973ef3aef236b40ebcf430ba53429bb20a2b5d64",
+   "title": "Show HN: Everything Is Shit Now",
+   "summary": [
+    "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 553 # Comments: 265"
+   ],
+   "source": "Hacker News",
+   "url": "https://enshittification.peng.ly/",
+   "image": null,
+   "published_at": "2026-12-18T12:24:05Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f1dfe0b3f9390446e89dba7bec6ee5e94e82e3f0",
+   "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+   "summary": [
+    "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+   "image": null,
+   "published_at": "2026-12-18T12:01:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "80f0109b675dbd4bae9b4c2b08423c8742f1d91b",
+   "title": "IP address retention by ISPs approved in Germany",
+   "summary": [
+    "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 278 # Comments: 199"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+   "image": null,
+   "published_at": "2026-12-18T11:30:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "144487ecfb5f749eb4b2fdb0b234a3a6938de750",
+   "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
+   "summary": [
+    "Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are womenJenny Stone’s home is a Grand Theft Auto VI household."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
+   "image": "https://i.guim.co.uk/img/media/1053f6360dabcacdca096ffd5b58208f62a9358b/386_0_2536_2031/master/2536.jpg?width=140&quality=85&auto=format&fit=max&s=8856559c4dc6f2b2f9edc6417d6f59e5",
+   "published_at": "2026-12-18T10:00:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e390ab9a344c7029e7c0884e01dfb76c366ab1ca",
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+   "summary": [
+    "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups sayThe British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “racist bias” in its “flawed” system.The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+   "image": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1b5e85e98436a7e71984761b9cc892a8",
+   "published_at": "2026-12-18T09:00:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3ad9557efb667352e0fb809f47bb114934be7023",
+   "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+   "summary": [
+    "Article URL: https://www.fredrin.com Comments URL: https://news.ycombinator.com/item?id=50948678 Points: 35 # Comments: 28"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.fredrin.com",
+   "image": null,
+   "published_at": "2026-12-18T08:48:20Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1ac17e5a29e6c465d7b4c6763f7c9568dfc8c7f0",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "summary": [
+    "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 238 # Comments: 90"
+   ],
+   "source": "Hacker News",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "image": null,
+   "published_at": "2026-12-18T08:44:07Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0d8a13b42e0ec0495a7c70ab38a99d7dbe69226e",
+   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "summary": [
+    "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record• Have you protected your passwords?"
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "image": "https://i.guim.co.uk/img/media/dfe8087e539ab79a1749482134e517eb4c79d7fa/985_392_4141_3313/master/4141.jpg?width=140&quality=85&auto=format&fit=max&s=2a8e0e89ce7f28f3712e15a2ba021b30",
+   "published_at": "2026-12-18T08:22:11Z",
+   "category": "tech",
+   "related": []
+  },
   {
    "id": "df185622f887c7a734cb1a68b4763555e7ae7223",
    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
    "summary": [
-    "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 75 # Comments: 16"
+    "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 417 # Comments: 116"
    ],
    "source": "Hacker News",
    "url": "https://github.com/jonathanmuller/NoModem",
@@ -40,7 +262,7 @@
    "id": "75dcf071e3ca634a59c0a37da7114f5a0f197f97",
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
    "summary": [
-    "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 52 # Comments: 21"
+    "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 186 # Comments: 92"
    ],
    "source": "Hacker News",
    "url": "https://github.com/web-casa/divemakeup",
@@ -53,7 +275,7 @@
    "id": "c535c0d441925ab3d687b4a90a3747d631df12d8",
    "title": "The Hacker News community in your city",
    "summary": [
-    "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 214 # Comments: 54"
+    "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 598 # Comments: 218"
    ],
    "source": "Hacker News",
    "url": "https://meet.hn",
@@ -66,7 +288,7 @@
    "id": "5d8c901f0c347b7701d1e3671b9e1a67329706d4",
    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
    "summary": [
-    "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 27 # Comments: 12"
+    "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 97 # Comments: 36"
    ],
    "source": "Hacker News",
    "url": "https://www.gr.inc/releases/relic",
@@ -79,7 +301,7 @@
    "id": "9d79736ebcd00cb94299a7f44931f68a06ea43cb",
    "title": "My first hardware project in Shenzhen",
    "summary": [
-    "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 33 # Comments: 3"
+    "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 173 # Comments: 71"
    ],
    "source": "Hacker News",
    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
@@ -92,25 +314,12 @@
    "id": "642e1f0eb1ec8eb7a691285bfcc33b13c72d9e36",
    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
    "summary": [
-    "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 64 # Comments: 18"
+    "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 151 # Comments: 39"
    ],
    "source": "Hacker News",
    "url": "https://arxiv.org/abs/2612.26424",
    "image": null,
    "published_at": "2026-12-18T02:53:49Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2f65b8932453f5e93062e0783ec6478cac91eac6",
-   "title": "GCC, Clang and Rust string sorting is quadratically slow",
-   "summary": [
-    "Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 39 # Comments: 15"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/tczajka/slow-sort",
-   "image": null,
-   "published_at": "2026-12-18T02:14:33Z",
    "category": "tech",
    "related": []
   },
@@ -129,7 +338,7 @@
   },
   {
    "id": "34127d6aefbdcf025358523c1139dbb0ee710116",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "summary": [
     "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
    ],
@@ -154,33 +363,15 @@
    "related": []
   },
   {
-   "id": "be504cf6b2a3c610cde1d14ada693b58643425e4",
-   "title": "Mathocalypse Tracker",
+   "id": "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "summary": [
-    "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 131 # Comments: 94"
+    "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
    ],
-   "source": "Hacker News",
-   "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-18T00:33:39Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://mistral.ai/news/mistral-5/"
-    }
-   ]
-  },
-  {
-   "id": "1b66b2a55ac576a45d4f2a45b4a4286ca0feccbd",
-   "title": "Π1: Expanding the Horizon of Physical Autonomy",
-   "summary": [
-    "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 94 # Comments: 28"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.pi.website/blog/pi1",
-   "image": null,
-   "published_at": "2026-12-18T00:32:18Z",
+   "published_at": "2026-12-17T23:22:33Z",
    "category": "tech",
    "related": []
   },
@@ -198,6 +389,19 @@
    "related": []
   },
   {
+   "id": "3e689ff7f765955e4dbd4744db596ff3345f9e30",
+   "title": "Pangram Bounty Claimed",
+   "summary": [
+    "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 271 # Comments: 212"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+   "image": null,
+   "published_at": "2026-12-17T22:46:08Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "65e6816bf0c9a332e2e14c398a63d1c91be7c937",
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "summary": [
@@ -211,6 +415,19 @@
    "related": []
   },
   {
+   "id": "19bc96ae96ef2d85f99a7ef9de7856829b3fe220",
+   "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+   "summary": [
+    "Article URL: https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/ Comments URL: https://news.ycombinator.com/item?id=50942995 Points: 7 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+   "image": null,
+   "published_at": "2026-12-17T21:25:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "9ea3aa4ecfb9e75b7e748d017e115fa1ec61eefb",
    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
    "summary": [
@@ -220,19 +437,6 @@
    "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
    "image": null,
    "published_at": "2026-12-17T21:03:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7543a9d564250e098c353ac05982d81462cad294",
-   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-   "summary": [
-    "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.workatastartup.com/jobs/131519",
-   "image": null,
-   "published_at": "2026-12-17T21:00:10Z",
    "category": "tech",
    "related": []
   },
@@ -267,7 +471,7 @@
    "title": "Keycloak authentication bypass/account takeover vulnerability",
    "summary": [
     "https://cert.europa.eu/publications/security-advisories/2026...",
-    "Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 347 # Comments: 101"
+    "Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 419 # Comments: 130"
    ],
    "source": "Hacker News",
    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
@@ -280,7 +484,7 @@
    "id": "8b76ba3d5b90c10d3f24ed0f5d3d81e80cb64c3c",
    "title": "Magnolia, a free post-quantum CA operated in Europe",
    "summary": [
-    "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 272 # Comments: 39"
+    "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 429 # Comments: 63"
    ],
    "source": "Hacker News",
    "url": "https://blog.magnolia-ca.eu/hello/",
@@ -316,15 +520,15 @@
    "related": []
   },
   {
-   "id": "ce76e407bb3dfaf9e872003a1c7a01bc1881fffe",
-   "title": "Mojo v1.3.0",
+   "id": "dc4d4192a8d0db79bff3ffe7e5d05996d6c35be5",
+   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
    "summary": [
-    "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 139 # Comments: 48"
+    "Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives."
    ],
-   "source": "Hacker News",
-   "url": "https://mojolang.org/releases/v1.3.0/",
-   "image": null,
-   "published_at": "2026-12-17T19:02:31Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "image": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=138be425c7ba5f67ba3556bdfbce3613",
+   "published_at": "2026-12-17T19:15:50Z",
    "category": "tech",
    "related": []
   },
@@ -338,217 +542,6 @@
    "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
    "image": null,
    "published_at": "2026-12-17T19:01:29Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "460b149b75d27da14f141123b6badb428e75deba",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "summary": [
-    "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "image": null,
-   "published_at": "2026-12-17T18:29:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c8e41075ba2c5d72ed578ba9635cb42943832c22",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "summary": [
-    "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "image": null,
-   "published_at": "2026-12-17T18:09:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6c5f962414b29bba71967cc826ef3f591b7e0d0b",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "summary": [
-    "The same model powering Muse's voice interactions is now available to developers."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "image": null,
-   "published_at": "2026-12-17T18:00:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b7179f5afc54b353c22408dd68cbb59e172f1f38",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "summary": [
-    "Claude can also now live translate a conversation with another person"
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "image": null,
-   "published_at": "2026-12-17T18:00:08Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ea1cc6005f3688ddd80caa12730f1014adea3bd8",
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "summary": [
-    "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 440 # Comments: 216"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "image": null,
-   "published_at": "2026-12-17T17:43:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8a351246812d9d8b69f38818efd082a1fea20de4",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "summary": [
-    "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "image": null,
-   "published_at": "2026-12-17T17:42:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3e409235c49e6bb16af1f2f35d00de9e40fbb1e4",
-   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-   "summary": [
-    "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-   "image": null,
-   "published_at": "2026-12-17T17:30:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b2935d86292ca82d7cb2edb5f48bdbf36a1fbf9c",
-   "title": "Go 1.28 Release Candidate is released",
-   "summary": [
-    "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 200 # Comments: 79"
-   ],
-   "source": "Hacker News",
-   "url": "https://go.dev/doc/go1.28",
-   "image": null,
-   "published_at": "2026-12-17T17:08:18Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "98485e87b11cdb2c052815fea5373b2c526ad272",
-   "title": "Claude Conjectures",
-   "summary": [
-    "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 565 # Comments: 333"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/conjectures",
-   "image": null,
-   "published_at": "2026-12-17T17:05:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "199d3d021c2dbf7c1f04b2fc94d9f227e3b2417f",
-   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-   "summary": [
-    "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "image": null,
-   "published_at": "2026-12-17T17:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c2e6e3b30e96f35c0d8f98aa799d64eb1d4c2c14",
-   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-   "summary": [
-    "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "image": null,
-   "published_at": "2026-12-17T17:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3360d6b38f70108f2b0cf55803f2838388d42702",
-   "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-   "summary": [
-    "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-   "image": null,
-   "published_at": "2026-12-17T16:57:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4ac2263e71ba2d17a2c4596ccbd24a047e2fb81a",
-   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-   "summary": [
-    "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup.",
-    "But to get there, it'll need a profitable market for its devices."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-   "image": null,
-   "published_at": "2026-12-17T16:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "883d468a91081744858f2ba3b8004522c3e7ff34",
-   "title": "Goodbye Electron: Native desktop and web on Rune",
-   "summary": [
-    "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 903 # Comments: 523"
-   ],
-   "source": "Hacker News",
-   "url": "https://opencode.ai/changelog/v2.6.0",
-   "image": null,
-   "published_at": "2026-12-17T15:01:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "45a93c46fa75e2399a19f9eb9948899e894d6af8",
-   "title": "Bill C-22's passage is a generational mistake",
-   "summary": [
-    "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...Related ongoing threads:Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980Windscribe Is Leaving Canada - https://news.ycombinator.c"
-   ],
-   "source": "Hacker News",
-   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-   "image": null,
-   "published_at": "2026-12-17T14:24:52Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "summary": [
-    "My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google.",
-    "There are multiple accounts I can't reach, with subscriptions that keep charging me, etc.Does anyone have any advice?",
-    "Why is it linked to Gemini accounts?Edit: before you ask me why I used a standart account for business; I was broke when I started this."
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50936177",
-   "image": null,
-   "published_at": "2026-12-17T14:24:41Z",
    "category": "tech",
    "related": []
   }
