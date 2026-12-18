@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:55:12.373057Z",
+ "generated_at": "2026-12-18T19:40:44.125504Z",
  "story_count": 23,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,9 +20,22 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "dd3adbc831111128eb2d5d2ece51f264c80bdbda",
+   "title": "Bee Network fares frozen for whole of 2027",
+   "summary": [
+    "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T15:54:49Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "a925c36db8e2f211a1d8bedaad6f3f8719de62d0",
    "title": "Free activities for families over Christmas",
@@ -155,9 +168,9 @@
   },
   {
    "id": "2330afbf26d61cca8ff11b81261cb9a008ee2b72",
-   "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+   "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
    "summary": [
-    "Bill would limit current practice of hiring outside delivery companies, providing stronger worker protectionsThe New York City council approved legislation Thursday aimed at overhauling Amazon’s delivery operations, with a landmark bill meant to improve street safety and enhance worker protections across the city.The council voted 41-8 to pass the Delivery Protection Act, which makes New York the first city in the US to regulate Amazon’s delivery operations, restricting the company’s reliance on third-party contractors responsible for delivering most packages to New Yorkers."
+    "Legislation limits current practice of hiring outside delivery companies, providing stronger worker protectionsThe New York City council approved legislation on Thursday aimed at overhauling Amazon’s delivery operations, with a landmark bill meant to improve street safety and enhance worker protections across the city.The council voted 41-8 to pass the Delivery Protection Act, which makes New York the first city in the US to regulate Amazon’s delivery operations, restricting the company’s reliance on third-party contractors responsible for delivering most packages to New Yorkers."
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
@@ -306,19 +319,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
    "image": "https://i.guim.co.uk/img/media/814b236505dc3fdbf27cbdb13dbc3a56978467e4/472_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=872d3ffc931b12de99dc43ca804ac91b",
    "published_at": "2026-12-17T12:00:38Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "f28139b4b50c26629c9cf16cfec398936244df90",
-   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-   "summary": [
-    "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T06:22:05Z",
    "category": "business",
    "related": []
   }

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T14:55:12.373321Z",
- "story_count": 23,
+ "generated_at": "2026-12-18T19:40:44.125781Z",
+ "story_count": 20,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,22 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "ac0cd2faf344e2b4858fd26eb5ae938754394937",
+   "title": "At least 21 killed by mudslide in Peruvian Andes",
+   "summary": [
+    "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T17:01:26Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "a29e16f099b6e9d3f633d2621f7c2465b7cf6490",
    "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
@@ -202,19 +215,6 @@
    "related": []
   },
   {
-   "id": "ac0cd2faf344e2b4858fd26eb5ae938754394937",
-   "title": "At least 13 killed by mudslide in Peruvian Andes",
-   "summary": [
-    "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T20:51:07Z",
-   "category": "science",
-   "related": []
-  },
-  {
    "id": "be369eb2d4e4a18cee81a90792c98f0b0b54fc40",
    "title": "Five countries first to receive cash from UN loss and damage climate fund",
    "summary": [
@@ -293,47 +293,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
    "image": null,
    "published_at": "2026-12-17T08:16:48Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "b48bdcfe0ee66a19b3a555d4cc78f78309f077e4",
-   "title": "2026 will be UK's hottest year on record",
-   "summary": [
-    "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T07:12:25Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "b520a24ca34e9ae979bec5c99f91471b1310287e",
-   "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-   "summary": [
-    "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable.",
-    "The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-   "image": null,
-   "published_at": "2026-12-17T05:50:58Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "92179a827a0ff2cbab0e44848a21775e7d5bfad2",
-   "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
-   "summary": [
-    "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper.",
-    "The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-   "image": null,
-   "published_at": "2026-12-17T02:57:16Z",
    "category": "science",
    "related": []
   }
