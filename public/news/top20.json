@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:40:44.126525Z",
+ "generated_at": "2026-12-18T23:35:04.943618Z",
  "story_count": 20,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,7 +20,7 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
   {
@@ -46,25 +46,25 @@
    "category": "pakistan"
   },
   {
-   "id": "a386117557f5fbd58fed967e3393c8958c41a3e2",
-   "rank": 3,
-   "title": "KP Assembly to be restored after governor’s rule, but not PTI government: minister",
-   "brief": "Parliamentary Affairs Minister Tariq Fazal Chaudhry said on Friday that the Khyber Pakhtunkhwa Assembly would be restored at the end of the governor’s rule in the province, but not the PTI’s provincial government.",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052133/kp-assembly-to-be-restored-after-governors-rule-but-not-pti-government-minister",
-   "image": "https://i.dawn.com/large/2026/12/18155307c4f5385.webp",
-   "published_at": "2026-12-18T12:24:49Z",
-   "category": "pakistan"
-  },
-  {
    "id": "8af80e3a824aa5f099c4770fe37c5edc84965506",
-   "rank": 4,
+   "rank": 3,
    "title": "Bilawal, Achakzai discuss parliamentary matters over phone",
    "brief": "Pakistan Peoples Party (PPP) Chairman Bilawal Bhutto-Zardari on Friday telephoned National Assembly opposition leader Mahmood Khan Achakzai to discuss parliamentary matters, as the party stepped up its engagement with opposition groups amid ongoing political consultations.",
    "source": "Express Tribune",
    "url": "https://tribune.com.pk/story/2646235/bilawal-achakzai-discuss-parliamentary-matters-over-phone",
    "image": null,
    "published_at": "2026-12-18T09:51:13Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "a386117557f5fbd58fed967e3393c8958c41a3e2",
+   "rank": 4,
+   "title": "KP Assembly to be restored after governor’s rule, but not PTI government: minister",
+   "brief": "Parliamentary Affairs Minister Tariq Fazal Chaudhry said on Friday that the Khyber Pakhtunkhwa Assembly would be restored at the end of the governor’s rule in the province, but not the PTI’s provincial government.",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052133/kp-assembly-to-be-restored-after-governors-rule-but-not-pti-government-minister",
+   "image": "https://i.dawn.com/large/2026/12/18155307c4f5385.webp",
+   "published_at": "2026-12-18T12:24:49Z",
    "category": "pakistan"
   },
   {
@@ -79,19 +79,8 @@
    "category": "pakistan"
   },
   {
-   "id": "5fd4dbef43df2acf4023ac5329041fb832b2a197",
-   "rank": 6,
-   "title": "PEMRA bars TV channels from using AI-generated images, videos of Quaid-e-Azam",
-   "brief": "The Pakistan Electronic Media Regulatory Authority (Pemra) on Friday directed satellite television channels to stop airing artificial intelligence (AI)-generated images and videos of Quaid-e-Azam Mohammad Ali Jinnah, warning that violations could lead to legal action.",
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2646198/pemra-bars-tv-channels-from-using-ai-generated-images-videos-of-quaid-e-azam",
-   "image": null,
-   "published_at": "2026-12-18T03:56:37Z",
-   "category": "pakistan"
-  },
-  {
    "id": "c913e4bdc46644b2983409ca0ff880e1505a8c28",
-   "rank": 7,
+   "rank": 6,
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
    "brief": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
    "source": "BBC News",
@@ -102,7 +91,7 @@
   },
   {
    "id": "52b21c7294e5f24e06cf5748dd7f7a91d2ab653e",
-   "rank": 8,
+   "rank": 7,
    "title": "Amazon versus Walmart – the race for faster delivery",
    "brief": "The two retail giants are investing billions of dollars in speeding up delivery.",
    "source": "BBC News",
@@ -110,6 +99,17 @@
    "image": null,
    "published_at": "2026-12-18T00:02:50Z",
    "category": "world"
+  },
+  {
+   "id": "51ae12ea157575f91dbe689f657e091b8f38fc04",
+   "rank": 8,
+   "title": "R4, E4 blocs stress need to safeguard freedom of navigation to protect supply chains, energy security in Berlin meeting",
+   "brief": "Deputy Prime Minister/Foreign Minister Senator Mohammad Ishaq Dar @MIshaqDar50 participated in the 2nd R4+E4 Ministerial Meeting in Berlin today with his counterparts from Saudi Arabia, Türkiye, Egypt, France, Germany, Italy and the United Kingdom.",
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2646229/r4-foreign-ministers-call-for-regional-dialogue-amid-middle-east-tensions",
+   "image": null,
+   "published_at": "2026-12-18T08:51:30Z",
+   "category": "pakistan"
   },
   {
    "id": "00423d771c4a6157e66dabaaf0816ae2d5c5e874",
@@ -134,30 +134,8 @@
    "category": "pakistan"
   },
   {
-   "id": "5c279173a7a102b1c8b168216061ee324074d63c",
-   "rank": 11,
-   "title": "Eight people die as floods hit Tanzania's main city",
-   "brief": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-18T12:34:50Z",
-   "category": "world"
-  },
-  {
-   "id": "44c4ca3c601098782448e932f408a593368bb8ec",
-   "rank": 12,
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "brief": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-18T07:48:21Z",
-   "category": "world"
-  },
-  {
    "id": "20635b0e48df2842f81080ae9e6a60f7b1626787",
-   "rank": 13,
+   "rank": 11,
    "title": "Crypto thefts soar past $9bn to new high, researchers say",
    "brief": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
    "source": "BBC News",
@@ -168,7 +146,7 @@
   },
   {
    "id": "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
-   "rank": 14,
+   "rank": 12,
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "brief": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
    "source": "BBC News",
@@ -179,7 +157,7 @@
   },
   {
    "id": "d8dcf0a7e0e2e2791c52114065cede2dc0201d19",
-   "rank": 15,
+   "rank": 13,
    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
    "brief": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace…",
    "source": "The Guardian",
@@ -190,7 +168,7 @@
   },
   {
    "id": "dc4d4192a8d0db79bff3ffe7e5d05996d6c35be5",
-   "rank": 16,
+   "rank": 14,
    "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
    "brief": "Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives.",
    "source": "The Guardian",
@@ -201,7 +179,7 @@
   },
   {
    "id": "be369eb2d4e4a18cee81a90792c98f0b0b54fc40",
-   "rank": 17,
+   "rank": 15,
    "title": "Five countries first to receive cash from UN loss and damage climate fund",
    "brief": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
    "source": "BBC News",
@@ -212,7 +190,7 @@
   },
   {
    "id": "2ee5b77e099423a334a0d3444334057d55cfc205",
-   "rank": 18,
+   "rank": 16,
    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "brief": "The social media platform said it strongly disagreed with the decision and would be appealing.",
    "source": "BBC News",
@@ -222,19 +200,8 @@
    "category": "tech"
   },
   {
-   "id": "7c32c15739c3caefc2e73f9141457a04664a4076",
-   "rank": 19,
-   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "brief": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T13:43:08Z",
-   "category": "business"
-  },
-  {
    "id": "6a383742a38d4db26d106382c65d1b9c0ffd6de4",
-   "rank": 20,
+   "rank": 17,
    "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
    "brief": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect usersThe European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design”…",
    "source": "The Guardian",
@@ -242,6 +209,39 @@
    "image": "https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=417cb9837e650c48ad1697c86efba4f6",
    "published_at": "2026-12-17T13:16:11Z",
    "category": "tech"
+  },
+  {
+   "id": "c284352d3806181314b71ff633de97035492285b",
+   "rank": 18,
+   "title": "Eight-try Ulster thrash Ospreys in Belfast",
+   "brief": "Ulster cruise to a third consecutive win in all competitions as they ran in eight tries in a hugely impressive bonus-point win over Ospreys in Belfast.",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T22:07:28Z",
+   "category": "sports"
+  },
+  {
+   "id": "227f7fd03e5cdc5e9b9efcdae0a2f91ab485c7e9",
+   "rank": 19,
+   "title": "Van Gerwen through and Coates beats Wright",
+   "brief": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T21:14:45Z",
+   "category": "sports"
+  },
+  {
+   "id": "b3a89e7da018ff3b7efddb5be9ad0f9fdd5632c2",
+   "rank": 20,
+   "title": "Dujardin secures double triumph in London",
+   "brief": "Three-time Olympic champion Charlotte Dujardin makes it two wins in two days as she rides Brave Heart to victory in the dressage World Cup freestyle event at the London International Horse Show.",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T18:45:50Z",
+   "category": "sports"
   }
  ]
 }

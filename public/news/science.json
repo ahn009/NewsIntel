@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:40:44.125781Z",
+ "generated_at": "2026-12-18T23:35:04.942978Z",
  "story_count": 20,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,7 +20,7 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
   {
@@ -47,6 +47,19 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
    "image": null,
    "published_at": "2026-12-18T12:40:54Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "5c279173a7a102b1c8b168216061ee324074d63c",
+   "title": "Eight people die as floods hit Tanzania's main city",
+   "summary": [
+    "Weather agencies have warned that more rainfall is expected in the country in the coming days."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-18T12:34:50Z",
    "category": "science",
    "related": []
   },
@@ -279,20 +292,6 @@
    "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-17T11:41:37Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "256b76e9a4fd5be5ef57d38eba33f29bd0c3736b",
-   "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-   "summary": [
-    "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang.",
-    "The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-   "image": null,
-   "published_at": "2026-12-17T08:16:48Z",
    "category": "science",
    "related": []
   }
