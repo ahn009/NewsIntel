@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:56:13.860507Z",
+ "generated_at": "2026-12-19T10:38:37.774363Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,11 +24,64 @@
  },
  "stories": [
   {
+   "id": "8e43121a6f6e3f784164c60c836c999082631b57",
+   "title": "Show HN: ML News – Hacker News for machine learning related content",
+   "summary": [
+    "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML.",
+    "Comments URL: https://news.ycombinator.com/item?id=50962553 Points: 7 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://mlnews.fyi/",
+   "image": null,
+   "published_at": "2026-12-19T07:25:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "895e8ec31a9604fc1465e23bfb83fce22c1dfedd",
+   "title": "Discord: Enabling Project Phoenix",
+   "summary": [
+    "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/ Comments URL: https://news.ycombinator.com/item?id=50962124 Points: 20 # Comments: 19"
+   ],
+   "source": "Hacker News",
+   "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+   "image": null,
+   "published_at": "2026-12-19T06:16:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a123c3cfef3407c9b98cd1ff6f9c22e06a6c6a90",
+   "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+   "summary": [
+    "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 275 # Comments: 137"
+   ],
+   "source": "Hacker News",
+   "url": "https://opendingo.com/research/2026-11-popular-websites",
+   "image": null,
+   "published_at": "2026-12-19T05:17:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6fd4ea65468683319341fe921de68a158d0b0bd3",
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "summary": [
+    "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 82 # Comments: 7"
+   ],
+   "source": "Hacker News",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "image": null,
+   "published_at": "2026-12-19T03:32:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
    "title": "Ask HN: How can one help improve open models?",
    "summary": [
     "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
-    "Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 62 # Comments: 25"
+    "Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 245 # Comments: 79"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50960937",
@@ -54,7 +107,7 @@
    "id": "1e81f7a864f175c43ae4cd2e0d3fc4aa9860b92b",
    "title": "Expanding our safeguards on AI research",
    "summary": [
-    "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 154 # Comments: 85"
+    "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 529 # Comments: 558"
    ],
    "source": "Hacker News",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -72,7 +125,7 @@
    "id": "4cb2c144b712f9034aae975fd6d88ba890961bbd",
    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
    "summary": [
-    "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 98 # Comments: 67"
+    "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 245 # Comments: 132"
    ],
    "source": "Hacker News",
    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
@@ -124,7 +177,7 @@
    "id": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
    "title": "Three bugs in Anthropic's verified Rattle parser",
    "summary": [
-    "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 373 # Comments: 88"
+    "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 478 # Comments: 114"
    ],
    "source": "Hacker News",
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
@@ -137,7 +190,7 @@
    "id": "3089d0aea3050596d713a94e07d23e7178414469",
    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
    "summary": [
-    "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 63 # Comments: 2"
+    "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 87 # Comments: 8"
    ],
    "source": "Hacker News",
    "url": "https://arxiv.org/abs/2612.28930",
@@ -173,23 +226,10 @@
    "related": []
   },
   {
-   "id": "0f49f6b627042ff4aae862fcd01f053ab4c9e37e",
-   "title": "Immich v4.0",
-   "summary": [
-    "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 215 # Comments: 87"
-   ],
-   "source": "Hacker News",
-   "url": "https://immich.app/blog/v4.0.0-release",
-   "image": null,
-   "published_at": "2026-12-18T21:51:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "6add1454250a52fb90dd0597cb18fd8a775fedcf",
    "title": "GTA VI Now Playable at 30 FPS on Linux",
    "summary": [
-    "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 297 # Comments: 276"
+    "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 442 # Comments: 398"
    ],
    "source": "Hacker News",
    "url": "https://portwatch-vi.xyz/",
@@ -202,25 +242,20 @@
    "id": "c0c7f0abf1ca077f43f79df4d6f048b2ae891a84",
    "title": "Muse Glimmer 1.5",
    "summary": [
-    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 402 # Comments: 123"
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 551 # Comments: 171"
    ],
    "source": "Hacker News",
    "url": "https://dev.meta.ai/models/muse-glimmer",
    "image": null,
    "published_at": "2026-12-18T21:24:54Z",
    "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://dev.meta.ai/models/muse-video"
-    }
-   ]
+   "related": []
   },
   {
    "id": "c226ed6d151d5ba2d4593f284e60bddc2b0d201d",
    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
    "summary": [
-    "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 215 # Comments: 84"
+    "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 276 # Comments: 109"
    ],
    "source": "Hacker News",
    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
@@ -233,7 +268,7 @@
    "id": "a9046309e32d2ff1b3c9d26bd0104667720b4a3e",
    "title": "New versions of CockroachDB are going to be closed source",
    "summary": [
-    "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 268 # Comments: 177"
+    "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 358 # Comments: 220"
    ],
    "source": "Hacker News",
    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
@@ -259,7 +294,7 @@
    "id": "4dd9438ca94195048d3578b0ddbee0739b98f4e8",
    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
    "summary": [
-    "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 245 # Comments: 82"
+    "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 308 # Comments: 94"
    ],
    "source": "Hacker News",
    "url": "https://github.com/V3sr/chonk.cpp",
@@ -282,19 +317,6 @@
    "related": []
   },
   {
-   "id": "92642746f4c04ccb6fe27ac1ad4ab34b9e4929e9",
-   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-   "summary": [
-    "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 405 # Comments: 77"
-   ],
-   "source": "Hacker News",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "image": null,
-   "published_at": "2026-12-18T18:20:59Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "172f78a57eee363cc1082f4188fad3ac9290576f",
    "title": "007 will return - James Bond game sequel revealed to be in the works",
    "summary": [
@@ -311,7 +333,7 @@
    "id": "4a96f2ab217a56b9c82b26235a9a81b4fd33f078",
    "title": "Anna's Archive Torrent Swarm Triage",
    "summary": [
-    "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 970 # Comments: 290"
+    "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1177 # Comments: 325"
    ],
    "source": "Hacker News",
    "url": "https://project-elyx.github.io/ATor/",
@@ -326,7 +348,7 @@
    "summary": [
     "\"Swarmholler is a local search engine for books and papers.",
     "You can search them offline from a browser or terminal.When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash.",
-    "For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 247 # Comments: 18"
+    "For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 301 # Comments: 22"
    ],
    "source": "Hacker News",
    "url": "https://github.com/emberian/swarmholler",
@@ -349,23 +371,10 @@
    "related": []
   },
   {
-   "id": "1834eeeb5a5b10c4b80ef6951fb6b3d975e121fc",
-   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-   "summary": [
-    "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 119 # Comments: 86"
-   ],
-   "source": "Hacker News",
-   "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-   "image": null,
-   "published_at": "2026-12-18T16:48:29Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
    "title": "Gemini Helium",
    "summary": [
-    "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 642 # Comments: 531"
+    "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 705 # Comments: 576"
    ],
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -384,19 +393,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-18T16:25:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "summary": [
-    "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 418 # Comments: 190"
-   ],
-   "source": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "image": null,
-   "published_at": "2026-12-18T16:04:39Z",
    "category": "tech",
    "related": []
   },
