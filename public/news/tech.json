@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:35:04.942280Z",
+ "generated_at": "2026-12-19T04:56:13.860507Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,9 +20,132 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: How can one help improve open models?",
+   "summary": [
+    "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
+    "Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 62 # Comments: 25"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "image": null,
+   "published_at": "2026-12-19T03:07:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5a93a4e957c82a004bb90612914242a540234908",
+   "title": "Cybersecurity leaders are not alright",
+   "summary": [
+    "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "image": null,
+   "published_at": "2026-12-19T02:45:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1e81f7a864f175c43ae4cd2e0d3fc4aa9860b92b",
+   "title": "Expanding our safeguards on AI research",
+   "summary": [
+    "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 154 # Comments: 85"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "image": null,
+   "published_at": "2026-12-19T01:45:19Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://bongo.cat/"
+    }
+   ]
+  },
+  {
+   "id": "4cb2c144b712f9034aae975fd6d88ba890961bbd",
+   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+   "summary": [
+    "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 98 # Comments: 67"
+   ],
+   "source": "Hacker News",
+   "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+   "image": null,
+   "published_at": "2026-12-19T01:31:44Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c62425750a826710c66e13f44d7617aba366f10a",
+   "title": "What Colossal didn’t say about its dire wolves",
+   "summary": [
+    "The dire wolf story is coming apart."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+   "image": null,
+   "published_at": "2026-12-19T01:10:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e044262168b5d4985543f58e90bd8359784b3353",
+   "title": "Tech Now",
+   "summary": [
+    "Laura Cress explores how Grand Theft Auto became a global gaming phenomenon."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-19T01:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5d21ce2fab08b7032becf2d396a8c8c55ece54bc",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "summary": [
+    "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "image": null,
+   "published_at": "2026-12-18T23:43:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "summary": [
+    "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 373 # Comments: 88"
+   ],
+   "source": "Hacker News",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "image": null,
+   "published_at": "2026-12-18T23:17:24Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3089d0aea3050596d713a94e07d23e7178414469",
+   "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+   "summary": [
+    "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 63 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.28930",
+   "image": null,
+   "published_at": "2026-12-18T22:32:29Z",
+   "category": "tech",
+   "related": []
+  },
   {
    "id": "1137c720f7e6fb4562c36d98d2af1a64a1af69ab",
    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
@@ -53,25 +176,20 @@
    "id": "0f49f6b627042ff4aae862fcd01f053ab4c9e37e",
    "title": "Immich v4.0",
    "summary": [
-    "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 74 # Comments: 22"
+    "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 215 # Comments: 87"
    ],
    "source": "Hacker News",
    "url": "https://immich.app/blog/v4.0.0-release",
    "image": null,
    "published_at": "2026-12-18T21:51:46Z",
    "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://bongo.cat/"
-    }
-   ]
+   "related": []
   },
   {
    "id": "6add1454250a52fb90dd0597cb18fd8a775fedcf",
    "title": "GTA VI Now Playable at 30 FPS on Linux",
    "summary": [
-    "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 97 # Comments: 53"
+    "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 297 # Comments: 276"
    ],
    "source": "Hacker News",
    "url": "https://portwatch-vi.xyz/",
@@ -81,36 +199,28 @@
    "related": []
   },
   {
-   "id": "7ed6d7f308609563ffa9436ec2e30ba108b3f01b",
-   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-   "summary": [
-    "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 143 # Comments: 167"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-   "image": null,
-   "published_at": "2026-12-18T21:27:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "c0c7f0abf1ca077f43f79df4d6f048b2ae891a84",
    "title": "Muse Glimmer 1.5",
    "summary": [
-    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 177 # Comments: 54"
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 402 # Comments: 123"
    ],
    "source": "Hacker News",
    "url": "https://dev.meta.ai/models/muse-glimmer",
    "image": null,
    "published_at": "2026-12-18T21:24:54Z",
    "category": "tech",
-   "related": []
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://dev.meta.ai/models/muse-video"
+    }
+   ]
   },
   {
    "id": "c226ed6d151d5ba2d4593f284e60bddc2b0d201d",
    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
    "summary": [
-    "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 121 # Comments: 35"
+    "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 215 # Comments: 84"
    ],
    "source": "Hacker News",
    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
@@ -120,23 +230,10 @@
    "related": []
   },
   {
-   "id": "147a343cc3cb7ea8a86705babf1b685f6abcaf1c",
-   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-   "summary": [
-    "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 18 # Comments: 1"
-   ],
-   "source": "Hacker News",
-   "url": "https://subjective.work/blog/piskuit/en.html",
-   "image": null,
-   "published_at": "2026-12-18T20:51:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "a9046309e32d2ff1b3c9d26bd0104667720b4a3e",
    "title": "New versions of CockroachDB are going to be closed source",
    "summary": [
-    "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 143 # Comments: 96"
+    "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 268 # Comments: 177"
    ],
    "source": "Hacker News",
    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
@@ -162,7 +259,7 @@
    "id": "4dd9438ca94195048d3578b0ddbee0739b98f4e8",
    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
    "summary": [
-    "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 158 # Comments: 58"
+    "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 245 # Comments: 82"
    ],
    "source": "Hacker News",
    "url": "https://github.com/V3sr/chonk.cpp",
@@ -185,23 +282,10 @@
    "related": []
   },
   {
-   "id": "51ee449fa4ffd42f1c0153505afa08d1c8ad0622",
-   "title": "M 7.1 – East of Hokkaido, Japan",
-   "summary": [
-    "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 142 # Comments: 28"
-   ],
-   "source": "Hacker News",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-   "image": null,
-   "published_at": "2026-12-18T18:48:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "92642746f4c04ccb6fe27ac1ad4ab34b9e4929e9",
    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
    "summary": [
-    "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 307 # Comments: 60"
+    "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 405 # Comments: 77"
    ],
    "source": "Hacker News",
    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
@@ -227,7 +311,7 @@
    "id": "4a96f2ab217a56b9c82b26235a9a81b4fd33f078",
    "title": "Anna's Archive Torrent Swarm Triage",
    "summary": [
-    "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 780 # Comments: 241"
+    "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 970 # Comments: 290"
    ],
    "source": "Hacker News",
    "url": "https://project-elyx.github.io/ATor/",
@@ -242,7 +326,7 @@
    "summary": [
     "\"Swarmholler is a local search engine for books and papers.",
     "You can search them offline from a browser or terminal.When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash.",
-    "For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 175 # Comments: 10"
+    "For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 247 # Comments: 18"
    ],
    "source": "Hacker News",
    "url": "https://github.com/emberian/swarmholler",
@@ -268,7 +352,7 @@
    "id": "1834eeeb5a5b10c4b80ef6951fb6b3d975e121fc",
    "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
    "summary": [
-    "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 73 # Comments: 53"
+    "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 119 # Comments: 86"
    ],
    "source": "Hacker News",
    "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
@@ -281,7 +365,7 @@
    "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
    "title": "Gemini Helium",
    "summary": [
-    "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 560 # Comments: 460"
+    "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 642 # Comments: 531"
    ],
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -291,30 +375,15 @@
    "related": []
   },
   {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Intentional Typos on HN?",
+   "id": "c913e4bdc46644b2983409ca0ff880e1505a8c28",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
    "summary": [
-    "Is anyone noticing an uptick of odd typos?",
-    "I'm used to slang (tech slang or otherwise) and commonly misspelled words.",
-    "Which to me are odd spelling mistakes.Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity."
+    "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50953555",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-18T16:31:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
-   "title": "Anthropic's Rattle Language",
-   "summary": [
-    "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 520 # Comments: 336"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/anthropics/rattle",
-   "image": null,
-   "published_at": "2026-12-18T16:15:01Z",
+   "published_at": "2026-12-18T16:25:48Z",
    "category": "tech",
    "related": []
   },
@@ -322,7 +391,7 @@
    "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
    "title": "GPT‑Live‑1.2 with full-duplex video",
    "summary": [
-    "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 370 # Comments: 163"
+    "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 418 # Comments: 190"
    ],
    "source": "Hacker News",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
@@ -354,19 +423,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-18T15:20:54Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2955448204d96171206f852add00e59cc22d6539",
-   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-   "summary": [
-    "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 154 # Comments: 37"
-   ],
-   "source": "Hacker News",
-   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-   "image": null,
-   "published_at": "2026-12-18T14:57:47Z",
    "category": "tech",
    "related": []
   },
@@ -498,58 +554,6 @@
    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
    "image": null,
    "published_at": "2026-12-18T01:02:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "summary": [
-    "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T23:22:33Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5c6ac54c74082bcdb42f69c6236ab75318325adb",
-   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-   "summary": [
-    "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-   "image": null,
-   "published_at": "2026-12-17T22:55:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "65e6816bf0c9a332e2e14c398a63d1c91be7c937",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "summary": [
-    "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "image": null,
-   "published_at": "2026-12-17T22:16:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9ea3aa4ecfb9e75b7e748d017e115fa1ec61eefb",
-   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-   "summary": [
-    "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-   "image": null,
-   "published_at": "2026-12-17T21:03:48Z",
    "category": "tech",
    "related": []
   }

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T23:35:04.942691Z",
- "story_count": 26,
+ "generated_at": "2026-12-19T04:56:13.861140Z",
+ "story_count": 18,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,7 +20,7 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
@@ -254,110 +254,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-17T17:26:57Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "d764cb1952dca0db60ac14bf5dde6e17b1bceb1b",
-   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "summary": [
-    "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T16:30:26Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "4811e94dd90cebccc5fd4ff78ee7da8d61c42045",
-   "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-   "summary": [
-    "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppersFor the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware and household items, later fashion, furniture and almost everything else in between.It has traditionally celebrated Christmas with its historic facade decked with colourful lights and animated window displays drawing crowds of enchanted children."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-   "image": "https://i.guim.co.uk/img/media/e110958ccfeae5c06aa6371d34f8bd9837635657/46_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c64b78e653fb1ced50b2c69a1c58303e",
-   "published_at": "2026-12-17T15:49:29Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "a641ac9f1faa94dc914a730f00082f4ab5a7b5c5",
-   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "summary": [
-    "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T15:34:08Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "7accc93d5140cd9b63da65cdb9f66f78765b13dd",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "summary": [
-    "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T14:04:59Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "7c32c15739c3caefc2e73f9141457a04664a4076",
-   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "summary": [
-    "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T13:43:08Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "94e9d9758e66d619bb05c018fca15fefbcd7d9ce",
-   "title": "Staff and customers relieved budget retailer Poundland saved",
-   "summary": [
-    "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T13:35:42Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "020f255fa0ed70846a5c0e1d327b6ceef7d33425",
-   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "summary": [
-    "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-17T12:02:26Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "f38de2bfc4d9c07bfd7081f405a16668770a7574",
-   "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-   "summary": [
-    "Maryland store was first to unionize, and after Apple shut it down workers decided to stay togetherFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service.The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in the Hampden community of Baltimore, though Apple workers are planning on launching workshops throughout the community before a formal opening."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "image": "https://i.guim.co.uk/img/media/814b236505dc3fdbf27cbdb13dbc3a56978467e4/472_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=872d3ffc931b12de99dc43ca804ac91b",
-   "published_at": "2026-12-17T12:00:38Z",
    "category": "business",
    "related": []
   }
