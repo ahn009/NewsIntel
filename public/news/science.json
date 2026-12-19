@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T15:49:28.994213Z",
- "story_count": 14,
+ "generated_at": "2026-12-19T19:44:17.956895Z",
+ "story_count": 12,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,19 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "f433ec5aa7431ab4be872d826f1e8300e0e22df2",
+   "title": "Wales' longest drought in 20 years comes to an end",
+   "summary": [
+    "Parts of the country were under drought status for a total of 148 days."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-19T19:17:14Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "820ba9ecc402f43f8d876648031664caa8df69f8",
    "title": "Designs sought for new public art trail",
@@ -147,19 +160,6 @@
    "related": []
   },
   {
-   "id": "64b01c38ce2a6cef49e13306b910e16597faf108",
-   "title": "Volunteer 'goat checkers' wanted in city park",
-   "summary": [
-    "The volunteers will monitor 10 goats that are being released to manage a park landscape."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-18T11:27:07Z",
-   "category": "science",
-   "related": []
-  },
-  {
    "id": "57184ba27b3150c3fe45daf8762c769895d63963",
    "title": "Ursid meteor shower to light up the night sky this week",
    "summary": [
@@ -184,33 +184,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
    "image": null,
    "published_at": "2026-12-18T10:47:39Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "8c14cf57ba61d4f396be153590305c7216794948",
-   "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-   "summary": [
-    "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-18T06:03:26Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "2e882446d967f3724522d596d03ac99bbf00db97",
-   "title": "This australian frog has a hidden color-shifting superpower",
-   "summary": [
-    "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green.",
-    "The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-   "image": null,
-   "published_at": "2026-12-18T04:27:59Z",
    "category": "science",
    "related": []
   }
