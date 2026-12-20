@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T01:48:48.375700Z",
- "story_count": 40,
+ "generated_at": "2026-12-20T07:55:36.084550Z",
+ "story_count": 35,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,22 +24,70 @@
  },
  "stories": [
   {
-   "id": "1718d8664132d383f630639faf39530e9f58edbc",
-   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "id": "21c74e1c7af306cfacf9f72a7189aaac3d7dfffe",
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
    "summary": [
-    "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 23 # Comments: 3"
+    "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 45 # Comments: 7"
    ],
    "source": "Hacker News",
-   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
    "image": null,
-   "published_at": "2026-12-20T01:22:26Z",
+   "published_at": "2026-12-20T03:36:13Z",
    "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
-    }
-   ]
+   "related": []
+  },
+  {
+   "id": "63cf05c9cb3f9b484311291057a0ad656b61fc05",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "summary": [
+    "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 294 # Comments: 122"
+   ],
+   "source": "Hacker News",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "image": null,
+   "published_at": "2026-12-20T02:44:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a9a8f0b66970cea99680397c59c65716186a78d9",
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "summary": [
+    "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 50 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/gianklug/esp-dect",
+   "image": null,
+   "published_at": "2026-12-20T02:43:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ad133227789fd044d7933a1af04cc731435f86e1",
+   "title": "Claudnt: A chatbot that refuses every request",
+   "summary": [
+    "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 258 # Comments: 49"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "image": null,
+   "published_at": "2026-12-20T02:16:33Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "53b2031ed3417b77fc28c98f378baa9a16960129",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "summary": [
+    "https://github.com/openai/math/tree/82134501e62799757b9ca899...",
+    "Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 218 # Comments: 175"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "image": null,
+   "published_at": "2026-12-20T00:59:15Z",
+   "category": "tech",
+   "related": []
   },
   {
    "id": "d4790e1f4aca864341d3d66ff90e5603086110b2",
@@ -55,23 +103,10 @@
    "related": []
   },
   {
-   "id": "8727ab5949e28687638dfea53c0c197dbc35678f",
-   "title": "Finding a zero-day RCE in Zoom's custom video codec",
-   "summary": [
-    "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 10 # Comments: 2"
-   ],
-   "source": "Hacker News",
-   "url": "https://mrbruh.com/zoom/#exploitation",
-   "image": null,
-   "published_at": "2026-12-19T23:40:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "7bbd39d1de256f50c2e662214d4cebb004ed7b7c",
    "title": "Don't pay Claude API rates",
    "summary": [
-    "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 382 # Comments: 196"
+    "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 697 # Comments: 321"
    ],
    "source": "Hacker News",
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -84,7 +119,7 @@
    "id": "7517a8673365ec6ca8ab4549292bc9a0614b04c9",
    "title": "SSHush – a policy-aware SSH agent",
    "summary": [
-    "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 23 # Comments: 8"
+    "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 62 # Comments: 19"
    ],
    "source": "Hacker News",
    "url": "https://sshu.sh/",
@@ -110,7 +145,7 @@
    "id": "a171b18e73cf5e08239044408067cbfce3462a5c",
    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
    "summary": [
-    "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 38 # Comments: 14"
+    "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 75 # Comments: 31"
    ],
    "source": "Hacker News",
    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
@@ -149,7 +184,7 @@
    "id": "5b078142736e554d9c5545e831d33f45abd1d239",
    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
    "summary": [
-    "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 65 # Comments: 4"
+    "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 94 # Comments: 8"
    ],
    "source": "Hacker News",
    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
@@ -190,25 +225,12 @@
    "id": "2c39a11c4d8d524959e44d35a112e807b011f474",
    "title": "Brilliant computer chip Diné weaving",
    "summary": [
-    "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 133 # Comments: 19"
+    "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 163 # Comments: 19"
    ],
    "source": "Hacker News",
    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
    "image": null,
    "published_at": "2026-12-19T17:58:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "53b45cb5c6bf5cb4b81b0e48a24b0d2ba5e8541e",
-   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-   "summary": [
-    "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 67 # Comments: 8"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-   "image": null,
-   "published_at": "2026-12-19T17:41:33Z",
    "category": "tech",
    "related": []
   },
@@ -226,28 +248,15 @@
    "related": []
   },
   {
-   "id": "aeb3090758708cdc1891ecc5d058ed4fea3a8412",
-   "title": "Precision Clock XL",
+   "id": "0a5d666f9e6130124edb0b6565c0f944691b1978",
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
    "summary": [
-    "Article URL: https://mitxela.com/projects/precision_clock_xl Comments URL: https://news.ycombinator.com/item?id=50967415 Points: 52 # Comments: 4"
+    "One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations."
    ],
-   "source": "Hacker News",
-   "url": "https://mitxela.com/projects/precision_clock_xl",
-   "image": null,
-   "published_at": "2026-12-19T17:15:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9fecbf61a961ebb539c2d88c741bd4150fe16ac1",
-   "title": "Low Tech Webring Directory (2025)",
-   "summary": [
-    "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 89 # Comments: 25"
-   ],
-   "source": "Hacker News",
-   "url": "https://emreed.net/LowTech_Directory",
-   "image": null,
-   "published_at": "2026-12-19T16:16:56Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&quality=85&auto=format&fit=max&s=28be39670064e731d44943db00bfc40f",
+   "published_at": "2026-12-19T17:00:41Z",
    "category": "tech",
    "related": []
   },
@@ -255,7 +264,7 @@
    "id": "d608a5b0482f64b60d75318c8a6389ace8de9e9e",
    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "summary": [
-    "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1679 # Comments: 407"
+    "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1854 # Comments: 439"
    ],
    "source": "Hacker News",
    "url": "https://github.com/the-shop/mitnc",
@@ -265,23 +274,10 @@
    "related": []
   },
   {
-   "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
-   "title": "Linux in the Land of LLMs [video]",
-   "summary": [
-    "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 62 # Comments: 7"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-   "image": null,
-   "published_at": "2026-12-19T16:08:32Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "73562f1d93a25fb8095f586925234776d18ae591",
    "title": "1Password to stop using Linux devices after fake job interview led to breach",
    "summary": [
-    "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 266 # Comments: 246"
+    "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 342 # Comments: 312"
    ],
    "source": "Hacker News",
    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
@@ -294,7 +290,7 @@
    "id": "5d2209092211df3a4d79f68f0cb0948845e6dd39",
    "title": "What code looks like when you're blind",
    "summary": [
-    "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 204 # Comments: 34"
+    "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 328 # Comments: 40"
    ],
    "source": "Hacker News",
    "url": "https://quin.fyi/posts/what-code-looks-like.html",
@@ -307,7 +303,7 @@
    "id": "c8674f293dc35d696e8df4a6dddc93b5d230d6ae",
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "summary": [
-    "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2011 # Comments: 708"
+    "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2318 # Comments: 784"
    ],
    "source": "Hacker News",
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
@@ -363,7 +359,7 @@
    "id": "6ef56e4d176bb88b119b559aa81957e85eb5c4f9",
    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
    "summary": [
-    "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 195 # Comments: 106"
+    "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 303 # Comments: 150"
    ],
    "source": "Hacker News",
    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
@@ -454,12 +450,25 @@
    "id": "ef88e03d3e58225b190887da6340db61a8cb553e",
    "title": "Digital Watercolors Postcards",
    "summary": [
-    "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 71 # Comments: 9"
+    "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 105 # Comments: 10"
    ],
    "source": "Hacker News",
    "url": "https://postcards.olup.me/windward-point",
    "image": null,
    "published_at": "2026-12-18T22:19:41Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3def782965e27a19118474832434ccf9d2b6bfe8",
+   "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+   "summary": [
+    "Article URL: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133 Comments URL: https://news.ycombinator.com/item?id=50958100 Points: 36 # Comments: 18"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+   "image": null,
+   "published_at": "2026-12-18T22:15:24Z",
    "category": "tech",
    "related": []
   },
@@ -473,84 +482,6 @@
    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
    "image": null,
    "published_at": "2026-12-18T20:48:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
-   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-   "summary": [
-    "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operateI’m resigning from Google DeepMind."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-   "image": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=5f681b554b09ab626175245ffadae287",
-   "published_at": "2026-12-18T19:37:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "53537fa6c018f7603bc755d1fe38d86a931833f6",
-   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-   "summary": [
-    "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-   "image": null,
-   "published_at": "2026-12-18T19:29:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "172f78a57eee363cc1082f4188fad3ac9290576f",
-   "title": "007 will return - James Bond game sequel revealed to be in the works",
-   "summary": [
-    "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-18T18:08:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ac4981a84cecc2d162986826fbf90db97baa52ea",
-   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-   "summary": [
-    "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-   "image": null,
-   "published_at": "2026-12-18T17:04:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c913e4bdc46644b2983409ca0ff880e1505a8c28",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "summary": [
-    "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-18T16:25:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d714817ae2f94085971ba95ef7d49af2b4c27843",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "summary": [
-    "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "image": null,
-   "published_at": "2026-12-18T16:00:00Z",
    "category": "tech",
    "related": []
   }

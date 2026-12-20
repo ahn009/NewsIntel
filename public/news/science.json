@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T01:48:48.376145Z",
- "story_count": 7,
+ "generated_at": "2026-12-20T07:55:36.085073Z",
+ "story_count": 6,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,19 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "0ff0b91f49c956677497dfc5a035961a41480210",
+   "title": "Ancient woodland purchase expands nature reserve",
+   "summary": [
+    "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\"."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-20T07:05:49Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "143f5a81210e7dfe61d4f5457238b4c9eab125bc",
    "title": "Discovering birdsong's secret language during my painful year",
@@ -63,19 +76,6 @@
    "related": []
   },
   {
-   "id": "cd44af2e24e0e76736f46d7dc6868b609ad45684",
-   "title": "The growing appeal of a handmade Christmas",
-   "summary": [
-    "This Christmas, more people are finding value in crafting gifts and decorations from scratch."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-19T07:15:33Z",
-   "category": "science",
-   "related": []
-  },
-  {
    "id": "a04ae13b838eae036ffb3dea3e51002051494d54",
    "title": "Honeybee semen contains a secret weapon against a deadly parasite",
    "summary": [
@@ -100,19 +100,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
    "image": null,
    "published_at": "2026-12-19T02:35:19Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "ac0cd2faf344e2b4858fd26eb5ae938754394937",
-   "title": "At least 21 killed by mudslide in Peruvian Andes",
-   "summary": [
-    "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-18T17:01:26Z",
    "category": "science",
    "related": []
   }
