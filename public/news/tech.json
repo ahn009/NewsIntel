@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T19:14:54.355668Z",
- "story_count": 33,
+ "generated_at": "2026-12-20T23:22:51.172305Z",
+ "story_count": 38,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,6 +24,86 @@
  },
  "stories": [
   {
+   "id": "62177fdd31689da9dd83ec98459e2ff607363061",
+   "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+   "summary": [
+    "Imagine how much it’s worth to hold an entire country’s food supply hostage.",
+    "Can you see where this is going?They’re calling it the “Vulnpocalypse”.",
+    "Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+   "image": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=41d53a4811350bb3c4db46916a68b921",
+   "published_at": "2026-12-20T22:03:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "bb3ff95e9434d639da3d6f4b06f9a6b03a5990e3",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "summary": [
+    "\"If it replaces human creativity, then there's a problem.\""
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "image": null,
+   "published_at": "2026-12-20T21:48:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "bf6839663c61665bc2191f8b3618f8dd0eb3190a",
+   "title": "US Senate passes new chip export controls",
+   "summary": [
+    "The House could take up the bill on Monday."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "image": null,
+   "published_at": "2026-12-20T21:05:06Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4b4ba85e8bbf4d7ae352e05c6b1b1428cd8c371b",
+   "title": "An Unneccessary Number of Alphas",
+   "summary": [
+    "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 13 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+   "image": null,
+   "published_at": "2026-12-20T21:04:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "80a7b044b091d04dca7f6edbc4ee55a70eae3ac0",
+   "title": "Iskierka – programming language for synthetic data generation",
+   "summary": [
+    "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 29 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/wojfil/iskierka",
+   "image": null,
+   "published_at": "2026-12-20T20:53:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a0e914825c36ed113264c473058eabec67a98aed",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "summary": [
+    "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 240 # Comments: 66"
+   ],
+   "source": "Hacker News",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "image": null,
+   "published_at": "2026-12-20T19:52:05Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "24ab1cceff7088b36a22c7aa6f173f6a8d663532",
    "title": "The underrated pleasures of an internet radio",
    "summary": [
@@ -40,7 +120,7 @@
    "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
    "title": "3FS: High Performance Distributed Filesystem",
    "summary": [
-    "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 52 # Comments: 15"
+    "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 226 # Comments: 46"
    ],
    "source": "Hacker News",
    "url": "https://github.com/deepseek-ai/3fs",
@@ -53,7 +133,7 @@
    "id": "bc8a75898d9a6bd94620e92806f4879825c44c8e",
    "title": "A 17 year old macOS bug",
    "summary": [
-    "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 13 # Comments: 0"
+    "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 111 # Comments: 15"
    ],
    "source": "Hacker News",
    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
@@ -63,10 +143,23 @@
    "related": []
   },
   {
+   "id": "28d0b3c534a390ec6a12cfed996326486f1190c9",
+   "title": "What models do when humanity disappears",
+   "summary": [
+    "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 60 # Comments: 27"
+   ],
+   "source": "Hacker News",
+   "url": "https://octopus-os.si/experiments/silent-earth/",
+   "image": null,
+   "published_at": "2026-12-20T18:09:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "ee019a4af33837cca228a0e5b535430f5342590c",
    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
    "summary": [
-    "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 13 # Comments: 0"
+    "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 86 # Comments: 16"
    ],
    "source": "Hacker News",
    "url": "https://luxir.org/",
@@ -79,25 +172,12 @@
    "id": "e84551b34d1fbc88a7c1085b52ba84db9fb00466",
    "title": "Lode Runner 2099 (now with online vs/coop play)",
    "summary": [
-    "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 6 # Comments: 0"
+    "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 50 # Comments: 15"
    ],
    "source": "Hacker News",
    "url": "https://loderunner2099.techpique.com",
    "image": null,
    "published_at": "2026-12-20T17:41:43Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "dfb80b5f598e765d9820edcda1a260ac204e6637",
-   "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-   "summary": [
-    "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 57 # Comments: 29"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-   "image": null,
-   "published_at": "2026-12-20T17:35:58Z",
    "category": "tech",
    "related": []
   },
@@ -131,25 +211,12 @@
    "id": "02253cbd32fdd312cbbaf041094138e536d47166",
    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
    "summary": [
-    "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 69 # Comments: 33"
+    "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 177 # Comments: 66"
    ],
    "source": "Hacker News",
    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
    "image": null,
    "published_at": "2026-12-20T16:57:50Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9cd9f5edad646389cccc44ce35c6d9660abd54ed",
-   "title": "It's already too late",
-   "summary": [
-    "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 508 # Comments: 469"
-   ],
-   "source": "Hacker News",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "image": null,
-   "published_at": "2026-12-20T16:41:00Z",
    "category": "tech",
    "related": []
   },
@@ -170,25 +237,12 @@
    "id": "cc531210f5bb5f81106d1421270a1b74d5532f87",
    "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
    "summary": [
-    "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 48 # Comments: 18"
+    "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 74 # Comments: 46"
    ],
    "source": "Hacker News",
    "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
    "image": null,
    "published_at": "2026-12-20T15:23:44Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5ddac859854772e802db934257636c016ad3b607",
-   "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-   "summary": [
-    "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 82 # Comments: 5"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/hitxueliang/cancel-without-pain",
-   "image": null,
-   "published_at": "2026-12-20T14:40:15Z",
    "category": "tech",
    "related": []
   },
@@ -208,10 +262,25 @@
    "related": []
   },
   {
+   "id": "58dc13e8be4e789a8b045223e5325ac062ea5b04",
+   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "summary": [
+    "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breachesIn 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports.",
+    "These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense.In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers.",
+    "As AI models make carrying out cyber-attacks easier than ever, they have also made reporting bugs easier than ever, though they often do so erroneously."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
+   "published_at": "2026-12-20T14:00:07Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "293a93e68933a7aa979236441a9487ba8c9fe180",
    "title": "Block Anthropic traffic from your websites",
    "summary": [
-    "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1157 # Comments: 472"
+    "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1329 # Comments: 566"
    ],
    "source": "Hacker News",
    "url": "https://github.com/LEXUGE/robotic",
@@ -237,7 +306,7 @@
    "id": "fb54b814ab50558de60545f6fe8f71ae49238958",
    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
    "summary": [
-    "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 463 # Comments: 263"
+    "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 628 # Comments: 318"
    ],
    "source": "Hacker News",
    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
@@ -250,7 +319,7 @@
    "id": "f5c9e3aaa1cd943adff7b1cb24e5a5a103bf69ae",
    "title": "40C3 – Schedule Calendar",
    "summary": [
-    "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 152 # Comments: 24"
+    "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 204 # Comments: 37"
    ],
    "source": "Hacker News",
    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
@@ -263,7 +332,7 @@
    "id": "6d89e8592c1df816d8869e69a5892abec32fbb43",
    "title": "TypeScript's new Content Mapper API is a big deal",
    "summary": [
-    "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 449 # Comments: 115"
+    "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 522 # Comments: 135"
    ],
    "source": "Hacker News",
    "url": "https://colinhacks.com/essays/typescript-content-mappers",
@@ -287,16 +356,15 @@
    "related": []
   },
   {
-   "id": "53b2031ed3417b77fc28c98f378baa9a16960129",
-   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "id": "282956d092089d24c75a3ab976216c8fb1b58f6f",
+   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
    "summary": [
-    "https://github.com/openai/math/tree/82134501e62799757b9ca899...",
-    "Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 352 # Comments: 269"
+    "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breachesReader callout: tell us your experience with the Woolworths online outage and other cyber-attacksAs December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers.It could just be the start."
    ],
-   "source": "Hacker News",
-   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-   "image": null,
-   "published_at": "2026-12-20T00:59:15Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+   "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=91ddf935c7c2a9268a249e199cc83801",
+   "published_at": "2026-12-20T02:27:23Z",
    "category": "tech",
    "related": []
   },
@@ -410,7 +478,7 @@
    "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
    "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
    "summary": [
-    "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 86 # Comments: 9"
+    "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 113 # Comments: 13"
    ],
    "source": "Hacker News",
    "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
