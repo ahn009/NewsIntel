@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:18:30.454292Z",
+ "generated_at": "2026-12-21T14:55:41.577536Z",
  "story_count": 20,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,89 +20,111 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
   {
-   "id": "f433ec5aa7431ab4be872d826f1e8300e0e22df2",
+   "id": "ff0e1fcae7d9fdef0fbe582cc949bd0cd818d738",
    "rank": 1,
-   "title": "Wales' longest drought in 20 years comes to an end",
-   "brief": "Parts of the country were under drought status for a total of 148 days.",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "brief": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-19T19:17:14Z",
-   "category": "science"
+   "published_at": "2026-12-21T14:53:39Z",
+   "category": "world"
   },
   {
-   "id": "52a58abdadb4fbef29886e8088a5b40d0f8e3091",
+   "id": "205f663dda73fa13ac4737c9f15c4382c171a16c",
    "rank": 2,
-   "title": "PPP-PML-N ties face another test",
-   "brief": "Punjab Information Minister Azma Bukhari on Sunday hit back at Sindh Senior Minister Sharjeel Inam Memon for criticising the provincial government, putting the recent rapprochement between the PPP and the PML-N under strain.",
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2646600/ppp-pml-n-ties-face-another-test",
+   "title": "China threatens measures against US laws to restrict AI chip exports",
+   "brief": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-20T18:47:24Z",
-   "category": "pakistan"
+   "published_at": "2026-12-21T14:30:59Z",
+   "category": "world"
   },
   {
-   "id": "7dbf41eb38b32037de2e87b726aaacfbe249a638",
+   "id": "9d4083a8b4dc4cc52b7e800d19bf2886791bc41a",
    "rank": 3,
-   "title": "Supreme Court appoints mediator in Rs31b NHA dispute",
-   "brief": "Without making any observations on the merits of the matter, a three-member bench led by Justice Muhammad Ali Mazhar rendered the Islamabad High Court (IHC) proceedings ineffective.",
+   "title": "DG ISPR vows to bring perpetrators, executors of transnational terrorist attack on Reko Diq to justice",
+   "brief": "The presser came after both held an in-camera briefing at the Foreign Office (FO), apprising diplomats and defence attachés from various countries of India's involvement in the terrorist attack on the Reko Diq mining project, Pakistan TV reported.",
    "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2646583/supreme-court-appoints-mediator-in-rs31b-nha-dispute",
+   "url": "https://tribune.com.pk/story/2646675/foreign-secretary-dg-ispr-brief-diplomats-defence-attaches-on-indian-role-in-reko-diq-attack",
    "image": null,
-   "published_at": "2026-12-20T16:56:57Z",
+   "published_at": "2026-12-21T04:07:27Z",
    "category": "pakistan"
   },
   {
-   "id": "d859ff4f0d6a85bd8f5ffd7856a7af8b77868748",
+   "id": "bdc5f599cf0848fd0977516cd32409b882967470",
    "rank": 4,
-   "title": "PTI, Centre discuss K-P without Afridi",
-   "brief": "The PTI has held back-channel contacts with the federal government over ending governor's rule in Khyber-Pakhtunkhwa (K-P) and restoring the provincial political setup; a possible change of chief minister was also discussed. Sources said the contacts focused on restoring the provincial assembly and government after governor's rule expires constitutionally in April.",
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2646586/pti-centre-discuss-k-p-without-afridi",
-   "image": null,
-   "published_at": "2026-12-20T16:56:57Z",
-   "category": "pakistan"
+   "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+   "brief": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40sGet our breaking news email, free app or daily news podcastMillions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "image": "https://i.guim.co.uk/img/media/2b475cea8bda1aebf210ef6c447a91f1e4e8d93a/516_0_3859_3090/master/3859.jpg?width=140&quality=85&auto=format&fit=max&s=e9603d518507714cbb4ad8b76d61883c",
+   "published_at": "2026-12-21T14:00:39Z",
+   "category": "world"
   },
   {
-   "id": "a93d5ac73b503de50d2068b1d5adf573441366b8",
+   "id": "04b08a8852538710a911c396f38871d769352c6e",
    "rank": 5,
-   "title": "New provinces may give PTI leverage: Fawad",
-   "brief": "According to Fawad, if differences between the establishment and the two ruling parties persisted, PTI could find the political leverage it currently lacked.",
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2646588/new-provinces-may-give-pti-leverage-fawad",
+   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+   "brief": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-20T16:56:57Z",
-   "category": "pakistan"
-  },
-  {
-   "id": "7b957dfb69a58f77d7559a3e5989167860b55aca",
-   "rank": 6,
-   "title": "Pakistan-Russia freight train to begin operations in late January",
-   "brief": "Preparations are underway to launch the first freight train from Pakistan to Russia, with the service scheduled to begin in the last week of January, Divisional Superintendent, Pakistan Railways, Quetta, Jahanzeb Khan said. Preparations for the new Pakistan-Russia rail service have already started within the Quetta Railway Division.",
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2646558/pakistan-russia-freight-train-to-begin-operations-in-late-january",
-   "image": null,
-   "published_at": "2026-12-20T14:23:53Z",
-   "category": "pakistan"
+   "published_at": "2026-12-21T12:47:35Z",
+   "category": "world"
   },
   {
    "id": "f804715ae072a2e33c609346b47dae36e1408e05",
-   "rank": 7,
+   "rank": 6,
    "title": "US braces for storm that could bring Christmas travel disruption",
    "brief": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-21T02:09:25Z",
+   "published_at": "2026-12-21T12:46:25Z",
+   "category": "world"
+  },
+  {
+   "id": "46c6b1568815d6f4cc70a95559be8e2717350c91",
+   "rank": 7,
+   "title": "Manchester United fans watch their team sink to 90-year low",
+   "brief": "Defeat against Arsenal means United will be bottom of the Premier League on Christmas Day.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T11:43:14Z",
+   "category": "world"
+  },
+  {
+   "id": "f02f6e27fcb7a527d2c79516798714a95e34f53e",
+   "rank": 8,
+   "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+   "brief": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T06:24:40Z",
+   "category": "world"
+  },
+  {
+   "id": "880204e6a9b096384eb63ee99671fbd46fae15de",
+   "rank": 9,
+   "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+   "brief": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on TuesdayGet our breaking news email, free app or daily news podcastA third major heatwave of the summer has created catastrophic bushfire conditions in parts of the country’s south with fire authorities in South Australia preparing…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+   "image": "https://i.guim.co.uk/img/media/7bf3f665a45fcaed5020144bede0ae67e8774f8e/126_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=a0e29c72ab2ce54c7e9ee8b8299a7c9b",
+   "published_at": "2026-12-21T06:12:59Z",
    "category": "world"
   },
   {
    "id": "4a5866232e7e575b76be3359165bba032d23d522",
-   "rank": 8,
+   "rank": 10,
    "title": "We're optimistic about the new Spanish government",
    "brief": "Some think the new administration will be good for the economy, but others say it is too right wing.",
    "source": "BBC News",
@@ -113,7 +135,7 @@
   },
   {
    "id": "fcedd58368ca1f5eb44272e237e933d27d8e0af0",
-   "rank": 9,
+   "rank": 11,
    "title": "US Senate passes export-control bill amid Nvidia concerns",
    "brief": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chipsThe US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.The Senate-passed bill – which is…",
    "source": "The Guardian",
@@ -123,8 +145,19 @@
    "category": "world"
   },
   {
+   "id": "884e5dc1a8d5f756dbe4790d272e7c710c5f46ed",
+   "rank": 12,
+   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "brief": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T00:12:22Z",
+   "category": "world"
+  },
+  {
    "id": "3cde9d29495296924eaf3aa2f3ee7de5453f1fe4",
-   "rank": 10,
+   "rank": 13,
    "title": "'Dunesday' helps smash US box office record with $465m weekend",
    "brief": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
    "source": "BBC News",
@@ -134,19 +167,8 @@
    "category": "world"
   },
   {
-   "id": "de4c9c8697a05834d3372699d63497b6643b4621",
-   "rank": 11,
-   "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-   "brief": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-   "image": null,
-   "published_at": "2026-12-20T18:33:17Z",
-   "category": "world"
-  },
-  {
    "id": "d5401f4257944b84a54dcf04cb0aff0add29342c",
-   "rank": 12,
+   "rank": 14,
    "title": "Storm to cause 'problems with Christmas travel' in the US",
    "brief": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
    "source": "BBC News",
@@ -157,7 +179,7 @@
   },
   {
    "id": "58dc13e8be4e789a8b045223e5325ac062ea5b04",
-   "rank": 13,
+   "rank": 15,
    "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
    "brief": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breachesIn 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports.",
    "source": "The Guardian",
@@ -167,80 +189,58 @@
    "category": "tech"
   },
   {
-   "id": "6832942e3b76230a233ee3225eca0aaeedd9b582",
-   "rank": 14,
-   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-   "brief": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.(Image credit: Re",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-   "image": null,
-   "published_at": "2026-12-20T08:27:10Z",
-   "category": "world"
-  },
-  {
-   "id": "0a8c441bcebd415d1ba155774156b5b97d4bf1c7",
-   "rank": 15,
-   "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
-   "brief": "It caps a last-ditch scramble by lawmakers to push the legislation past critics and across the finish line before leaving Washington for the holidays.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
-   "image": "https://i.guim.co.uk/img/media/1bb6d87e168d9da2bb51e9901b2d459d92fd5abb/832_0_6723_5379/master/6723.jpg?width=140&quality=85&auto=format&fit=max&s=c21a797a5a2145cd8561b293ff9045b0",
-   "published_at": "2026-12-20T07:08:51Z",
-   "category": "sports"
-  },
-  {
-   "id": "d4790e1f4aca864341d3d66ff90e5603086110b2",
+   "id": "ff9643d4c4a048a2b6a346deaddda16baf074088",
    "rank": 16,
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "brief": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-20T00:40:33Z",
-   "category": "tech"
-  },
-  {
-   "id": "143f5a81210e7dfe61d4f5457238b4c9eab125bc",
-   "rank": 17,
-   "title": "Discovering birdsong's secret language during my painful year",
-   "brief": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-20T00:17:49Z",
-   "category": "science"
-  },
-  {
-   "id": "f3ebdae91bc08cd28ad6222f1b1bca7e62e5ff08",
-   "rank": 18,
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "brief": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-19T23:05:29Z",
-   "category": "world"
-  },
-  {
-   "id": "bdbc1e39f98f3c0b85c6ce699b8a0cbff43590e3",
-   "rank": 19,
-   "title": "PM Shehbaz departs for Oman on 2-day official visit",
-   "brief": "Prime Minister Shehbaz Sharif on Monday departed on a two-day official visit to Oman, during which several bilateral memorandums of understanding (MoUs) are expected to be signed in various areas including trade, investment, agriculture, textiles and information technology.",
+   "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
+   "brief": "Barrick Mining has invoked force majeure at its Reko Diq copper-gold mine project in Pakistan following a terrorist attack on the site this month that killed eight people, the company said.",
    "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052759/pm-shehbaz-departs-for-oman-on-2-day-official-visit",
-   "image": "https://i.dawn.com/large/2026/12/2110003899beff4.webp",
-   "published_at": "2026-12-21T05:01:13Z",
+   "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
+   "image": "https://i.dawn.com/large/2026/12/211936367787c59.webp",
+   "published_at": "2026-12-21T14:50:52Z",
    "category": "pakistan"
   },
   {
-   "id": "2c52eea11662746a5fabc3ce694829ed0603dfa8",
-   "rank": 20,
-   "title": "Overseas Pakistani looted by ‘men in police uniform’ in Karachi",
-   "brief": "KARACHI: An overseas Pakistani was looted by three armed robbers wearing “police-like uniforms” in Liaquatabad, it emerged on Sunday.",
+   "id": "1ede609fadd158c252eb42b8c4704c2f47b41c1c",
+   "rank": 17,
+   "title": "IHC warns of cases against educational administrations over drugs, vapes on campuses",
+   "brief": "Justice Raja Inaam Ameen Minhas, while hearing a petition seeking measures to eradicate drug use in educational institutions in Islamabad, observed that their administrations would have to ensure that the premises remained free of drugs and vapes.",
    "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052610/overseas-pakistani-looted-by-men-in-police-uniform-in-karachi",
-   "image": "https://i.dawn.com/large/2025/03/20102758cb74e1e.jpg",
-   "published_at": "2026-12-21T04:47:01Z",
+   "url": "https://www.dawn.com/news/2052812/ihc-warns-of-cases-against-educational-administrations-over-drugs-vapes-on-campuses",
+   "image": "https://i.dawn.com/large/2026/12/211811011a43f95.webp",
+   "published_at": "2026-12-21T14:35:03Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "581ffc080315a1e99fd3f4a445810c6f9d0473eb",
+   "rank": 18,
+   "title": "Govt extends austerity measures until March 2027",
+   "brief": "The measures, mainly about market closing timings and fuel provision for official vehicles, had been reimposed on Sept 17 as the government dealt with rising global oil prices amid the Middle East crises.",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027",
+   "image": "https://i.dawn.com/large/2020/06/5ed5e2c98a4c5.jpg",
+   "published_at": "2026-12-21T13:58:15Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "7bb6a15a148094f9d4b12a7aaaf952693aa99758",
+   "rank": 19,
+   "title": "Bilawal directs Sindh govt to establish provincial finance commission, empower LGs",
+   "brief": "PPP Chairman Bilawal Bhutto-Zardari on Monday directed the Sindh government to establish a provincial finance commission (PFC) and to empower local government, his party said. According to a PPP statement, Bilawal, whose party is in power in Sindh, chaired a meeting at Bilawal House in Karachi on measures to better equip LGs.",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052806/bilawal-directs-sindh-govt-to-establish-provincial-finance-commission-empower-lgs",
+   "image": "https://i.dawn.com/large/2026/12/211644177bf5281.webp",
+   "published_at": "2026-12-21T13:09:51Z",
+   "category": "pakistan"
+  },
+  {
+   "id": "fd882e774b89a1dfa0476fd7319fcd42510531cf",
+   "rank": 20,
+   "title": "AGP Awan says AI blurs lines between truth and lies but can help counter misinformation",
+   "brief": "Attorney General for Pakistan (AGP) Mansoor Usman Awan on Monday warned about generative artificial intelligence creating “fabricated news and fictitious experts”, which make it difficult to tell apart what is genuine and what is not.",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052796/agp-awan-says-ai-blurs-lines-between-truth-and-lies-but-can-help-counter-misinformation",
+   "image": "https://i.dawn.com/large/2026/12/21153333ecd7536.webp",
+   "published_at": "2026-12-21T12:59:13Z",
    "category": "pakistan"
   }
  ]
