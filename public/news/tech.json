@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T14:55:41.576316Z",
- "story_count": 37,
+ "generated_at": "2026-12-21T22:30:07.005467Z",
+ "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,14 +20,411 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "50c18b99e2fdf54ebf63f4bdf24b1760bdbc4eb1",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+   "summary": [
+    "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "image": null,
+   "published_at": "2026-12-21T21:55:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "36e4185433d9b53781ac3ffaf8169d6248e6783a",
+   "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+   "summary": [
+    "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 6 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+   "image": null,
+   "published_at": "2026-12-21T21:46:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7dd2e5e7848e901774bb6f7d331115229203cfa5",
+   "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+   "summary": [
+    "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+   "image": null,
+   "published_at": "2026-12-21T21:46:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3880b4663ec0a31a8e64b8e244ee859f939a9533",
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "summary": [
+    "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "image": null,
+   "published_at": "2026-12-21T21:41:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6d7f51d51a1dc0866c8477539dd269688a36ebc2",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "summary": [
+    "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "image": null,
+   "published_at": "2026-12-21T21:35:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9de31e654a0d2c597eb792ed11ca2543a2042e5c",
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "summary": [
+    "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth.",
+    "The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Production is rolling."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "image": null,
+   "published_at": "2026-12-21T21:31:09Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Tell HN: Google Search syndication hearing is on live now",
+   "summary": [
+    "Still happening.Dial: 833-990-9400Meeting ID: 707542903https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 23 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50997356",
+   "image": null,
+   "published_at": "2026-12-21T21:03:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c5220f5fe3035b1fa303c41201776a1a79948dbf",
+   "title": "Portugal's largest bank shuts website and app after cyberattack",
+   "summary": [
+    "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 86 # Comments: 31"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.cgd.pt/",
+   "image": null,
+   "published_at": "2026-12-21T20:57:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5b4a6bc07f51d87c2c4aee3ebfd5dc9a8e9ee7f0",
+   "title": "macOS Golden Gate 27.3.1 Released",
+   "summary": [
+    "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 34 # Comments: 13"
+   ],
+   "source": "Hacker News",
+   "url": "https://support.apple.com/en-us/150285",
+   "image": null,
+   "published_at": "2026-12-21T20:56:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "968396b9bcc45358b1f397c7806876983f4025be",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "summary": [
+    "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T20:46:23Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1ffb32e6c77853ad888c7786e54ce713267b660a",
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "summary": [
+    "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 260 # Comments: 75"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "image": null,
+   "published_at": "2026-12-21T20:45:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ee0624683589dfd1ebb5e675f160277e6e90fa10",
+   "title": "GNM – Google's new open-source 3D digital human head engine",
+   "summary": [
+    "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 18 # Comments: 3"
+   ],
+   "source": "Hacker News",
+   "url": "https://google.github.io/GNM/",
+   "image": null,
+   "published_at": "2026-12-21T20:41:55Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "803ea778c46d940eee9bf3a8815beb5c2174641b",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "summary": [
+    "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "image": null,
+   "published_at": "2026-12-21T20:14:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "27cc86e273bafb5d21969c08467db4c9554882ca",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "summary": [
+    "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 111 # Comments: 18"
+   ],
+   "source": "Hacker News",
+   "url": "https://commontraces.org/",
+   "image": null,
+   "published_at": "2026-12-21T19:52:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "945597f48594e545b17977815c79eb67afdb70aa",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "summary": [
+    "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
+    "Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 722 # Comments: 701"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "image": null,
+   "published_at": "2026-12-21T19:36:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "353ec62059fd87fda7d7b1084da230224133c38c",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "summary": [
+    "Pricing will remain the same for both models."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "image": null,
+   "published_at": "2026-12-21T19:30:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "298cfa8058b36c83bda66b66543a5e39045e39c2",
+   "title": "Libgit2 v2.0.0 Released",
+   "summary": [
+    "Article URL: https://github.com/libgit2/libgit2/releases/tag/v2.0.0 Comments URL: https://news.ycombinator.com/item?id=50995262 Points: 14 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
+   "image": null,
+   "published_at": "2026-12-21T19:11:53Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://lwn.net/Articles/1115628/"
+    }
+   ]
+  },
+  {
+   "id": "506f726f03ebbc8f3423b5c21f1bc4d87386d128",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "summary": [
+    "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 78 # Comments: 42"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "image": null,
+   "published_at": "2026-12-21T19:10:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b694b60cf975b7f469d455dc36386ddc0749a0bb",
+   "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+   "summary": [
+    "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 79 # Comments: 24"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+   "image": null,
+   "published_at": "2026-12-21T18:23:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "054103a3449e6684c613882202d03e8550b11a6f",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "summary": [
+    "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "image": null,
+   "published_at": "2026-12-21T18:13:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4c66e0b85ebe4730d5ea5048e9264a1076c4a38f",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "summary": [
+    "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "image": null,
+   "published_at": "2026-12-21T18:05:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "883991bc21da06bf4ec24f7eec42faffeb2814d3",
+   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+   "summary": [
+    "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 562 # Comments: 300"
+   ],
+   "source": "Hacker News",
+   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+   "image": null,
+   "published_at": "2026-12-21T18:04:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9f4f64342677e1c4c4e6dd2586539065968ed9a1",
+   "title": "Google Antigravity on Android and iOS",
+   "summary": [
+    "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 279 # Comments: 95"
+   ],
+   "source": "Hacker News",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "image": null,
+   "published_at": "2026-12-21T17:48:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5c9f69a453474689e3a27cae9155b0a4093c2a41",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "summary": [
+    "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "image": null,
+   "published_at": "2026-12-21T17:42:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "20c8fe844bd16de642983bca5752e4fa85546a40",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "summary": [
+    "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "image": null,
+   "published_at": "2026-12-21T17:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "83ded02c4e455fb54b5579ca92b641476017a5ce",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "summary": [
+    "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "image": null,
+   "published_at": "2026-12-21T16:42:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "205f663dda73fa13ac4737c9f15c4382c171a16c",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "summary": [
+    "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T15:54:41Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "515dc3851df48177b1661282b9a75531cf1267c8",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "summary": [
+    "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 239 # Comments: 73"
+   ],
+   "source": "Hacker News",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "image": null,
+   "published_at": "2026-12-21T15:50:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "568005bbfbf3c432d069e1234cf4c62f94a3bcc3",
+   "title": "The Anti-Singularity",
+   "summary": [
+    "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 207 # Comments: 97"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+   "image": null,
+   "published_at": "2026-12-21T14:56:45Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4ce98b686ebce0356ac0bc0ac3dda82a3956b712",
+   "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+   "summary": [
+    "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+   "image": null,
+   "published_at": "2026-12-21T14:56:40Z",
+   "category": "tech",
+   "related": []
+  },
   {
    "id": "239a2d3d90de44f33ad22f9791be6f1aeb6662df",
    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
    "summary": [
-    "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+    "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
@@ -38,7 +435,7 @@
   },
   {
    "id": "bc70442d24cc56c0d4bc8befae4f79f73815f7f5",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
    "summary": [
     "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
    ],
@@ -50,43 +447,35 @@
    "related": []
   },
   {
-   "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
-   "title": "OpenAI Voyager announced",
+   "id": "a97865139701d1ef05b86f7d4762c4df8c0f1990",
+   "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
    "summary": [
-    "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 71 # Comments: 38"
+    "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 198 # Comments: 115"
    ],
    "source": "Hacker News",
-   "url": "https://openai.com/index/voyager/",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
    "image": null,
-   "published_at": "2026-12-21T13:58:01Z",
+   "published_at": "2026-12-21T14:31:34Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "id": "0faebab1ac8cfc6ed82aab0766b05798b1917525",
+   "title": "Darktable 5.8.0",
    "summary": [
-    "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 5 # Comments: 1"
+    "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 243 # Comments: 61"
    ],
    "source": "Hacker News",
-   "url": "https://openai.com/index/gpt-ada-physics/",
+   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
    "image": null,
-   "published_at": "2026-12-21T13:56:21Z",
+   "published_at": "2026-12-21T14:25:54Z",
    "category": "tech",
-   "related": []
-  },
-  {
-   "id": "bd1888c24de18beb1b629f1194f3abf6679393f5",
-   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-   "summary": [
-    "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 78 # Comments: 25"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-   "image": null,
-   "published_at": "2026-12-21T12:54:46Z",
-   "category": "tech",
-   "related": []
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    }
+   ]
   },
   {
    "id": "ee211e9cf582e19070741dc1c77b54b96131962f",
@@ -111,86 +500,8 @@
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-   "image": "https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=58b13ba7185296424abe89c24aad685d",
+   "image": "https://i.guim.co.uk/img/media/034a1df97c69e57a8a6fef07ea2b094e189637cb/822_0_6383_5107/master/6383.jpg?width=140&quality=85&auto=format&fit=max&s=f56f7de15f0451a07d63b9cd0573b349",
    "published_at": "2026-12-21T12:35:50Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ccf5603f535a23814e81e80ca0f9993295411a9d",
-   "title": "I am not afraid for the future of mathematics",
-   "summary": [
-    "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 11 # Comments: 3"
-   ],
-   "source": "Hacker News",
-   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-   "image": null,
-   "published_at": "2026-12-21T12:25:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "27448f7f45e7123a72324807e28096440172e2b8",
-   "title": "Meta Spies on Muse Conversations",
-   "summary": [
-    "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 142 # Comments: 59"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-   "image": null,
-   "published_at": "2026-12-21T12:23:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3780e07cffce4686a0f839e71c3face93deb325e",
-   "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-   "summary": [
-    "Article URL: https://actionmeshv2.rsabathier.com/ Comments URL: https://news.ycombinator.com/item?id=50989370 Points: 72 # Comments: 14"
-   ],
-   "source": "Hacker News",
-   "url": "https://actionmeshv2.rsabathier.com/",
-   "image": null,
-   "published_at": "2026-12-21T12:01:44Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "dc72f6f5cde07306382dc246f489d36f44c0ae21",
-   "title": "Working on Servo and improving the web platform for everyone",
-   "summary": [
-    "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 241 # Comments: 76"
-   ],
-   "source": "Hacker News",
-   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-   "image": null,
-   "published_at": "2026-12-21T09:47:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "61da5091a3f27f03ac8292a2ab3ffc54c6e5c2ca",
-   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-   "summary": [
-    "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 776 # Comments: 320"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-   "image": null,
-   "published_at": "2026-12-21T09:32:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
-   "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
-   "summary": [
-    "Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU Comments URL: https://news.ycombinator.com/item?id=50987861 Points: 121 # Comments: 55"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
-   "image": null,
-   "published_at": "2026-12-21T09:02:41Z",
    "category": "tech",
    "related": []
   },
@@ -225,32 +536,6 @@
    "related": []
   },
   {
-   "id": "20cdbd5a01acf3f394d52730181857908f7c8cf9",
-   "title": "MIT IAP 2027",
-   "summary": [
-    "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 68 # Comments: 13"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-   "image": null,
-   "published_at": "2026-12-21T02:36:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6c93c0b9960cc4da2368f447f27b662b4936349d",
-   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-   "summary": [
-    "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 148 # Comments: 31"
-   ],
-   "source": "Hacker News",
-   "url": "https://words.filippo.io/yubikey-agent-pqc/",
-   "image": null,
-   "published_at": "2026-12-21T01:59:29Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "b5bc40303c4ee0f658d1992ea0ae8eadcf31a442",
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
    "summary": [
@@ -264,64 +549,6 @@
    "related": []
   },
   {
-   "id": "eb47da80df70782e2042c3cb338d7d5334875ecb",
-   "title": "The digital library of inscriptions and calligraphies",
-   "summary": [
-    "Article URL: https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en Comments URL: https://news.ycombinator.com/item?id=50983544 Points: 7 # Comments: 1"
-   ],
-   "source": "Hacker News",
-   "url": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
-   "image": null,
-   "published_at": "2026-12-21T00:29:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1ac4be8efeb7055063e7e4c610248c4954e63c74",
-   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-   "summary": [
-    "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 252 # Comments: 102"
-   ],
-   "source": "Hacker News",
-   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-   "image": null,
-   "published_at": "2026-12-21T00:22:16Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1cdcc8fd3a4bc4b62e3e687f034b117a53e649bc",
-   "title": "Unexpected goal drift during use of an internal model",
-   "summary": [
-    "https://www.reuters.com/business/openai-halts-ai-experiment-...",
-    "Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 456 # Comments: 469"
-   ],
-   "source": "Hacker News",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-   "image": null,
-   "published_at": "2026-12-20T23:00:07Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0701b6365593a13f085357b08ac29f8cd2bcf5a4",
-   "title": "Mixture-of-Loops Transformer",
-   "summary": [
-    "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 150 # Comments: 8"
-   ],
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2611.34923",
-   "image": null,
-   "published_at": "2026-12-20T22:37:03Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://freethefirmware.org/"
-    }
-   ]
-  },
-  {
    "id": "62177fdd31689da9dd83ec98459e2ff607363061",
    "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
    "summary": [
@@ -333,193 +560,6 @@
    "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
    "image": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=41d53a4811350bb3c4db46916a68b921",
    "published_at": "2026-12-20T22:03:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "bb3ff95e9434d639da3d6f4b06f9a6b03a5990e3",
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "summary": [
-    "\"If it replaces human creativity, then there's a problem.\""
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "image": null,
-   "published_at": "2026-12-20T21:48:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "bf6839663c61665bc2191f8b3618f8dd0eb3190a",
-   "title": "US Senate passes new chip export controls",
-   "summary": [
-    "The House could take up the bill on Monday."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "image": null,
-   "published_at": "2026-12-20T21:05:06Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a0e914825c36ed113264c473058eabec67a98aed",
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "summary": [
-    "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 822 # Comments: 223"
-   ],
-   "source": "Hacker News",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "image": null,
-   "published_at": "2026-12-20T19:52:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4a48f04e641888d4f046c0ef2c7874887a2a0173",
-   "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
-   "summary": [
-    "Article URL: https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be Comments URL: https://news.ycombinator.com/item?id=50980673 Points: 10 # Comments: 1"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
-   "image": null,
-   "published_at": "2026-12-20T19:33:52Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "24ab1cceff7088b36a22c7aa6f173f6a8d663532",
-   "title": "The underrated pleasures of an internet radio",
-   "summary": [
-    "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide"
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-   "image": null,
-   "published_at": "2026-12-20T18:34:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "bc8a75898d9a6bd94620e92806f4879825c44c8e",
-   "title": "A 17 year old macOS bug",
-   "summary": [
-    "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 238 # Comments: 30"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-   "image": null,
-   "published_at": "2026-12-20T18:11:16Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ca4e49265755abc04bf3de5345a9799226b5bc25",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "summary": [
-    "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "image": null,
-   "published_at": "2026-12-20T17:26:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5732bfd55e863c82de7fe6b1af8a57c00eabfc31",
-   "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-   "summary": [
-    "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-   "image": null,
-   "published_at": "2026-12-20T17:05:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "42f62d9a9131ce5326c7d1f8483a206b97e4d110",
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "summary": [
-    "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "image": null,
-   "published_at": "2026-12-20T16:10:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: What are your predictions for 2027?",
-   "summary": [
-    "- Use lists instead of long paragraphs. - One prediction per list item."
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50977627",
-   "image": null,
-   "published_at": "2026-12-20T15:06:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f55a64e07261b48cc894d9437b60cdbd985cbf89",
-   "title": "Stage Tour review – Guitar Hero revival hits a bum note",
-   "summary": [
-    "The basics are here but it’s missing some soul.Rock Band and Guitar Hero were as much about the personality as the (excellent) music – they sold the fantasy of band life.",
-    "The grubby venues, the brief between-gig scenes when your band bundled into a van or stuck up posters, the art direction and animation, even the menu design – all of it served that on-tour feeling.",
-    "That echoey soundcheck-style background music frequently cuts out when you’re navigating them, and the backdrop to the screens where you fiddle with your bandmates or their kit looks like a pristine guitar showroom."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
-   "image": "https://i.guim.co.uk/img/media/bf64599acb8afb8b91adf87a20b31dae1392a6ea/1607_266_1449_1159/master/1449.jpg?width=140&quality=85&auto=format&fit=max&s=d9fb140cfd4f8a51a66ea26e6e0c6507",
-   "published_at": "2026-12-20T14:00:08Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "58dc13e8be4e789a8b045223e5325ac062ea5b04",
-   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "summary": [
-    "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breachesIn 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports.",
-    "These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense.In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers.",
-    "As AI models make carrying out cyber-attacks easier than ever, they have also made reporting bugs easier than ever, though they often do so erroneously."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
-   "published_at": "2026-12-20T14:00:07Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0472c5380cdf67028228d76e3b4237da115a6397",
-   "title": "How long can organisations keep your data, and should you be concerned?",
-   "summary": [
-    "You may have stopped buying from a retailer or closed an account, but your data could still be held for many yearsCustomers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-   "image": "https://i.guim.co.uk/img/media/8e778142bf437286e67bac8f69c48015b7299da3/1530_851_5683_4548/master/5683.jpg?width=140&quality=85&auto=format&fit=max&s=efcf2061a3fb13d317704d1131c9f6aa",
-   "published_at": "2026-12-20T12:00:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f19e92938c7de96e1468de76ea0bf54bc100f356",
-   "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-   "summary": [
-    "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourselfYour sister calls and says her bank card has been stolen and she needs to borrow some money.",
-    "It seems out of character but she sounds desperate and of course you want to help.But before you arrange to transfer the cash, you ask for your family’s safe word."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-   "image": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=140&quality=85&auto=format&fit=max&s=4e8c05ccd1429599de3a5d9e5f81e519",
-   "published_at": "2026-12-20T07:00:03Z",
    "category": "tech",
    "related": []
   }

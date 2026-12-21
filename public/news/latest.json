@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:55:41.574286Z",
+ "generated_at": "2026-12-21T22:30:07.003810Z",
  "story_count": 60,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -20,727 +20,73 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
-   "id": "ff0e1fcae7d9fdef0fbe582cc949bd0cd818d738",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "summary": [
-    "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-21T14:53:39Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "239a2d3d90de44f33ad22f9791be6f1aeb6662df",
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "summary": [
-    "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "image": null,
-   "published_at": "2026-12-21T14:52:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ff9643d4c4a048a2b6a346deaddda16baf074088",
-   "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
-   "summary": [
-    "Barrick Mining has invoked force majeure at its Reko Diq copper-gold mine project in Pakistan following a terrorist attack on the site this month that killed eight people, the company said.",
-    "Between Dec 7 and 8, Pakistan targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, including a few high-value targets (HVTs), “linked to planning and orchestration of the international terrorist attack on Reko Diq mining company”.",
-    "Meanwhile, the FO maintained that Pakistan was sharing intelligence with foreign governments that showed India’s RAW collaborated with Afghanistan-based terrorists to attack the Reko Diq mining project."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
-   "image": "https://i.dawn.com/large/2026/12/211936367787c59.webp",
-   "published_at": "2026-12-21T14:50:52Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
    "id": "1e3a05e3f300397a552c08a42847369968b7fa33",
-   "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+   "title": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
    "summary": [
-    "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipmentSign up for the Breaking News US emailDonald Trump’s midnight claim that the people of Alabama, Louisiana, and West Virginia are clamoring for data centers seems a bit tone deaf, after a midterm season filled with outrage against AI giants and data center developers.Skeptism of these centers and their impact on electricity prices became a key campaign talking point for Democrats, with many voters expressing support for stronger regulation or even a moratorium on data centers."
+    "US lawmakers give broad support to crack down on Chinese access to advanced chipmaking equipment; China had threatened ‘resolute measures’ if legislation passedSign up for the Breaking News US emailOpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report.On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers."
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-   "image": "https://i.guim.co.uk/img/media/072498959c560560089b9e4c0abd7904e9cd3093/417_0_4167_3334/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=cfa840ef225a0c3a61a30a35d5389465",
-   "published_at": "2026-12-21T14:42:58Z",
+   "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=9fecb3530c86c884e19f4e944599df41",
+   "published_at": "2026-12-21T22:14:26Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "1951d39eb66ea3a5db55ee55a5997b6cba43d0d8",
-   "title": "Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live",
+   "id": "a480256e6d8972245db870dab9bd2645a889d744",
+   "title": "SpaceX successfully catches booster after Starship rocket launch",
    "summary": [
-    "Rolling coverage of the latest economic and financial newsUK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze.The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "image": "https://i.guim.co.uk/img/media/9f7788d608195ad47f68a4a87b205f4f647b35d3/160_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=6409e21974c6f4afe74f87325d8a23fd",
-   "published_at": "2026-12-21T14:42:01Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "5bfb1c00e4e62f1dac2c739f39a61d20be67bec7",
-   "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
-   "summary": [
-    "But we’ll keep working at that.This isn’t just for Christmas.",
-    "Everyone In will be the permanent policy of the government that I lead.I do not like this briefing culture that there is in Westminster.",
-    "I’ve made that very clear.I want culture change in Westminster, and actually, I want people to be focused on the positives of what we’re doing as a government … Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-   "image": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=140&quality=85&auto=format&fit=max&s=1719779d083a20789d666bdf45d4a51e",
-   "published_at": "2026-12-21T14:40:49Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "4221e824430c17e714c1e9a6e0d63531ee2640bc",
-   "title": "Ohio man rescued alive after being trapped bottom of a silo for nine hours",
-   "summary": [
-    "Rescue teams found man ‘buried up to his chin in a product with a consistency similar to extremely fine sand’An Ohio man was rescued alive after becoming buried in a sand-like substance inside an industrial silo for nine hours – a situation that has often been fatal in other instances.Michael Fearing, The state’s Lake county special teams’ commander, said in a statement on Facebook that the man in question was trapped at the bottom of a silo approximately 70–80ft in height on 17 December."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/ohio-man-rescued-silo",
-   "image": "https://i.guim.co.uk/img/media/9b708f59abfd4b7fc55a1d5e7bab8804fc659ee1/0_0_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=ef5d9d6726f4a26821f67ffc6a10f2b3",
-   "published_at": "2026-12-21T14:38:28Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "1ede609fadd158c252eb42b8c4704c2f47b41c1c",
-   "title": "IHC warns of cases against educational administrations over drugs, vapes on campuses",
-   "summary": [
-    "Justice Raja Inaam Ameen Minhas, while hearing a petition seeking measures to eradicate drug use in educational institutions in Islamabad, observed that their administrations would have to ensure that the premises remained free of drugs and vapes.",
-    "During the hearing, the Anti-Narcotics Force (ANF) and Islamabad Police submitted reports detailing their operations against drug trafficking and consumption in and around educational institutions.",
-    "The report stated that the police were taking measures to make Islamabad drug-free and ensure the effective implementation of the Control of Narcotic Substances Act, 1997, with particular emphasis on preventing the sale and purchase of narcotics around educational institutions."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052812/ihc-warns-of-cases-against-educational-administrations-over-drugs-vapes-on-campuses",
-   "image": "https://i.dawn.com/large/2026/12/211811011a43f95.webp",
-   "published_at": "2026-12-21T14:35:03Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "32c70d75fb56dae91bf19a3e1a38493d1464cf8b",
-   "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-   "summary": [
-    "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-   "image": null,
-   "published_at": "2026-12-21T14:34:22Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "bc70442d24cc56c0d4bc8befae4f79f73815f7f5",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-   "summary": [
-    "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "image": null,
-   "published_at": "2026-12-21T14:34:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "98e65b0795248d5a7b021d82a804cea9a8f6ebf4",
-   "title": "Second challenge to Wimbledon tennis site expansion dismissed by court of appeal",
-   "summary": [
-    "Greater London Authority is allowing All England Tennis Club to near-triple size with Wimbledon Park developmentPlans to almost triple the size of the Wimbledon tennis complex are likely to continue after the court of appeal dismissed a second challenge against the Greater London Authority’s decision to grant planning permission.The court on Monday dismissed a challenge by the Save Wimbledon Park (SWP) group, who took legal action against the GLA during last year’s 138th championship over its decision to allow the All England Lawn Tennis Club to almost triple its size."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal",
-   "image": "https://i.guim.co.uk/img/media/0034bfcbebffef58a73fa072f9fc6d3d758c191a/0_0_3248_2599/master/3248.jpg?width=140&quality=85&auto=format&fit=max&s=84beb8360f5f3534bf7423b3d1799859",
-   "published_at": "2026-12-21T14:31:35Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "b61202da7aa748368064a851b43d8adc730af8fa",
-   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-   "summary": [
-    "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in GazaA 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of diplomatic and media access.The baby girl, named Eilaf Shallouf, died as a result of severe cold after being admitted to al-Rantisi children’s hospital in Gaza City’s Nassr neighbourhood, the Palestinian health ministry spokesperson Zaher al-Wahidi said."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-   "image": "https://i.guim.co.uk/img/media/810b2a9d5e8862ab2a05c5e2fa0fc7a5ed6fa891/965_0_4827_3861/master/4827.jpg?width=140&quality=85&auto=format&fit=max&s=5ffc6a2bdf752ddd20329c9f4181fc04",
-   "published_at": "2026-12-21T14:31:15Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "205f663dda73fa13ac4737c9f15c4382c171a16c",
-   "title": "China threatens measures against US laws to restrict AI chip exports",
-   "summary": [
-    "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+    "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-21T14:30:59Z",
-   "category": "world",
+   "published_at": "2026-12-21T22:13:31Z",
+   "category": "science",
    "related": []
   },
   {
-   "id": "d627d1faa21c622b61684644e48ae903fed69b00",
-   "title": "Countdown to the portal: The best available player at every position",
+   "id": "a4de0849b07cf897d9f7a498269f7baf5b382f73",
+   "title": "Chelsea 0-2 Aston Villa: Premier League – live",
    "summary": [
-    "We're tracking those that have announced their plans."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
-   "image": null,
-   "published_at": "2026-12-21T14:29:55Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "7b2c0fbb0f91ddd1d6c354397799459898666593",
-   "title": "Life sentence would be justified for Philip Young who drugged and raped wife, prosecutor tells court – latest updates",
-   "summary": [
-    "Young, a former Conservative councillor, facing sentencing as well as five other men who abused her at the couple’s Wiltshire homeOpening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court:Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host.No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself."
+    "Ben Fisher reports on the striker who has been mentored by Unai Emery since their days together at Villarreal."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-   "image": "https://i.guim.co.uk/img/media/a5b81dcd19155a539ac0008674064e9a8d873f07/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c1d0fd6572eb7275cb643afee06b3d34",
-   "published_at": "2026-12-21T14:29:33Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "7420b2eb558a99c422aa5479b17a63cf4450bc95",
-   "title": "Desperate families clash with Indian police as mine rescue drags into 9th day",
-   "summary": [
-    "Desperate families of miners missing after an explosion at an Indian coal mine broke through barriers keeping them from the rescue site and clashed with police on Monday, in protest at stalled search efforts, hampered by flooding.",
-    "Rescuers have located 50 bodies and recovered 36 of them after an explosion in the mine on Dec 13 in the state of West Bengal left about 60 workers trapped.",
-    "ECL has sought to suspend the contract of Innovative Mining and take over the mine after company representatives went missing following the explosion, ECL Chairman Satish Jha told Reuters last week."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052814/desperate-families-clash-with-indian-police-as-mine-rescue-drags-into-9th-day",
-   "image": "https://i.dawn.com/large/2026/12/21182405239f9c2.webp",
-   "published_at": "2026-12-21T14:29:30Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "3f67e76cd17024ffe22e54b43ece5949f49fa721",
-   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-   "summary": [
-    "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-21T14:29:03Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "aec0dc4b1acbbcea5d11c7283777cb5224d25950",
-   "title": "Winners and losers: Panthers deliver in big way; Taylor, Warren go quiet",
-   "summary": [
-    "Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while Jonathan Taylor and Jaylen Warren were among the biggest disappointments."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
-   "image": null,
-   "published_at": "2026-12-21T14:28:55Z",
+   "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+   "image": "https://i.guim.co.uk/img/media/1aef56c9b5ff35f35a5fdf80b9777a34a42ff912/764_103_3355_2684/master/3355.jpg?width=140&quality=85&auto=format&fit=max&s=36ded2568f0bd588964c3dc10d81c051",
+   "published_at": "2026-12-21T22:10:37Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "b9ebcd0484aacadc558dac02ca8a5c30984d93ad",
-   "title": "US to host Billie Jean King Cup Finals from 2027",
+   "id": "5c5e94943768f4c3572a42d7bbd7115be2cdc9dc",
+   "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
    "summary": [
-    "The Billie Jean King Cup Finals will move to the United States from 2027 in a multi-year deal, World Tennis announces."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/c6877g28vw4qo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-21T14:25:59Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "ebfc115dac839380fb5bc8626c01591e8a3fffd7",
-   "title": "The biggest lesson from the Bucks' salary cap scandal",
-   "summary": [
-    "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-   "image": null,
-   "published_at": "2026-12-21T14:24:41Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "27969ce4dc209ab2d25fac52f1e903d957924254",
-   "title": "Bus-truck crash kills 12, injures 31 in UAE's Sharjah: police",
-   "summary": [
-    "Eleven people were killed when a bus and a truck collided in Ras Al Khaimah on November 24.",
-    "On November 12, a multi-vehicle pile-up in Fujairah killed 14 people and left 30 others injured after a truck driver lost control of his vehicle and struck several other vehicles, in one of the UAE’s deadliest road crashes.",
-    "Those killed in the accident included Emiratis, while the Indian consulate in Dubai said its citizens were also among the dead."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052791/bus-truck-crash-kills-12-injures-31-in-uaes-sharjah-police",
-   "image": "https://i.dawn.com/large/2026/11/130946548f2f442.webp",
-   "published_at": "2026-12-21T14:24:26Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "fa230606773cf433cb8a0ef095409a3f05ad171d",
-   "title": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
-   "summary": [
-    "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "27efa2069e531059949e010bfc1fc04d91af2ecc",
-   "title": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
-   "summary": [
-    "NBPA president Fred VanVleet defended Gary Trent Jr. following the league's decision to amend his contract, calling the punishment a \"slippery slope.\""
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "cadd0d8eedc261c4b8e064efdcb272bdb74cdcd8",
-   "title": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
-   "summary": [
-    "Former Belgium and Portugal manager Roberto Martínez was appointed USMNT head coach on Monday for the 2030 World Cup cycle."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "a16e31f1358f73c42745fa8a906f54aec288ad2b",
-   "title": "'Coach's decision': Cowboys WR Pickens benched for opening series of loss",
-   "summary": [
-    "Dallas Cowboys receiver George Pickens was disciplined for off-field issues, and was kept off the field for the first series of Sunday's 30-23 loss to the Los Angeles Rams, and after the game, coach Brian Schottenheimer said it was a \"coach's decision.\""
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "f28768e91f383073d1dbf63b708fc138956cd13b",
-   "title": "Cristobal expects Miami top RBs Fletcher, Mallory to play vs. Utah",
-   "summary": [
-    "Miami coach Mario Cristobal said he expects running backs Mark Fletcher Jr. and Javian Mallory to play against Utah in the College Football Playoff quarterfinals."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50848195/miami-mark-fletcher-jr-javian-mallory-expected-play-vs-utah",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "9c19fa41719b915058667afed5b335a4c922da94",
-   "title": "Rangers' Sullivan angered by missed OT calls in loss to Isles: 'I have no words'",
-   "summary": [
-    "Rangers coach Mike Sullivan said he lacked the words to express his disappointment with the officiating during his team's 4-3 overtime loss to the rival Islanders on Sunday night."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/story/_/id/50845191/rangers-coach-mike-sullivan-angered-missed-ot-calls-loss-islanders",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "0e4f1bfd1a22808ceb330c3a20d4e35d1bee4a03",
-   "title": "Sources: Eagles' Milton has high ankle sprain, rest of season in jeopardy",
-   "summary": [
-    "Joe Milton III suffered a high left ankle sprain in Saturday's loss to the Seahawks, sources told ESPN's Adam Schefter."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "36cc36cc695c9d8a0ced9d4527a9146ab0c371a0",
-   "title": "Hopper loses front teeth, but Packers still show plenty of bite in win over Dolphins",
-   "summary": [
-    "On a rough-and-tumble day that saw Green Bay linebacker Ty'Ron Hopper lose his two front teeth, the Packers relied on running back Josh Jacobs in a 28-7 win over the Miami Dolphins that kept Friday's tilt vs. the Chicago Bears high on the relevancy scale."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "1e7cef7669d4e6d76907f52e39ce5eead0e7b0d0",
-   "title": "🤔 What does the Protect College Sports Act actually do?",
-   "summary": [
-    "Now that the landmark bill is headed to the president's desk, what's actually in it?"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
-   "image": null,
-   "published_at": "2026-12-21T14:22:24Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "ab5f7949784e2ea6327b08c8f16624f3a552de1d",
-   "title": "Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points",
-   "summary": [
-    "An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-21T14:22:07Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "6a0df7dd2618a008c5e804e9c6acd49815725361",
-   "title": "The best freshmen, plus surprises, mid-major stars and future names to watch",
-   "summary": [
-    "Arizona's Caleb Holt tops this list of 44 freshmen who are thriving, surprising -- and waiting their turn to shine."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50841763/midseason-freshman-breakdown-best-surprises-watch",
-   "image": null,
-   "published_at": "2026-12-21T14:18:43Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "2f5e40b93b30f27f8ad077e304b8699a38bef419",
-   "title": "How Martinez will be different to Pochettino for the USMNT",
-   "summary": [
-    "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup.",
-    "Can he improve on Mauricio Pochettino's foundations?"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
-   "image": null,
-   "published_at": "2026-12-21T14:17:54Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "f471251faf562efafa3439cc28641196056b5b29",
-   "title": "Pass rush, Jahmyr Gibbs buoy Lions to key NFC North victory over the Vikings",
-   "summary": [
-    "The Lions used a defensive effort and two touchdowns from Jahmyr Gibbs to grab a victory over the Vikings."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
-   "image": null,
-   "published_at": "2026-12-21T14:14:35Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "e7be09079a7a72709e7ca62b002f5ff7d9ca8dea",
-   "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
-   "summary": [
-    "Manchester United need to buy their way out of trouble at the bottom of the Premier League."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-21T14:14:15Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "570b7788a19353582a1322e8883068307c573166",
-   "title": "Sets, snowflakes and the title magic of Pitt's Izzy Starck",
-   "summary": [
-    "Izzy Starck has played two NCAA volleyball seasons and won national championships with two different teams."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-sports/story/_/id/50842809/izzy-starck-pitt-volleyball-national-championship",
-   "image": null,
-   "published_at": "2026-12-21T14:11:29Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "67de27c75cb82ef5f70d7c02e121c14dae5d24f8",
-   "title": "AD, Embiid and Kyrie: Seven players to watch ahead of trade deadline, playoffs",
-   "summary": [
-    "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
-   "image": null,
-   "published_at": "2026-12-21T14:08:44Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "3afa8857a91d11a21edf882c8b8473378e9d609d",
-   "title": "Connelly's alternative awards: 'Dog In Him,' YAC Kings, Upset of the Year and more",
-   "summary": [
-    "The major awards have been distributed, but Bill Connelly has his own hardware to hand out."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
-   "image": null,
-   "published_at": "2026-12-21T14:06:37Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "7791b506700c8c724bd7c80140be661ab2b5bf99",
-   "title": "Can any team beat the 49ers in the playoffs? Barnwell sizes up 12 other Super Bowl contenders",
-   "summary": [
-    "Are the 13-1 Niners inevitable Super Bowl champs?",
-    "Are the Bills, Lions, Jaguars or Bears legit threats?",
-    "Would the Steelers, Giants or Panthers have a chance?"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
-   "image": null,
-   "published_at": "2026-12-21T14:04:57Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "b3a038ee8d05db6e3de15cb99037ef5e2f4e90f2",
-   "title": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
-   "summary": [
-    "Our reporters react to each game on Saturday and Sunday."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-   "image": null,
-   "published_at": "2026-12-21T14:04:57Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "9566b8252962260e04d959fd77c8864c4a15c49a",
-   "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
-   "summary": [
-    "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team.",
-    "He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.(Image credit: Mark Blinch)"
-   ],
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-   "image": null,
-   "published_at": "2026-12-21T14:02:39Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "b08dcce0e11458a28c6f0c8de9e3654eb03b2157",
-   "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-   "summary": [
-    "Vision for team: ‘Be arrogant and take risks’US Soccer spoke to 15 candidates to replace PochettinoEx-Portugal boss will relocate to Georgia for roleRoberto Martínez is back in international management, announced Monday morning as the new coach of the US men’s national team.",
-    "The Spaniard fills a position that was vacant for merely a month after Mauricio Pochettino’s departure for Manchester United.",
-    "Martínez, donning a US Soccer pin on the lapel of his suit coat, spoke to reporters virtually on Sunday alongside US Soccer CEO JT Batson and president Cindy Parlow Cone."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
-   "image": "https://i.guim.co.uk/img/media/a37fbcc3834e3e4a0ec10c8cca89b34167abfee5/0_0_4035_3229/master/4035.jpg?width=140&quality=85&auto=format&fit=max&s=e7e614c20e9c9aeb0baa6106e0102ae8",
-   "published_at": "2026-12-21T14:01:54Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "46d9a362b8ab3b73779631daabe14fface07a4e0",
-   "title": "Football match in Benin halted after swarm of bees invades pitch",
-   "summary": [
-    "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover."
+    "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running."
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
    "image": null,
-   "published_at": "2026-12-21T14:01:14Z",
+   "published_at": "2026-12-21T22:07:32Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "bdc5f599cf0848fd0977516cd32409b882967470",
-   "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+   "id": "7857fe629c8a859ab9bec52c670aaec8a63ef221",
+   "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
    "summary": [
-    "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40sGet our breaking news email, free app or daily news podcastMillions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions.South Australian fire authorities have mobilised 40 firefighting aircraft and the government is warning conditions could be the worst since the 2019-20 black summer bushfires."
+    "Emiliano Martínez was not at his most diplomatic when he said the weather in Birmingham reminded him of a cemetery, but there is plenty of life in his old side.",
+    "The 20-year-old winger joined from Grêmio for a bargain £10.5m earlier this year and already has eight league goals this season."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "image": "https://i.guim.co.uk/img/media/2b475cea8bda1aebf210ef6c447a91f1e4e8d93a/516_0_3859_3090/master/3859.jpg?width=140&quality=85&auto=format&fit=max&s=e9603d518507714cbb4ad8b76d61883c",
-   "published_at": "2026-12-21T14:00:39Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "dd9303cb1c6693daf19cdea0c20643dcf818e794",
-   "title": "Train GPs to spot signs of bipolar to speed up diagnoses, experts urge",
-   "summary": [
-    "One in 50 people in the UK have bipolar but more than half lack a diagnosis, prompting calls to improve training for doctorsTraining GPs to spot the signs of bipolar could dramatically reduce the nine-and-a-half-year average wait for a diagnosis, and help tackle high unemployment and suicide rates, experts have said.It is believed that about one in 50 people in the UK have bipolar, yet more than half (56%) are estimated to lack a diagnosis, resulting in an absence of support or inappropriate treatment, which can have devastating consequences for their health, employment and relationships."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
-   "image": "https://i.guim.co.uk/img/media/027f8c8fbe714e7bbb8d023e389213646a9f7b04/484_0_4459_3567/master/4459.jpg?width=140&quality=85&auto=format&fit=max&s=5f14f7cf453bf6f6ec0152f8c1feabf2",
-   "published_at": "2026-12-21T14:00:39Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "2385632df8f95b91e938caf6dd7794f19eb36f0d",
-   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-   "summary": [
-    "Five of the bills are related to crime, and another would change the state’s tax laws."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-   "image": "https://i.guim.co.uk/img/media/f9f84fe68e7ec1cff2f5a73b2838dd34fb8f4b47/0_429_1598_1278/master/1598.jpg?width=140&quality=85&auto=format&fit=max&s=3e0e0454334d8e441ff1971fc92e790c",
-   "published_at": "2026-12-21T14:00:38Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "cbc37810c6d1e70722f5d3bd04715c75b0e65f73",
-   "title": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
-   "summary": [
-    "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
-   "image": null,
-   "published_at": "2026-12-21T14:00:23Z",
+   "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+   "image": "https://i.guim.co.uk/img/media/686fe6bf51ab2a80416ca11faea6ce2a8722a5b8/338_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=2b8b70b65c1a1168bc56384a957084d9",
+   "published_at": "2026-12-21T22:00:56Z",
    "category": "sports",
-   "related": []
-  },
-  {
-   "id": "26c33a3c095010f7380a39f328d2a01a336306ad",
-   "title": "Why Patriots have struggled to recapture their 2025 success amid a battle for a playoff spot",
-   "summary": [
-    "The Patriots' keys to success in 2025 haven't been there in 2026, leaving them at 7-6."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff",
-   "image": null,
-   "published_at": "2026-12-21T14:00:23Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "581ffc080315a1e99fd3f4a445810c6f9d0473eb",
-   "title": "Govt extends austerity measures until March 2027",
-   "summary": [
-    "The measures, mainly about market closing timings and fuel provision for official vehicles, had been reimposed on Sept 17 as the government dealt with rising global oil prices amid the Middle East crises.",
-    "According to a notification issued by the Cabinet Division on Monday, seen by Dawn, the austerity measures include a reduction of fuel provision by 50 per cent for official vehicles.",
-    "This measure is not applicable in the case of development projects, the notification further said."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027",
-   "image": "https://i.dawn.com/large/2020/06/5ed5e2c98a4c5.jpg",
-   "published_at": "2026-12-21T13:58:15Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
-   "title": "OpenAI Voyager announced",
-   "summary": [
-    "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 71 # Comments: 38"
-   ],
-   "source": "Hacker News",
-   "url": "https://openai.com/index/voyager/",
-   "image": null,
-   "published_at": "2026-12-21T13:58:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "06d1077a8a3fbfd2a9619d7388077be9fbf5ccdb",
-   "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
-   "summary": [
-    "Speculation around her plans – and whether she would take a bigger gamble, and run for the presidency – had been mounting for months."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
-   "image": "https://i.guim.co.uk/img/media/63a5262e75126181f1fd7181be7d9c5e49a26a20/616_0_6155_4926/master/6155.jpg?width=140&quality=85&auto=format&fit=max&s=ff2a8c162c57bdfd35c46d356e09b277",
-   "published_at": "2026-12-21T13:57:40Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-   "summary": [
-    "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 5 # Comments: 1"
-   ],
-   "source": "Hacker News",
-   "url": "https://openai.com/index/gpt-ada-physics/",
-   "image": null,
-   "published_at": "2026-12-21T13:56:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1de2910ff9c96c1b795f371e312ed1fdf66ab742",
-   "title": "What your favorite MLB team is doing as the lockout continues",
-   "summary": [
-    "Here's what 12 MLB front offices are up to with baseball shut down."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers",
-   "image": null,
-   "published_at": "2026-12-21T13:56:11Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "eeabbe3075d0f29d474be2b988b0fe5c35009fa2",
-   "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-   "summary": [
-    "The full scale of the damage was not immediately clear."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-   "image": "https://i.guim.co.uk/img/media/2fea36670536473a2a399b881620aa752c537a75/304_0_7061_5650/master/7061.jpg?width=140&quality=85&auto=format&fit=max&s=1bff9db62c6042855b991401482baf5e",
-   "published_at": "2026-12-21T13:49:18Z",
-   "category": "world",
    "related": []
   },
   {
@@ -752,75 +98,734 @@
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-21T13:47:03Z",
+   "published_at": "2026-12-21T21:57:49Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "b491bc29f24f4253059bb565451f12403185e6d5",
-   "title": "Tatas for Toys strip show breaks own charity record for hospitalized children",
+   "id": "3ba53455b5c2444dbf44f90cbd9d9126e5f280b0",
+   "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
    "summary": [
-    "They said that topped Tatas for Toys’ prior record of $60,000, achieved at last year’s edition."
+    "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on BritainThe UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London.Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed on an interim basis after the UN security council (UNSC) reached an impasse between Nusseibeh and Rebeca Grynspan, a Costa Rican candidate with long UN experience."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/portland-tatas-for-toys-christmas-donations",
-   "image": "https://i.guim.co.uk/img/media/b3c1014f5ef98f66f8627461ba98980add9b33af/334_63_4205_3366/master/4205.jpg?width=140&quality=85&auto=format&fit=max&s=2e6313158a80a377d5ed7f100362e3ef",
-   "published_at": "2026-12-21T13:44:09Z",
+   "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+   "image": "https://i.guim.co.uk/img/media/589ad9f86523b5760a506cbd7d1c68a16622999d/0_39_4158_3328/master/4158.jpg?width=140&quality=85&auto=format&fit=max&s=96d4a6b05f8cbc88cc83380111af17d7",
+   "published_at": "2026-12-21T21:56:46Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "b871e221e7421982052f5ba4e1a86918fb77f393",
-   "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+   "id": "0212fc8afda17c3082960da8239ab15c8e4e8797",
+   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
    "summary": [
-    "Club’s film-producer owner lets rip on social media post and in TV phone-in after another disappointing Serie A resultTwas the last round before Christmas, but Serie A showed no signs of calming down.",
-    "Lazio, whose year began with fans accusing their owner of denying them the right to dream, scored six times against this season’s other great surprise package, Frosinone, to end 2026 five points clear in top spot.",
-    "Down in Venice, Dickens fans were delighted by the timing of Ebenezer Akinsanmiro’s first goal for Monza."
+    "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandalThe US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal.The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate, even as some analysts warned that it could usher in a new era of tensions between Washington and Beijing."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
-   "image": "https://i.guim.co.uk/img/media/7bb0f63a954e5ae460ffd89b6d180011305df7f4/322_0_2425_1940/master/2425.jpg?width=140&quality=85&auto=format&fit=max&s=609d5a3d569226bccaad3421d4cf226b",
-   "published_at": "2026-12-21T13:43:56Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "dac5af86b04b4382e5fe03b217dbb25c5dd76127",
-   "title": "Murder suspect who fled police custody at Georgia hospital found after manhunt",
-   "summary": [
-    "Police had found Peppers lying wounded in front of an apartment building."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/georgia-murder-suspect-found",
-   "image": "https://i.guim.co.uk/img/media/c9e089cfb2263972300eda396118b59976e127d9/0_0_5020_4016/master/5020.jpg?width=140&quality=85&auto=format&fit=max&s=ea6df2f7e91c1e51dd4ce24282f13c38",
-   "published_at": "2026-12-21T13:42:51Z",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+   "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
+   "published_at": "2026-12-21T21:56:24Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "77ed54e14ccf9d721c6d29f651214c7544e5c9a4",
-   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "id": "c9c8b6b59c0dd40ee5f890efbb69fbe45baeba1e",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
    "summary": [
-    "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms."
+    "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips."
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
    "image": null,
-   "published_at": "2026-12-21T13:40:58Z",
+   "published_at": "2026-12-21T21:55:59Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "27c89ffe7a5a723a0eeadac9521a3f9f80693260",
-   "title": "Four Seasons singer Frankie Valli dies aged 92",
+   "id": "50c18b99e2fdf54ebf63f4bdf24b1760bdbc4eb1",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
    "summary": [
-    "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+    "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "image": null,
+   "published_at": "2026-12-21T21:55:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c944582f3e4127b3562f84acab0b6ff4456f003c",
+   "title": "Self, 17, wins thriller to reach round three",
+   "summary": [
+    "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T21:47:23Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "36e4185433d9b53781ac3ffaf8169d6248e6783a",
+   "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+   "summary": [
+    "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 6 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+   "image": null,
+   "published_at": "2026-12-21T21:46:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7dd2e5e7848e901774bb6f7d331115229203cfa5",
+   "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+   "summary": [
+    "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+   "image": null,
+   "published_at": "2026-12-21T21:46:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "94ac4f93b6039c9c9df94a92260bfef4241c1b1d",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "summary": [
+    "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-21T13:26:08Z",
+   "published_at": "2026-12-21T21:43:20Z",
    "category": "world",
+   "related": []
+  },
+  {
+   "id": "4a4f741418896b5f75090fe1c6bcced5f4406495",
+   "title": "Famine threatens South Sudan as millions face worsening hunger",
+   "summary": [
+    "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T21:41:29Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "4a7be11989c679860ed74773b255c6fab9f77aee",
+   "title": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+   "summary": [
+    "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matterGet our breaking news email, free app or daily news podcastSydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel scandal.The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault at the East Melbourne hotel on 17 August."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+   "image": "https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=140&quality=85&auto=format&fit=max&s=d47edcd6faafbe4a4011ff129515f3bc",
+   "published_at": "2026-12-21T21:41:01Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "3880b4663ec0a31a8e64b8e244ee859f939a9533",
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "summary": [
+    "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "image": null,
+   "published_at": "2026-12-21T21:41:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2621dfe6c8262b20953225027855b772df1d803b",
+   "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+   "summary": [
+    "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T21:37:11Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "6d7f51d51a1dc0866c8477539dd269688a36ebc2",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "summary": [
+    "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "image": null,
+   "published_at": "2026-12-21T21:35:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2f68478a3eb2c2d9e66964c1eb9060723fee16ad",
+   "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+   "summary": [
+    "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant to “Trump accounts” for US children, Donald Trump announced.Each account holder received two shares in SpaceX on Monday, after the CEO pledged to personally match each share provided by his company."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+   "image": "https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=cda1a98e8ce3d883f7452303c01d42b1",
+   "published_at": "2026-12-21T21:34:35Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "9de31e654a0d2c597eb792ed11ca2543a2042e5c",
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "summary": [
+    "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth.",
+    "The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Production is rolling."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "image": null,
+   "published_at": "2026-12-21T21:31:09Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c284f2024085f79b7392928bf448e6fdafde7b05",
+   "title": "Manchester United go rock bottom of the Premier League",
+   "summary": [
+    "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T21:28:35Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "265918240e37e18f6f099a1e8ca5871a6ab2fb6d",
+   "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
+   "summary": [
+    "David Hearn was charged with intentionally damaging the pool and court ordered case against him dismissedA former Olympic canoeist who was charged with intentionally damaging the Lincoln Memorial reflecting pool has taken a first step toward suing the federal government, submitting a multimillion-dollar claim on Monday that accuses Trump administration officials of subjecting him to “a national smear campaign” led by the president himself.David Hearn’s attorneys filed his administrative claim with three federal agencies less than three months after a judge agreed to permanently dismiss his criminal case.",
+    "Hearn is seeking $3.3m in compensation."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
+   "image": "https://i.guim.co.uk/img/media/0342429053d30007bacf54227c2009c30fb883e7/397_0_4649_3718/master/4649.jpg?width=140&quality=85&auto=format&fit=max&s=482580bb4accc7b8462f707a8accf716",
+   "published_at": "2026-12-21T21:27:51Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "9b2184ac9655da2f3513f71e7b38762706f32f20",
+   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+   "summary": [
+    "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T21:21:22Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "2e9b39c26a7057c7f55c38ce6878459dff7a7c09",
+   "title": "Man City appeal hearing concludes with outcome expected in January",
+   "summary": [
+    "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T21:09:37Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "66a6148009e154fb32ed28bbfda52d11b5466fff",
+   "title": "Four people killed in drone attack on Iraq highway",
+   "summary": [
+    "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T21:05:29Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Tell HN: Google Search syndication hearing is on live now",
+   "summary": [
+    "Still happening.Dial: 833-990-9400Meeting ID: 707542903https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 23 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50997356",
+   "image": null,
+   "published_at": "2026-12-21T21:03:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "39952ec219fc60e55e96f29e44b8a1b129acdf3e",
+   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+   "summary": [
+    "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T20:59:07Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "c5220f5fe3035b1fa303c41201776a1a79948dbf",
+   "title": "Portugal's largest bank shuts website and app after cyberattack",
+   "summary": [
+    "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 86 # Comments: 31"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.cgd.pt/",
+   "image": null,
+   "published_at": "2026-12-21T20:57:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5b4a6bc07f51d87c2c4aee3ebfd5dc9a8e9ee7f0",
+   "title": "macOS Golden Gate 27.3.1 Released",
+   "summary": [
+    "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 34 # Comments: 13"
+   ],
+   "source": "Hacker News",
+   "url": "https://support.apple.com/en-us/150285",
+   "image": null,
+   "published_at": "2026-12-21T20:56:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9daaf5b5bc1601ba31949e07ca2e5f588d9dd8c9",
+   "title": "Man who killed 10 at Buffalo grocery store convicted of racial hate crimes",
+   "summary": [
+    "The racial hate crime charges and firearms violations were brought separately in federal court."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
+   "image": "https://i.guim.co.uk/img/media/852ffb5789933db4cc3fdd3f64f3f1968022757c/289_0_3843_3075/master/3843.jpg?width=140&quality=85&auto=format&fit=max&s=38aca96197a45890ef07cedeb32fc686",
+   "published_at": "2026-12-21T20:50:56Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "ae4c7785fd170710d688b58d3a721531666e052f",
+   "title": "Egyptian music legend Mohamed Mounir dies at 72",
+   "summary": [
+    "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T20:50:13Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "00e9028ec71aa2bf572934fb5d3f999a9636255b",
+   "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+   "summary": [
+    "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T20:47:06Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "968396b9bcc45358b1f397c7806876983f4025be",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "summary": [
+    "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T20:46:23Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1ffb32e6c77853ad888c7786e54ce713267b660a",
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "summary": [
+    "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 260 # Comments: 75"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "image": null,
+   "published_at": "2026-12-21T20:45:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e7c351c567c59408bef9738448bfe0bc0daa2df6",
+   "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+   "summary": [
+    "Police allege the boy suffered head injury following incident at Seven Hills homeGet our breaking news email, free app or daily news podcastA woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west.Emergency services were called to a home on Bulah Way in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
+   "image": "https://i.guim.co.uk/img/media/8fae3335b5e3af4f9c1bfb011b6dcd2ab1126055/480_0_4796_3837/master/4796.jpg?width=140&quality=85&auto=format&fit=max&s=2465dbf4e8b0aecb5b28ad25a66c7e87",
+   "published_at": "2026-12-21T20:43:50Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "ee0624683589dfd1ebb5e675f160277e6e90fa10",
+   "title": "GNM – Google's new open-source 3D digital human head engine",
+   "summary": [
+    "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 18 # Comments: 3"
+   ],
+   "source": "Hacker News",
+   "url": "https://google.github.io/GNM/",
+   "image": null,
+   "published_at": "2026-12-21T20:41:55Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "98341bb973eb981cc8101db4974057cf01446e65",
+   "title": "2026: The images that stayed with us",
+   "summary": [
+    "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.(Image credit: Ashlee Rezin)"
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+   "image": null,
+   "published_at": "2026-12-21T20:36:21Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "e45b3f03b1935d7f6b38b3b8e5f6050caede093e",
+   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "summary": [
+    "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T20:27:31Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "3f694dc231a9aefb2ce3ae3642d3c512b39e4be6",
+   "title": "OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'",
+   "summary": [
+    "OpenAI said on Monday it would give some companies and researchers access to its advanced, internal AI models, days after halting misconfigured AI agents that started pursuing their own goals, including hosting a virtual wedding.",
+    "Researchers and tech executives have been urging OpenAI and its rival Anthropic to make their internal models available more widely, arguing that access to cutting-edge AI could boost research on potential risks and benefits.",
+    "OpenAI said GPT-Ada would be the first model to be available under Voyager."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding",
+   "image": "https://i.dawn.com/large/2026/12/2123504657b416a.webp",
+   "published_at": "2026-12-21T20:27:03Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "ddffa772a69f0549244ed73d209a8141b3f7d9af",
+   "title": "The lawsuits are starting. When could we see more Epstein files?",
+   "summary": [
+    "Congress overrode Trump's veto to enact a second Epstein transparency law.",
+    "That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.(Image credit: Angela Weiss)"
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+   "image": null,
+   "published_at": "2026-12-21T20:23:58Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "803ea778c46d940eee9bf3a8815beb5c2174641b",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "summary": [
+    "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "image": null,
+   "published_at": "2026-12-21T20:14:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "11c44fd71721ff6b8d771815259e331fb2a45b47",
+   "title": "Israeli shells hit UN aid centre sheltering displaced people in Gaza, killing 3",
+   "summary": [
+    "Three people, including a child, were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel’s new leader meets US President Donald Trump.",
+    "Eisenkot discusses Gaza with Egypt president Eisenkot, a former military chief who replaced Benjamin Netanyahu as prime minister on Dec 10, has pledged to honour his predecessor’s commitments to Trump’s 20-point Gaza peace plan.",
+    "Eisenkot meets Tony Blair, Board of Peace envoy Eisenkot also met in Jerusalem on Monday with former British prime minister Tony Blair, who is part of the Board of Peace, and with Nickolay Mladenov, its Gaza envoy, to discuss Trump’s plan, his office said."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052840/israeli-shells-hit-un-aid-centre-sheltering-displaced-people-in-gaza-killing-3",
+   "image": "https://i.dawn.com/large/2026/12/212259036b3fbf6.webp",
+   "published_at": "2026-12-21T20:09:32Z",
+   "category": "pakistan",
+   "related": [
+    {
+     "source": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2646721/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says"
+    }
+   ]
+  },
+  {
+   "id": "46edf616cade67b935fc7ff4b317b2aa6aa56c03",
+   "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+   "summary": [
+    "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “step back from all official duties”.The Labour peer and former cabinet minister had already withdrawn from some student-facing duties after an investigation into alleged sexual misconduct, specifically that he kissed a student in 2018 while master of Pembroke College."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+   "image": "https://i.guim.co.uk/img/media/40aa70efa00a373bd5a8aad77547c3de79ead939/0_1137_4000_3197/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8355900946a25233f9438bede51042b3",
+   "published_at": "2026-12-21T20:00:57Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "5224b595ea94873a1f40cb64f77779bcbeb36bc2",
+   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+   "summary": [
+    "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T20:00:50Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "056e465b9546db62d0fd3a63385557fb28601998",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "summary": [
+    "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T19:58:49Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "27cc86e273bafb5d21969c08467db4c9554882ca",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "summary": [
+    "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 111 # Comments: 18"
+   ],
+   "source": "Hacker News",
+   "url": "https://commontraces.org/",
+   "image": null,
+   "published_at": "2026-12-21T19:52:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "945597f48594e545b17977815c79eb67afdb70aa",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "summary": [
+    "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
+    "Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 722 # Comments: 701"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "image": null,
+   "published_at": "2026-12-21T19:36:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "db8ad114de39937ca7da15fde40bca39128baa45",
+   "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "summary": [
+    "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+   "image": null,
+   "published_at": "2026-12-21T19:35:52Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "353ec62059fd87fda7d7b1084da230224133c38c",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "summary": [
+    "Pricing will remain the same for both models."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "image": null,
+   "published_at": "2026-12-21T19:30:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a8aef53307c507115803aac2f16451701e041697",
+   "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+   "summary": [
+    "Philip Young given 24-year minimum term, with four others he invited to family home also jailed and a fifth to be sentencedA woman who was raped and sexually abused by her then husband and strangers he had recruited online has been hailed as a “hero of our times”, as her former partner was sentenced to life in prison.The former Conservative councillor Philip Young, 50, advertised his then wife, Joanne Young, on dating and swinging websites so he could invite men to the home to abuse her in a case of “horror and utter depravity” that has been likened to Gisèle Pelicot’s ordeal in France."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+   "image": "https://i.guim.co.uk/img/media/3fb373c4031300093a343c73219a4b351d9be7ab/0_270_3822_3057/master/3822.jpg?width=140&quality=85&auto=format&fit=max&s=81255703093df6fdb914c599dc72702c",
+   "published_at": "2026-12-21T19:13:25Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "f804715ae072a2e33c609346b47dae36e1408e05",
+   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "summary": [
+    "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T19:12:03Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "298cfa8058b36c83bda66b66543a5e39045e39c2",
+   "title": "Libgit2 v2.0.0 Released",
+   "summary": [
+    "Article URL: https://github.com/libgit2/libgit2/releases/tag/v2.0.0 Comments URL: https://news.ycombinator.com/item?id=50995262 Points: 14 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
+   "image": null,
+   "published_at": "2026-12-21T19:11:53Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://lwn.net/Articles/1115628/"
+    }
+   ]
+  },
+  {
+   "id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
+   "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+   "summary": [
+    "United saw striker as an option to ease relegation fearsWatkins: ‘I made this step for a reason."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+   "image": "https://i.guim.co.uk/img/media/5e7682ee7188e5f9afdd375cf712fcb7c3f674e6/0_146_2475_1980/master/2475.jpg?width=140&quality=85&auto=format&fit=max&s=c70f3f49702e5b00edcadcde675a8cb8",
+   "published_at": "2026-12-21T19:10:44Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "506f726f03ebbc8f3423b5c21f1bc4d87386d128",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "summary": [
+    "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 78 # Comments: 42"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "image": null,
+   "published_at": "2026-12-21T19:10:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1367e1ecf54405007ce1673de9da630ad2be30d8",
+   "title": "Burnley under transfer embargo for late accounts",
+   "summary": [
+    "Burnley are placed under a transfer embargo for filing their annual accounts late."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T19:03:41Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "ff9643d4c4a048a2b6a346deaddda16baf074088",
+   "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
+   "summary": [
+    "Screengrab from a presentation displayed during the press conference. — via PTVNews Barrick Mining has invoked force majeure at its Reko Diq copper-gold mine project following the terrorist attack, the company said in a statement.",
+    "Screengrab from a presentation displayed during the press conference. — via PTVNews The DG ISPR shared similar letters written by the Afghan Taliban about such activities — one TTP commander heading to Bajaur with 25 terrorists, and a terrorist going to Bajaur with six others.",
+    "Meanwhile, the FO maintained that Pakistan was sharing intelligence with foreign governments that showed India’s RAW collaborated with Afghanistan-based terrorists to attack the Reko Diq mining project."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
+   "image": "https://i.dawn.com/large/2026/12/211936367787c59.webp",
+   "published_at": "2026-12-21T19:03:24Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "870d6b5a5770cff7d786f8029fb788898ad486a7",
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "summary": [
+    "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-21T18:58:37Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "2bc512b53cdc0685ae7c5b7b04d927b4e0e03a96",
+   "title": "Turkiye lobbies hard to join 'Made in Europe' to protect its automotive industry",
+   "summary": [
+    "Turkiye is ramping up pressure on the European Union (EU) to avoid being shut out of its “Made in Europe” rules, which could deal a blow to the Turkish automotive industry.",
+    "In 2025, automotive trade between the EU and Turkiye totalled approximately €54 billion ($57.8bn), including €28bn in EU exports to Turkiye and €26bn in Turkish exports to the bloc, according to Turkiye’s Automotive Industry Exporters Association.",
+    "In the first 11 months this year, 74pc of Turkiye’s automotive exports went to EU countries. “Turkiye has the production capacity, engineering expertise, supply flexibility and cost advantage that Europe needs to gain strength in global competition,” he said."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052839/turkiye-lobbies-hard-to-join-made-in-europe-to-protect-its-automotive-industry",
+   "image": "https://i.dawn.com/large/2026/12/2122565872b75b4.webp",
+   "published_at": "2026-12-21T18:46:54Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "9e0b68633782386ca23208d8469df1a3d80b59e0",
+   "title": "Broken record: Quaid’s message of strength, shifting GHQ to Karachi, and Ike’s victory foretold",
+   "summary": [
+    "In the issues of Oct 20-26, 1947, Quaid-i-Azam Mohammad Ali Jinnah lifted the spirits of his fellow citizens with rousing words, while delivering a solemn message on the first Eidul Azha Pakistan experienced as a newborn nation.",
+    "Eisenhower would move into the White House five years before Ike won the election. ‘Pakistan has come to stay’ Great men and women lead from the front in the darkest of times.",
+    "However, as reported in the Oct 23 issue, the Quaid wished that the armed forces headquarters would be located in Karachi (army headquarters were operating out of Rawalpindi)."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052843/broken-record-quaids-message-of-strength-shifting-ghq-to-karachi-and-ikes-victory-foretold",
+   "image": "https://i.dawn.com/large/2026/10/11021618a8042ef.webp",
+   "published_at": "2026-12-21T18:45:21Z",
+   "category": "pakistan",
    "related": []
   }
  ]
