@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:30:07.005467Z",
+ "generated_at": "2026-12-22T03:50:11.616184Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,8 +24,125 @@
  },
  "stories": [
   {
+   "id": "b09918d89a4d635888ed9fc962e47434bf89504a",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": [
+    "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-22T02:55:57Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "summary": [
+    "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 14 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "image": null,
+   "published_at": "2026-12-22T02:25:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "73ecc1a3f729209391fc925e4e5df56132f1dfab",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "summary": [
+    "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 115 # Comments: 52"
+   ],
+   "source": "Hacker News",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "image": null,
+   "published_at": "2026-12-22T02:18:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "433a2deb9b901298e737306a5d6530ed57f3682e",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "summary": [
+    "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 50 # Comments: 15"
+   ],
+   "source": "Hacker News",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "image": null,
+   "published_at": "2026-12-22T00:48:53Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7f261ffd7950021be44b8f3c12fe470f8f891890",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "summary": [
+    "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 157 # Comments: 36"
+   ],
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "image": null,
+   "published_at": "2026-12-22T00:09:39Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "89df51f99ff6d8843234c146f270419ab58c7f32",
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "summary": [
+    "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 207 # Comments: 57"
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "image": null,
+   "published_at": "2026-12-21T23:59:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "93b81fb35a5e4aabfe0ed13941a1ae924493140c",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "summary": [
+    "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1091 # Comments: 337"
+   ],
+   "source": "Hacker News",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "image": null,
+   "published_at": "2026-12-21T23:34:20Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "df811de4e4c4ee4159e9958e6d96602bf58e0dd9",
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "summary": [
+    "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 53 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "image": null,
+   "published_at": "2026-12-21T22:56:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "409c445a1e67d47c96999a6112f38994985ea419",
+   "title": "The unreasonable effectiveness of affine transformations",
+   "summary": [
+    "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 61 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+   "image": null,
+   "published_at": "2026-12-21T22:14:26Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "50c18b99e2fdf54ebf63f4bdf24b1760bdbc4eb1",
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
    "summary": [
     "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
    ],
@@ -37,23 +154,10 @@
    "related": []
   },
   {
-   "id": "36e4185433d9b53781ac3ffaf8169d6248e6783a",
-   "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-   "summary": [
-    "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 6 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-   "image": null,
-   "published_at": "2026-12-21T21:46:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "7dd2e5e7848e901774bb6f7d331115229203cfa5",
    "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
    "summary": [
-    "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel."
+    "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
@@ -92,8 +196,7 @@
    "id": "9de31e654a0d2c597eb792ed11ca2543a2042e5c",
    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
    "summary": [
-    "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth.",
-    "The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Production is rolling."
+    "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
@@ -103,36 +206,10 @@
    "related": []
   },
   {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Tell HN: Google Search syndication hearing is on live now",
-   "summary": [
-    "Still happening.Dial: 833-990-9400Meeting ID: 707542903https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 23 # Comments: 5"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50997356",
-   "image": null,
-   "published_at": "2026-12-21T21:03:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c5220f5fe3035b1fa303c41201776a1a79948dbf",
-   "title": "Portugal's largest bank shuts website and app after cyberattack",
-   "summary": [
-    "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 86 # Comments: 31"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.cgd.pt/",
-   "image": null,
-   "published_at": "2026-12-21T20:57:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "5b4a6bc07f51d87c2c4aee3ebfd5dc9a8e9ee7f0",
    "title": "macOS Golden Gate 27.3.1 Released",
    "summary": [
-    "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 34 # Comments: 13"
+    "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 122 # Comments: 73"
    ],
    "source": "Hacker News",
    "url": "https://support.apple.com/en-us/150285",
@@ -145,7 +222,7 @@
    "id": "968396b9bcc45358b1f397c7806876983f4025be",
    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
    "summary": [
-    "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix."
+    "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
    ],
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
@@ -158,7 +235,7 @@
    "id": "1ffb32e6c77853ad888c7786e54ce713267b660a",
    "title": "Don't cancel your subscriptions, open-source your traces",
    "summary": [
-    "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 260 # Comments: 75"
+    "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 735 # Comments: 156"
    ],
    "source": "Hacker News",
    "url": "https://www.jonat.li/writing/share-your-traces",
@@ -171,7 +248,7 @@
    "id": "ee0624683589dfd1ebb5e675f160277e6e90fa10",
    "title": "GNM – Google's new open-source 3D digital human head engine",
    "summary": [
-    "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 18 # Comments: 3"
+    "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 80 # Comments: 13"
    ],
    "source": "Hacker News",
    "url": "https://google.github.io/GNM/",
@@ -197,7 +274,7 @@
    "id": "27cc86e273bafb5d21969c08467db4c9554882ca",
    "title": "Upload your agent logs to accelerate open-source LLM research",
    "summary": [
-    "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 111 # Comments: 18"
+    "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 522 # Comments: 67"
    ],
    "source": "Hacker News",
    "url": "https://commontraces.org/",
@@ -211,7 +288,7 @@
    "title": "Opus 5.6 and Sonnet 5.6",
    "summary": [
     "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
-    "Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 722 # Comments: 701"
+    "Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1041 # Comments: 1200"
    ],
    "source": "Hacker News",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -234,28 +311,10 @@
    "related": []
   },
   {
-   "id": "298cfa8058b36c83bda66b66543a5e39045e39c2",
-   "title": "Libgit2 v2.0.0 Released",
-   "summary": [
-    "Article URL: https://github.com/libgit2/libgit2/releases/tag/v2.0.0 Comments URL: https://news.ycombinator.com/item?id=50995262 Points: 14 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
-   "image": null,
-   "published_at": "2026-12-21T19:11:53Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://lwn.net/Articles/1115628/"
-    }
-   ]
-  },
-  {
    "id": "506f726f03ebbc8f3423b5c21f1bc4d87386d128",
    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
    "summary": [
-    "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 78 # Comments: 42"
+    "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 136 # Comments: 83"
    ],
    "source": "Hacker News",
    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
@@ -265,10 +324,23 @@
    "related": []
   },
   {
+   "id": "db3041f9143365e7aa801308deac83f803ed4078",
+   "title": "Git 2.98",
+   "summary": [
+    "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 140 # Comments: 45"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "image": null,
+   "published_at": "2026-12-21T18:24:44Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "b694b60cf975b7f469d455dc36386ddc0749a0bb",
    "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
    "summary": [
-    "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 79 # Comments: 24"
+    "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 114 # Comments: 45"
    ],
    "source": "Hacker News",
    "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
@@ -304,30 +376,22 @@
    "related": []
   },
   {
-   "id": "883991bc21da06bf4ec24f7eec42faffeb2814d3",
-   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-   "summary": [
-    "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 562 # Comments: 300"
-   ],
-   "source": "Hacker News",
-   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-   "image": null,
-   "published_at": "2026-12-21T18:04:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "9f4f64342677e1c4c4e6dd2586539065968ed9a1",
    "title": "Google Antigravity on Android and iOS",
    "summary": [
-    "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 279 # Comments: 95"
+    "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 400 # Comments: 142"
    ],
    "source": "Hacker News",
    "url": "https://antigravity.google/blog/antigravity-mobile/",
    "image": null,
    "published_at": "2026-12-21T17:48:14Z",
    "category": "tech",
-   "related": []
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    }
+   ]
   },
   {
    "id": "5c9f69a453474689e3a27cae9155b0a4093c2a41",
@@ -346,7 +410,7 @@
    "id": "20c8fe844bd16de642983bca5752e4fa85546a40",
    "title": "Earendil releases Pi Roam, an open source agentic operating system",
    "summary": [
-    "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+    "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
@@ -378,32 +442,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-21T15:54:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "515dc3851df48177b1661282b9a75531cf1267c8",
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-   "summary": [
-    "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 239 # Comments: 73"
-   ],
-   "source": "Hacker News",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "image": null,
-   "published_at": "2026-12-21T15:50:02Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "568005bbfbf3c432d069e1234cf4c62f94a3bcc3",
-   "title": "The Anti-Singularity",
-   "summary": [
-    "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 207 # Comments: 97"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-   "image": null,
-   "published_at": "2026-12-21T14:56:45Z",
    "category": "tech",
    "related": []
   },
@@ -445,37 +483,6 @@
    "published_at": "2026-12-21T14:34:10Z",
    "category": "tech",
    "related": []
-  },
-  {
-   "id": "a97865139701d1ef05b86f7d4762c4df8c0f1990",
-   "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-   "summary": [
-    "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 198 # Comments: 115"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-   "image": null,
-   "published_at": "2026-12-21T14:31:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0faebab1ac8cfc6ed82aab0766b05798b1917525",
-   "title": "Darktable 5.8.0",
-   "summary": [
-    "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 243 # Comments: 61"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-   "image": null,
-   "published_at": "2026-12-21T14:25:54Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.spacex.com/launches/starship-flight-16"
-    }
-   ]
   },
   {
    "id": "ee211e9cf582e19070741dc1c77b54b96131962f",
@@ -545,21 +552,6 @@
    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
    "image": null,
    "published_at": "2026-12-21T01:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "62177fdd31689da9dd83ec98459e2ff607363061",
-   "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
-   "summary": [
-    "Imagine how much it’s worth to hold an entire country’s food supply hostage.",
-    "Can you see where this is going?They’re calling it the “Vulnpocalypse”.",
-    "Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-   "image": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=41d53a4811350bb3c4db46916a68b921",
-   "published_at": "2026-12-20T22:03:31Z",
    "category": "tech",
    "related": []
   }
