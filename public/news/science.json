@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T19:10:34.390024Z",
- "story_count": 20,
+ "generated_at": "2026-12-23T00:21:58.314465Z",
+ "story_count": 18,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,45 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "e9ca696abfa03499503321266699537414dbd797",
+   "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+   "summary": [
+    "Look back at some of the most striking photographs sent in by BBC Weather Watchers."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-23T00:10:34Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "4e4ef27d6e6ed3c205febca12b284c6734a17145",
+   "title": "Severe weather threatens busy US holiday travel",
+   "summary": [
+    "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-23T00:07:08Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "99af495fec1e39662082f1df29e155b16a342a9a",
+   "title": "Severe storm to cause major holiday disruption in the US",
+   "summary": [
+    "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-22T19:30:55Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "05bffbcfe3bf8cc5e2769d30d2b2a708d618b5d9",
    "title": "At least 23 killed in second deadly mudslide in Peru",
@@ -212,19 +251,6 @@
    "related": []
   },
   {
-   "id": "04b08a8852538710a911c396f38871d769352c6e",
-   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-   "summary": [
-    "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-21T12:47:35Z",
-   "category": "science",
-   "related": []
-  },
-  {
    "id": "1a485c7564cc296747b6cf0951b1254cbbb30659",
    "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
    "summary": [
@@ -235,61 +261,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
    "image": null,
    "published_at": "2026-12-21T12:31:27Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "1d80030fa08c6531130d6353ce67a95dc9278427",
-   "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-   "summary": [
-    "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars.",
-    "This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-   "image": null,
-   "published_at": "2026-12-21T11:10:21Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "018a55fb9fb1a5b59727d85372fef036e330aed8",
-   "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-   "summary": [
-    "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex.",
-    "Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-   "image": null,
-   "published_at": "2026-12-21T10:18:40Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "b01894733937ed1ca7349238010034fc5ef5dc2d",
-   "title": "Sunrise vigil remembers trees felled by developers",
-   "summary": [
-    "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-21T10:10:25Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "92a15eaca05aa0cc640debf11104f2111bccd1e7",
-   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-   "summary": [
-    "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage.",
-    "More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-   "image": null,
-   "published_at": "2026-12-21T08:45:11Z",
    "category": "science",
    "related": []
   }
