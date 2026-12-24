@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T08:42:00.085703Z",
- "story_count": 38,
+ "generated_at": "2026-12-24T16:22:03.437015Z",
+ "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,41 +24,264 @@
  },
  "stories": [
   {
-   "id": "83de79c271563e54fdbaadebf0da27672599f2a5",
-   "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+   "id": "e1e483354d52a5de74ba2dc2dfe4f62349bce220",
+   "title": "Why tech made us feel insane this year",
    "summary": [
-    "Article URL: https://martinfowler.com/fragments/2026-12-21.html Comments URL: https://news.ycombinator.com/item?id=51034665 Points: 11 # Comments: 2"
+    "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
    ],
-   "source": "Hacker News",
-   "url": "https://martinfowler.com/fragments/2026-12-21.html",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
    "image": null,
-   "published_at": "2026-12-24T07:52:25Z",
+   "published_at": "2026-12-24T16:01:28Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "348fb31432218c368a23433c66572d777589eadf",
-   "title": "The new programming languages are telling you what your job is now",
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Merry Christmas!",
    "summary": [
-    "Article URL: https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now Comments URL: https://news.ycombinator.com/item?id=51034663 Points: 10 # Comments: 0"
+    "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells"
    ],
    "source": "Hacker News",
-   "url": "https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now",
+   "url": "https://news.ycombinator.com/item?id=51039205",
    "image": null,
-   "published_at": "2026-12-24T07:52:14Z",
+   "published_at": "2026-12-24T15:58:26Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "7e1cef006368ca89b6eb54c6038f090748e7ac6c",
-   "title": "Derek Lowe: A Clinical Trial Nightmare",
+   "id": "c239d2e73714f2e54162bf25dd2ee00dae70586f",
+   "title": "The Hackintosh Is Back",
    "summary": [
-    "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 11 # Comments: 3"
+    "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 61 # Comments: 10"
    ],
    "source": "Hacker News",
-   "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
    "image": null,
-   "published_at": "2026-12-24T07:18:00Z",
+   "published_at": "2026-12-24T15:42:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6bab177159c0d3c2262141e0aafada2db390331a",
+   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+   "summary": [
+    "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+   "image": null,
+   "published_at": "2026-12-24T15:40:17Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "030bc2c4c896d30146a7feaf83f55d5008fbc2b1",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "summary": [
+    "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "image": null,
+   "published_at": "2026-12-24T15:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e7ebe7d26d66f49bccf709fc08a6b70f2ef60ed3",
+   "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+   "summary": [
+    "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "image": null,
+   "published_at": "2026-12-24T13:45:26Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "19a060372fefa77059ca487c92da5089cded6f96",
+   "title": "Show HN: BUSE – Block Devices in Userspace",
+   "summary": [
+    "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 24 # Comments: 15"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/guilt/buse",
+   "image": null,
+   "published_at": "2026-12-24T13:12:45Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "136f15c289a8b4d41eaebb3589e94119f1d880dc",
+   "title": "OpenAI has banned composing music in Codex",
+   "summary": [
+    "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 219 # Comments: 111"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "image": null,
+   "published_at": "2026-12-24T12:47:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0821cff6d99f7de88a990d5a249e255282820fbd",
+   "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+   "summary": [
+    "Article URL: https://mafrance.app/jugementOVMF.pdf Comments URL: https://news.ycombinator.com/item?id=51036536 Points: 25 # Comments: 13"
+   ],
+   "source": "Hacker News",
+   "url": "https://mafrance.app/jugementOVMF.pdf",
+   "image": null,
+   "published_at": "2026-12-24T12:13:57Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3d18ecb4e81b53ae1ef3cc19dccc64b81fb5fd4f",
+   "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+   "summary": [
+    "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear.",
+    "Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+   "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
+   "published_at": "2026-12-24T12:00:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ad551fc6f360f223d598d6b6aab78f7a2d3a7b71",
+   "title": "Meta Glasses Banned in the Netherlands",
+   "summary": [
+    "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 504 # Comments: 89"
+   ],
+   "source": "Hacker News",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+   "image": null,
+   "published_at": "2026-12-24T11:45:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7e080304ea3dd330fc25f805e7b8e375e8531950",
+   "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+   "summary": [
+    "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 993 # Comments: 508"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "image": null,
+   "published_at": "2026-12-24T11:35:41Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d259095bd86aa2f9fe69eff4edf61f382f5af5a7",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "summary": [
+    "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 605 # Comments: 377"
+   ],
+   "source": "Hacker News",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "image": null,
+   "published_at": "2026-12-24T11:33:09Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "721b371fe84c5193d4087075ae6e522c6370e270",
+   "title": "Sale of Meta glasses banned in the Netherlands",
+   "summary": [
+    "Article URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden Comments URL: https://news.ycombinator.com/item?id=51036136 Points: 199 # Comments: 21"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+   "image": null,
+   "published_at": "2026-12-24T11:28:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1701629c505bc71f822ef102ee87c6c6b6385ecf",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "summary": [
+    "Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 275 # Comments: 93"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "image": null,
+   "published_at": "2026-12-24T11:23:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8097098cc0a49436bba48cc69fdc43673a3d18d7",
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "summary": [
+    "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 115 # Comments: 60"
+   ],
+   "source": "Hacker News",
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "image": null,
+   "published_at": "2026-12-24T11:07:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "bc0515750efca0eecb76492b9dbc77c0a84a7755",
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "summary": [
+    "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 128 # Comments: 59"
+   ],
+   "source": "Hacker News",
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "image": null,
+   "published_at": "2026-12-24T10:20:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8a3b702287f081e34bb17143b2a29932a4dc5fc9",
+   "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
+   "summary": [
+    "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test• The best heated clothes airersAside from hugging a fluffy hot-water bottle, sipping the Christmas whisky and ramping up the thermostat, an electric blanket or heated throw is the best way to ward off the winter chill.When you consider that more than half of a typical household’s energy bills go on heating and hot water, using electric blankets and heated throws to help reduce household energy consumption seems like a good idea."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
+   "image": "https://i.guim.co.uk/img/media/e585d63eef25383ab9c379e83dcbdbeee5ec5d04/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6868a551ae5d6358f7175abbac689951",
+   "published_at": "2026-12-24T10:00:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5f10711323791b59d5f35d9f80a8249b571afe38",
+   "title": "40 video games you may have missed in 2026",
+   "summary": [
+    "In the year of that big release, plenty of fantastic video games flew under the radar.",
+    "Our games critics pick this year’s hidden gems• More on the best culture of 2026PC Continue reading..."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
+   "image": "https://i.guim.co.uk/img/media/ea9e709fd79b49f0886aff0cc29aaef030dc4e90/613_0_2697_2160/master/2697.jpg?width=140&quality=85&auto=format&fit=max&s=5d6bfc41707cda333e030fe6c5d792fa",
+   "published_at": "2026-12-24T10:00:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "40449e30a4d7c6264b7f3f40dab6a1c3d47e0f6c",
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "summary": [
+    "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 200 # Comments: 72"
+   ],
+   "source": "Hacker News",
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "image": null,
+   "published_at": "2026-12-24T08:12:25Z",
    "category": "tech",
    "related": []
   },
@@ -94,7 +317,7 @@
    "id": "99e5b6940ba14bca405fa10e7d104086d55d8937",
    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
    "summary": [
-    "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 205 # Comments: 51"
+    "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 579 # Comments: 274"
    ],
    "source": "Hacker News",
    "url": "https://www.fermionresearch.com/research/neutrino-2/",
@@ -104,64 +327,10 @@
    "related": []
   },
   {
-   "id": "debfb7c8ec34c88caab8b0857986b88e39111467",
-   "title": "Did OpenAI just ban Codex from composing music through code?",
-   "summary": [
-    "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.com/item?id=51033607 Points: 88 # Comments: 37"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-   "image": null,
-   "published_at": "2026-12-24T05:23:39Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
-   "title": "A sonnet for another machine",
-   "summary": [
-    "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 358 # Comments: 359"
-   ],
-   "source": "Hacker News",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "image": null,
-   "published_at": "2026-12-24T02:13:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-   "summary": [
-    "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation.",
-    "The instance is still being billed.The error is entirely on the Vultr side, we haven't changed anything.",
-    "We're now in the process of switching away."
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51031812",
-   "image": null,
-   "published_at": "2026-12-24T01:38:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ef83dc53c96516fa7a57ea1880f3dbe20e8b8347",
-   "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-   "summary": [
-    "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 31 # Comments: 7"
-   ],
-   "source": "Hacker News",
-   "url": "https://nissestyrelsen.dk/en/index.html",
-   "image": null,
-   "published_at": "2026-12-24T00:50:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "73a1428e1633df41de188f978555c928f18934f5",
    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "summary": [
-    "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 436 # Comments: 225"
+    "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 577 # Comments: 272"
    ],
    "source": "Hacker News",
    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
@@ -171,7 +340,7 @@
    "related": [
     {
      "source": "Hacker News",
-     "url": "https://runbeyondreality.com/"
+     "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
     }
    ]
   },
@@ -179,7 +348,7 @@
    "id": "6c91f7592eaf5a1927816ccb541ea6ed14402030",
    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
    "summary": [
-    "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 309 # Comments: 107"
+    "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 453 # Comments: 163"
    ],
    "source": "Hacker News",
    "url": "https://devin.ai/blog/neon-vs-opus",
@@ -198,84 +367,6 @@
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
    "image": null,
    "published_at": "2026-12-23T22:19:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4c5e92f9404e6d0ee2cfa579f935f14879d4bce2",
-   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-   "summary": [
-    "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 200 # Comments: 107"
-   ],
-   "source": "Hacker News",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-   "image": null,
-   "published_at": "2026-12-23T21:18:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0e1a9fcbfb14723df23feac2b9dbc6d9866e913c",
-   "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-   "summary": [
-    "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 123 # Comments: 41"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-   "image": null,
-   "published_at": "2026-12-23T21:04:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c6aedf67deb04fc6748ca971f34f18c20c35baca",
-   "title": "Paged Out Issue #10 [pdf]",
-   "summary": [
-    "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 222 # Comments: 17"
-   ],
-   "source": "Hacker News",
-   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-   "image": null,
-   "published_at": "2026-12-23T20:57:30Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ca1f60f2fe74bffb1448737c6d54ee6373d8c296",
-   "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-   "summary": [
-    "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 109 # Comments: 18"
-   ],
-   "source": "Hacker News",
-   "url": "https://hexagonmath.org/2612.06298v1",
-   "image": null,
-   "published_at": "2026-12-23T20:45:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d4358d66df507f24da20dc41b2844ade5a0ebed4",
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-   "summary": [
-    "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 170 # Comments: 43"
-   ],
-   "source": "Hacker News",
-   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-   "image": null,
-   "published_at": "2026-12-23T20:02:11Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3ac06279d1eff6a1037016cd6ec38b8267a0889b",
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "summary": [
-    "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 161 # Comments: 78"
-   ],
-   "source": "Hacker News",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "image": null,
-   "published_at": "2026-12-23T19:56:25Z",
    "category": "tech",
    "related": []
   },
@@ -315,19 +406,6 @@
    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
    "image": null,
    "published_at": "2026-12-23T18:12:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e2f4c2f7ddb3d38070ee02d6d94f6dce6f107d82",
-   "title": "What happened to SkyMall's IP addresses?",
-   "summary": [
-    "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 166 # Comments: 51"
-   ],
-   "source": "Hacker News",
-   "url": "https://quin.fyi/posts/skymall.html",
-   "image": null,
-   "published_at": "2026-12-23T17:58:39Z",
    "category": "tech",
    "related": []
   },
@@ -480,58 +558,6 @@
    "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
    "image": "https://i.guim.co.uk/img/media/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/master/5362.jpg?width=140&quality=85&auto=format&fit=max&s=f90c0b7b146092f81cd4f3263b8d565d",
    "published_at": "2026-12-23T07:00:25Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "db0cc24449f2216c7a6c1dfc533d538b19740e3c",
-   "title": "Why TV prices are beating inflation",
-   "summary": [
-    "When most things are getting more expensive, televisions have become better value."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-23T00:01:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "76e9cf2d836defea8280ba5ab2014fc6c07500cf",
-   "title": "Tech Life",
-   "summary": [
-    "A fictional scenario tests international experts on how to handle an AI emergency."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-22T22:30:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "41bdf147202ec167fa4d71590442c30a1ccab699",
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "summary": [
-    "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "image": null,
-   "published_at": "2026-12-22T21:13:30Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e4e87d03088ce314d491c15279d954bfeab25cda",
-   "title": "AI agents are asking questions about their consciousness",
-   "summary": [
-    "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "image": null,
-   "published_at": "2026-12-22T20:43:51Z",
    "category": "tech",
    "related": []
   }
