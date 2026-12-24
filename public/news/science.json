@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T16:22:03.437557Z",
- "story_count": 13,
+ "generated_at": "2026-12-24T21:56:44.231356Z",
+ "story_count": 17,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,59 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "332b07936c84de3542939f8de9cdfa3a457aefd1",
+   "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+   "summary": [
+    "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-24T21:34:42Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "845ef86cc9add4215b5f92cfe7eb248ff627ec4d",
+   "title": "BBC Inside Science",
+   "summary": [
+    "We explore the science and near-global impacts of the extreme weather phenomenon El Nino"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-24T21:00:00Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "a317847fd66dd11543909d63b939a36daccd3dcc",
+   "title": "Couple told to move caravan parked outside their flood-wrecked home",
+   "summary": [
+    "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-24T18:33:42Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "6123bb61a7f0007535e3f063cfad5085e2adb536",
+   "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+   "summary": [
+    "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters.",
+    "With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+   "image": null,
+   "published_at": "2026-12-24T17:40:53Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "a4b3be182b78e7a396d0d249d26bbeee1652843a",
    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
@@ -50,15 +103,16 @@
    "related": []
   },
   {
-   "id": "5fcde0c7cb1a5e8422e29bd81744d0c6a0015824",
-   "title": "Biggest supermoon of 2026 lights up night sky",
+   "id": "f3ffe535757b3d072a970ce0e99ce0c12a6e96f1",
+   "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
    "summary": [
-    "December's full moon, the year's biggest and brightest, peaked in the early hours of Christmas Eve."
+    "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief.",
+    "Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert."
    ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
    "image": null,
-   "published_at": "2026-12-24T11:17:16Z",
+   "published_at": "2026-12-24T11:11:57Z",
    "category": "science",
    "related": []
   },
@@ -76,6 +130,20 @@
    "related": []
   },
   {
+   "id": "cc8142a386f68a72e22dff522b81324e5ac8822d",
+   "title": "Scientists discover a surprisingly human trait in baboons",
+   "summary": [
+    "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks.",
+    "The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "image": null,
+   "published_at": "2026-12-24T10:24:55Z",
+   "category": "science",
+   "related": []
+  },
+  {
    "id": "44faf16f4f60bcc95a4045d16596ae3ae15baa28",
    "title": "Beavers return to valley after 500-year absence",
    "summary": [
@@ -85,6 +153,20 @@
    "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-24T06:17:34Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "552ab63d30ccd95f7b16c8d6f49f027341e6efe5",
+   "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+   "summary": [
+    "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice.",
+    "Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+   "image": null,
+   "published_at": "2026-12-24T05:33:48Z",
    "category": "science",
    "related": []
   },
@@ -167,32 +249,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-23T10:18:51Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "92a5500f18246e34d28d4db096ff370848d3ab10",
-   "title": "Final supermoon of 2026 to brighten UK skies tonight",
-   "summary": [
-    "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-23T09:18:38Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "b5e0ff026df63881b4b6cdd1b65bc7ea0f1eb060",
-   "title": "Mistletoe claims world record for its super-sized genome",
-   "summary": [
-    "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-23T06:00:05Z",
    "category": "science",
    "related": []
   }
