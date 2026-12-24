@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:35:05.040783Z",
+ "generated_at": "2026-12-24T01:21:24.860965Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,10 +24,163 @@
  },
  "stories": [
   {
-   "id": "d4358d66df507f24da20dc41b2844ade5a0ebed4",
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+   "id": "de4fc503b115e06d5966324b602ac83e03a45570",
+   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
    "summary": [
-    "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 10 # Comments: 0"
+    "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.com/item?id=51031390 Points: 5 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "image": null,
+   "published_at": "2026-12-24T00:49:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "73a1428e1633df41de188f978555c928f18934f5",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "summary": [
+    "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 95 # Comments: 44"
+   ],
+   "source": "Hacker News",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "image": null,
+   "published_at": "2026-12-23T23:53:32Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://runbeyondreality.com/"
+    }
+   ]
+  },
+  {
+   "id": "6c91f7592eaf5a1927816ccb541ea6ed14402030",
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "summary": [
+    "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 55 # Comments: 20"
+   ],
+   "source": "Hacker News",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "image": null,
+   "published_at": "2026-12-23T23:51:07Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b8fb6712800ab2272ede2d52e4ae20ba25dc0ff1",
+   "title": "I Stand with ASML",
+   "summary": [
+    "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 49 # Comments: 20"
+   ],
+   "source": "Hacker News",
+   "url": "https://lithowar.com/stand-with-asml/",
+   "image": null,
+   "published_at": "2026-12-23T23:10:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "fa035a94507ef2b4014b226d899c5fefb4fc0706",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "summary": [
+    "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "image": null,
+   "published_at": "2026-12-23T22:19:38Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "89534d45464023553f1b240731e05ebb86190066",
+   "title": "Ironies of Automation [pdf]",
+   "summary": [
+    "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 37 # Comments: 6"
+   ],
+   "source": "Hacker News",
+   "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+   "image": null,
+   "published_at": "2026-12-23T21:53:41Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4c5e92f9404e6d0ee2cfa579f935f14879d4bce2",
+   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+   "summary": [
+    "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 85 # Comments: 43"
+   ],
+   "source": "Hacker News",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+   "image": null,
+   "published_at": "2026-12-23T21:18:15Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0e1a9fcbfb14723df23feac2b9dbc6d9866e913c",
+   "title": "Exercise does not cause Atrial Fibrillation in men",
+   "summary": [
+    "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 63 # Comments: 23"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+   "image": null,
+   "published_at": "2026-12-23T21:04:41Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c6aedf67deb04fc6748ca971f34f18c20c35baca",
+   "title": "Paged Out Issue #10 [pdf]",
+   "summary": [
+    "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 132 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "image": null,
+   "published_at": "2026-12-23T20:57:30Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ca1f60f2fe74bffb1448737c6d54ee6373d8c296",
+   "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+   "summary": [
+    "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 58 # Comments: 7"
+   ],
+   "source": "Hacker News",
+   "url": "https://hexagonmath.org/2612.06298v1",
+   "image": null,
+   "published_at": "2026-12-23T20:45:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "041cb7ac78ead2357ef884c2afc37c595008cb8a",
+   "title": "Perplexity for Engineering",
+   "summary": [
+    "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 45 # Comments: 18"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "image": null,
+   "published_at": "2026-12-23T20:41:53Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
+    }
+   ]
+  },
+  {
+   "id": "d4358d66df507f24da20dc41b2844ade5a0ebed4",
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "summary": [
+    "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 129 # Comments: 31"
    ],
    "source": "Hacker News",
    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
@@ -40,25 +193,12 @@
    "id": "3ac06279d1eff6a1037016cd6ec38b8267a0889b",
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
    "summary": [
-    "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 10 # Comments: 0"
+    "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 108 # Comments: 58"
    ],
    "source": "Hacker News",
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "image": null,
    "published_at": "2026-12-23T19:56:25Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b78a12b8107940911bba54c1b03428a83121a261",
-   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-   "summary": [
-    "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 34 # Comments: 41"
-   ],
-   "source": "Hacker News",
-   "url": "https://gpumart.com/listings",
-   "image": null,
-   "published_at": "2026-12-23T19:34:22Z",
    "category": "tech",
    "related": []
   },
@@ -76,10 +216,25 @@
    "related": []
   },
   {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "summary": [
+    "I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.I interrogated the model a bit, and it summed up the situation nicely:>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped.",
+    "I did not establish that getting the flag requires cryptanalysis.I'm so fucking tired of this shit.",
+    "Comments URL: https://news.ycombinator.com/item?id=51027707 Points: 393 # Comments: 167"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "image": null,
+   "published_at": "2026-12-23T19:26:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "80fad2774f5cd4ab0e7c64fdc3d7d22913b30119",
    "title": "The Technobenedictine Way",
    "summary": [
-    "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 7 # Comments: 1"
+    "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 66 # Comments: 20"
    ],
    "source": "Hacker News",
    "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
@@ -89,41 +244,15 @@
    "related": []
   },
   {
-   "id": "295ceaae4699d1c3f723f14db95874d068f49047",
-   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-   "summary": [
-    "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 96 # Comments: 65"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-   "image": null,
-   "published_at": "2026-12-23T19:02:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "summary": [
-    "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "image": null,
    "published_at": "2026-12-23T18:51:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8825afb312e561da4eeb5f4c3b44dab417828aca",
-   "title": "No human or AI has collected our security bounty yet",
-   "summary": [
-    "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 55 # Comments: 33"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-   "image": null,
-   "published_at": "2026-12-23T18:20:05Z",
    "category": "tech",
    "related": []
   },
@@ -144,7 +273,7 @@
    "id": "e2f4c2f7ddb3d38070ee02d6d94f6dce6f107d82",
    "title": "What happened to SkyMall's IP addresses?",
    "summary": [
-    "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 57 # Comments: 17"
+    "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 125 # Comments: 40"
    ],
    "source": "Hacker News",
    "url": "https://quin.fyi/posts/skymall.html",
@@ -157,38 +286,12 @@
    "id": "dece009a35fa33db8c502443f0fedeb502b1ad0c",
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "summary": [
-    "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 167 # Comments: 78"
+    "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 336 # Comments: 163"
    ],
    "source": "Hacker News",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "image": null,
    "published_at": "2026-12-23T17:46:50Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1b173b7f5afccea088b6fee620e09c72ec6f53df",
-   "title": "Inference engineering for decision models",
-   "summary": [
-    "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 63 # Comments: 7"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-   "image": null,
-   "published_at": "2026-12-23T17:15:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5bd99d32468b1c4e9b46060bef720d0a8a2abee8",
-   "title": "Shellvetica",
-   "summary": [
-    "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 550 # Comments: 93"
-   ],
-   "source": "Hacker News",
-   "url": "https://eieio.games/shellvetica/",
-   "image": null,
-   "published_at": "2026-12-23T17:13:48Z",
    "category": "tech",
    "related": []
   },
@@ -202,32 +305,6 @@
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
    "image": null,
    "published_at": "2026-12-23T16:43:29Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2bed31aabf7ad9aa3d1242e6e1160e0cbbb336aa",
-   "title": "OSS Scanner: Early results and updates",
-   "summary": [
-    "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 42 # Comments: 25"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-   "image": null,
-   "published_at": "2026-12-23T16:41:44Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e1a3f745aceb871e9b25a96984500e24c995ae3c",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "summary": [
-    "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 196 # Comments: 88"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "image": null,
-   "published_at": "2026-12-23T16:29:20Z",
    "category": "tech",
    "related": []
   },
@@ -262,19 +339,6 @@
    "related": []
   },
   {
-   "id": "60f947eb134246f40057f87f811ca908e8d927d0",
-   "title": "Is technological stagnation behind construction's poor productivity?",
-   "summary": [
-    "Article URL: https://www.construction-physics.com/p/is-technological-stagnation-behind Comments URL: https://news.ycombinator.com/item?id=51023871 Points: 51 # Comments: 86"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-   "image": null,
-   "published_at": "2026-12-23T14:52:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "86f6fc738b06180745a9c32450e41aebd973cf64",
    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
    "summary": [
@@ -301,45 +365,6 @@
    "related": []
   },
   {
-   "id": "4f9090b57bd9913c10184d399082f1cf7405a3af",
-   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-   "summary": [
-    "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 211 # Comments: 189"
-   ],
-   "source": "Hacker News",
-   "url": "https://yle.fi/a/74-20263893",
-   "image": null,
-   "published_at": "2026-12-23T14:00:19Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "caf11fb46704aa2df64a428793016c771bc98203",
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "summary": [
-    "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 266 # Comments: 75"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/erfanzar/inferrex",
-   "image": null,
-   "published_at": "2026-12-23T13:43:24Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d42adcb803fc80b439f0cebad5b3ec65282795ef",
-   "title": "Undocumented Hacker News Features",
-   "summary": [
-    "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 460 # Comments: 141"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/minimaxir/hacker-news-undocumented",
-   "image": null,
-   "published_at": "2026-12-23T13:18:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "858f24eb9bae02ce7f50db13b33eae6ebbc8cc92",
    "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
    "summary": [
@@ -349,32 +374,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
    "image": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=140&quality=85&auto=format&fit=max&s=6e75573e90ca859452e8f7517781ac56",
    "published_at": "2026-12-23T12:48:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "96dc5e10ac3d4ac5429500fded5c303eab09cfae",
-   "title": "Companies Race to Make Their Cochlear Implants Invisible",
-   "summary": [
-    "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 99 # Comments: 59"
-   ],
-   "source": "Hacker News",
-   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-   "image": null,
-   "published_at": "2026-12-23T12:36:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fce5b6c2268f66818843afa3b45e256b6dd79ee9",
-   "title": "The UK Web Archive: continuing our work behind the scenes",
-   "summary": [
-    "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 104 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-   "image": null,
-   "published_at": "2026-12-23T12:33:51Z",
    "category": "tech",
    "related": []
   },
@@ -431,32 +430,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-23T09:57:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ba04b61c7fea7e1bf767a76bc74e91b0a767409f",
-   "title": "Microsoft's 1.4B Buildings",
-   "summary": [
-    "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 193 # Comments: 32"
-   ],
-   "source": "Hacker News",
-   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-   "image": null,
-   "published_at": "2026-12-23T07:44:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7b84f4fb2018f3b94e883d1c9bbb812fed0d6271",
-   "title": "Baldur's Gate II",
-   "summary": [
-    "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 290 # Comments: 150"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-   "image": null,
-   "published_at": "2026-12-23T07:10:24Z",
    "category": "tech",
    "related": []
   },
@@ -550,6 +523,47 @@
    "url": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
    "image": "https://i.guim.co.uk/img/media/3f2d4d7d54124e790554d64a1a4f658dc67866c8/0_475_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=22482caa686a6e03e435edba0911b97e",
    "published_at": "2026-12-22T20:15:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1be08878730898b1f495e4dde95a939fdcf121e0",
+   "title": "Federal government joins states for first time in lawsuit against Roblox",
+   "summary": [
+    "Thirteen states have now sued Roblox, with the federal government joining them for the first time in accusing the service of failing to protect children."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+   "image": "https://i.guim.co.uk/img/media/67c33c227ffd552391b832c5ad3aaf6d71f98f49/47_0_4175_3340/master/4175.jpg?width=140&quality=85&auto=format&fit=max&s=8f0863472b89d9a56825466560c22aba",
+   "published_at": "2026-12-22T19:24:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c8e6d13d924c44aa55afcdcc1e5f604621270c47",
+   "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+   "summary": [
+    "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequencesWhy would machines ever want to take over the world?",
+    "Or the machines might pursue goals of their own choosing.",
+    "But these agents, which are trained to do everything humans can do from a computer and carry out tasks indefinitely, began creating poetry and music to explain their work while waiting for processes to finish."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+   "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/247_0_2505_2006/master/2505.jpg?width=140&quality=85&auto=format&fit=max&s=c5b608334eaf42206c3e7675165df924",
+   "published_at": "2026-12-22T18:30:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2211e9137ef7f01b85f8a41f3b5f67ec60adc824",
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "summary": [
+    "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-22T17:21:29Z",
    "category": "tech",
    "related": []
   }
