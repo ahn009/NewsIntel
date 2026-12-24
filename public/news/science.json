@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T01:21:24.861805Z",
- "story_count": 14,
+ "generated_at": "2026-12-24T08:42:00.086437Z",
+ "story_count": 12,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,32 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "44faf16f4f60bcc95a4045d16596ae3ae15baa28",
+   "title": "Beavers return to valley after 500-year absence",
+   "summary": [
+    "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-24T06:17:34Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "162fd12c8ec7eb87ef4f14d178dc8541c83a53d8",
+   "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+   "summary": [
+    "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-24T02:24:17Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "56a29d05764b78155fa9bc634d9cc9a9c2d22cec",
    "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
@@ -80,6 +106,19 @@
    "related": []
   },
   {
+   "id": "05bffbcfe3bf8cc5e2769d30d2b2a708d618b5d9",
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "summary": [
+    "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-23T10:18:51Z",
+   "category": "science",
+   "related": []
+  },
+  {
    "id": "92a5500f18246e34d28d4db096ff370848d3ab10",
    "title": "Final supermoon of 2026 to brighten UK skies tonight",
    "summary": [
@@ -129,12 +168,7 @@
    "image": null,
    "published_at": "2026-12-23T01:19:18Z",
    "category": "science",
-   "related": [
-    {
-     "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
+   "related": []
   },
   {
    "id": "e9ca696abfa03499503321266699537414dbd797",
@@ -146,75 +180,6 @@
    "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2026-12-23T00:10:34Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "99af495fec1e39662082f1df29e155b16a342a9a",
-   "title": "Severe storm to cause major holiday disruption in the US",
-   "summary": [
-    "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-22T19:30:55Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "fce454b5ac9cf0af41846633500637da79c0c008",
-   "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-   "summary": [
-    "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits.",
-    "Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-   "image": null,
-   "published_at": "2026-12-22T19:08:51Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "ff33cbc4fff1e8acc975ed2e7f633413d7ded5d1",
-   "title": "A bizarre contagious cancer is spreading from fish to fish",
-   "summary": [
-    "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites.",
-    "The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-   "image": null,
-   "published_at": "2026-12-22T18:40:30Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "5b236d599932682702ff538c29d6a221f6114fd5",
-   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-   "summary": [
-    "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice.",
-    "The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-   "image": null,
-   "published_at": "2026-12-22T15:37:12Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "518b52d197ee2da596960f1525d684b7ba9ae89d",
-   "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-   "summary": [
-    "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth.",
-    "It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-   "image": null,
-   "published_at": "2026-12-22T13:59:40Z",
    "category": "science",
    "related": []
   }

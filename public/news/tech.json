@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T01:21:24.860965Z",
- "story_count": 40,
+ "generated_at": "2026-12-24T08:42:00.085703Z",
+ "story_count": 38,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,15 +24,136 @@
  },
  "stories": [
   {
-   "id": "de4fc503b115e06d5966324b602ac83e03a45570",
-   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+   "id": "83de79c271563e54fdbaadebf0da27672599f2a5",
+   "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
    "summary": [
-    "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.com/item?id=51031390 Points: 5 # Comments: 0"
+    "Article URL: https://martinfowler.com/fragments/2026-12-21.html Comments URL: https://news.ycombinator.com/item?id=51034665 Points: 11 # Comments: 2"
    ],
    "source": "Hacker News",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "url": "https://martinfowler.com/fragments/2026-12-21.html",
    "image": null,
-   "published_at": "2026-12-24T00:49:37Z",
+   "published_at": "2026-12-24T07:52:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "348fb31432218c368a23433c66572d777589eadf",
+   "title": "The new programming languages are telling you what your job is now",
+   "summary": [
+    "Article URL: https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now Comments URL: https://news.ycombinator.com/item?id=51034663 Points: 10 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now",
+   "image": null,
+   "published_at": "2026-12-24T07:52:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7e1cef006368ca89b6eb54c6038f090748e7ac6c",
+   "title": "Derek Lowe: A Clinical Trial Nightmare",
+   "summary": [
+    "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 11 # Comments: 3"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+   "image": null,
+   "published_at": "2026-12-24T07:18:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "40459f32e6cdc157a3ef08d8a37aa4b6dd8c1259",
+   "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+   "summary": [
+    "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+   "image": null,
+   "published_at": "2026-12-24T07:01:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b9f025166d5c64a123693ebb7a5810255a63cae4",
+   "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+   "summary": [
+    "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collectionsWhen the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack.",
+    "But when it was looked into more closely, the university team knew something about it was different.The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site.",
+    "Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+   "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304",
+   "published_at": "2026-12-24T07:00:54Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "99e5b6940ba14bca405fa10e7d104086d55d8937",
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "summary": [
+    "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 205 # Comments: 51"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "image": null,
+   "published_at": "2026-12-24T06:01:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "debfb7c8ec34c88caab8b0857986b88e39111467",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "summary": [
+    "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.com/item?id=51033607 Points: 88 # Comments: 37"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "image": null,
+   "published_at": "2026-12-24T05:23:39Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
+   "title": "A sonnet for another machine",
+   "summary": [
+    "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 358 # Comments: 359"
+   ],
+   "source": "Hacker News",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "image": null,
+   "published_at": "2026-12-24T02:13:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "summary": [
+    "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation.",
+    "The instance is still being billed.The error is entirely on the Vultr side, we haven't changed anything.",
+    "We're now in the process of switching away."
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "image": null,
+   "published_at": "2026-12-24T01:38:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ef83dc53c96516fa7a57ea1880f3dbe20e8b8347",
+   "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+   "summary": [
+    "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 31 # Comments: 7"
+   ],
+   "source": "Hacker News",
+   "url": "https://nissestyrelsen.dk/en/index.html",
+   "image": null,
+   "published_at": "2026-12-24T00:50:46Z",
    "category": "tech",
    "related": []
   },
@@ -40,7 +161,7 @@
    "id": "73a1428e1633df41de188f978555c928f18934f5",
    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "summary": [
-    "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 95 # Comments: 44"
+    "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 436 # Comments: 225"
    ],
    "source": "Hacker News",
    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
@@ -58,25 +179,12 @@
    "id": "6c91f7592eaf5a1927816ccb541ea6ed14402030",
    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
    "summary": [
-    "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 55 # Comments: 20"
+    "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 309 # Comments: 107"
    ],
    "source": "Hacker News",
    "url": "https://devin.ai/blog/neon-vs-opus",
    "image": null,
    "published_at": "2026-12-23T23:51:07Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b8fb6712800ab2272ede2d52e4ae20ba25dc0ff1",
-   "title": "I Stand with ASML",
-   "summary": [
-    "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 49 # Comments: 20"
-   ],
-   "source": "Hacker News",
-   "url": "https://lithowar.com/stand-with-asml/",
-   "image": null,
-   "published_at": "2026-12-23T23:10:10Z",
    "category": "tech",
    "related": []
   },
@@ -94,23 +202,10 @@
    "related": []
   },
   {
-   "id": "89534d45464023553f1b240731e05ebb86190066",
-   "title": "Ironies of Automation [pdf]",
-   "summary": [
-    "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 37 # Comments: 6"
-   ],
-   "source": "Hacker News",
-   "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-   "image": null,
-   "published_at": "2026-12-23T21:53:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "4c5e92f9404e6d0ee2cfa579f935f14879d4bce2",
    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
    "summary": [
-    "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 85 # Comments: 43"
+    "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 200 # Comments: 107"
    ],
    "source": "Hacker News",
    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
@@ -121,9 +216,9 @@
   },
   {
    "id": "0e1a9fcbfb14723df23feac2b9dbc6d9866e913c",
-   "title": "Exercise does not cause Atrial Fibrillation in men",
+   "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
    "summary": [
-    "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 63 # Comments: 23"
+    "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 123 # Comments: 41"
    ],
    "source": "Hacker News",
    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
@@ -136,7 +231,7 @@
    "id": "c6aedf67deb04fc6748ca971f34f18c20c35baca",
    "title": "Paged Out Issue #10 [pdf]",
    "summary": [
-    "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 132 # Comments: 11"
+    "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 222 # Comments: 17"
    ],
    "source": "Hacker News",
    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
@@ -149,7 +244,7 @@
    "id": "ca1f60f2fe74bffb1448737c6d54ee6373d8c296",
    "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
    "summary": [
-    "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 58 # Comments: 7"
+    "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 109 # Comments: 18"
    ],
    "source": "Hacker News",
    "url": "https://hexagonmath.org/2612.06298v1",
@@ -159,28 +254,10 @@
    "related": []
   },
   {
-   "id": "041cb7ac78ead2357ef884c2afc37c595008cb8a",
-   "title": "Perplexity for Engineering",
-   "summary": [
-    "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 45 # Comments: 18"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-   "image": null,
-   "published_at": "2026-12-23T20:41:53Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
-    }
-   ]
-  },
-  {
    "id": "d4358d66df507f24da20dc41b2844ade5a0ebed4",
    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
    "summary": [
-    "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 129 # Comments: 31"
+    "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 170 # Comments: 43"
    ],
    "source": "Hacker News",
    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
@@ -193,7 +270,7 @@
    "id": "3ac06279d1eff6a1037016cd6ec38b8267a0889b",
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
    "summary": [
-    "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 108 # Comments: 58"
+    "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 161 # Comments: 78"
    ],
    "source": "Hacker News",
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
@@ -212,34 +289,6 @@
    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
    "image": null,
    "published_at": "2026-12-23T19:27:01Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "summary": [
-    "I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.I interrogated the model a bit, and it summed up the situation nicely:>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped.",
-    "I did not establish that getting the flag requires cryptanalysis.I'm so fucking tired of this shit.",
-    "Comments URL: https://news.ycombinator.com/item?id=51027707 Points: 393 # Comments: 167"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "image": null,
-   "published_at": "2026-12-23T19:26:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "80fad2774f5cd4ab0e7c64fdc3d7d22913b30119",
-   "title": "The Technobenedictine Way",
-   "summary": [
-    "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 66 # Comments: 20"
-   ],
-   "source": "Hacker News",
-   "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-   "image": null,
-   "published_at": "2026-12-23T19:21:30Z",
    "category": "tech",
    "related": []
   },
@@ -273,25 +322,12 @@
    "id": "e2f4c2f7ddb3d38070ee02d6d94f6dce6f107d82",
    "title": "What happened to SkyMall's IP addresses?",
    "summary": [
-    "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 125 # Comments: 40"
+    "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 166 # Comments: 51"
    ],
    "source": "Hacker News",
    "url": "https://quin.fyi/posts/skymall.html",
    "image": null,
    "published_at": "2026-12-23T17:58:39Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "dece009a35fa33db8c502443f0fedeb502b1ad0c",
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "summary": [
-    "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 336 # Comments: 163"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "image": null,
-   "published_at": "2026-12-23T17:46:50Z",
    "category": "tech",
    "related": []
   },
@@ -496,74 +532,6 @@
    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "image": null,
    "published_at": "2026-12-22T20:43:51Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "574296909e6171f3fae5babe082b557e5df76c89",
-   "title": "SpaceX recovered Starship and its booster together for the first time",
-   "summary": [
-    "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-   "image": null,
-   "published_at": "2026-12-22T20:30:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "135cea6b43f6038a0ba467fe5a19dd07b10555a8",
-   "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
-   "summary": [
-    "The albums are impossible to separate from the experience.Now that I’m a dad, making physical media available for my own kid to consume – or steal – feels like a rite of passage.",
-    "Anything to keep her away from screens for as long as possible, and to armor her adolescence with the protective shield of great music."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
-   "image": "https://i.guim.co.uk/img/media/3f2d4d7d54124e790554d64a1a4f658dc67866c8/0_475_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=22482caa686a6e03e435edba0911b97e",
-   "published_at": "2026-12-22T20:15:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1be08878730898b1f495e4dde95a939fdcf121e0",
-   "title": "Federal government joins states for first time in lawsuit against Roblox",
-   "summary": [
-    "Thirteen states have now sued Roblox, with the federal government joining them for the first time in accusing the service of failing to protect children."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
-   "image": "https://i.guim.co.uk/img/media/67c33c227ffd552391b832c5ad3aaf6d71f98f49/47_0_4175_3340/master/4175.jpg?width=140&quality=85&auto=format&fit=max&s=8f0863472b89d9a56825466560c22aba",
-   "published_at": "2026-12-22T19:24:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c8e6d13d924c44aa55afcdcc1e5f604621270c47",
-   "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-   "summary": [
-    "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequencesWhy would machines ever want to take over the world?",
-    "Or the machines might pursue goals of their own choosing.",
-    "But these agents, which are trained to do everything humans can do from a computer and carry out tasks indefinitely, began creating poetry and music to explain their work while waiting for processes to finish."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-   "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/247_0_2505_2006/master/2505.jpg?width=140&quality=85&auto=format&fit=max&s=c5b608334eaf42206c3e7675165df924",
-   "published_at": "2026-12-22T18:30:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "2211e9137ef7f01b85f8a41f3b5f67ec60adc824",
-   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "summary": [
-    "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-22T17:21:29Z",
    "category": "tech",
    "related": []
   }
