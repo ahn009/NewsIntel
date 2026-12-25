@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T10:15:51.044820Z",
- "story_count": 32,
+ "generated_at": "2026-12-25T17:38:37.733469Z",
+ "story_count": 34,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,6 +24,238 @@
  },
  "stories": [
   {
+   "id": "f57779c6b1aa02281dbfefb1f7d4b0b5577348c1",
+   "title": "I think I suffer from what I'd call AGI nihilism",
+   "summary": [
+    "Article URL: https://twitter.com/nicbstme/status/2135928039590805633 Comments URL: https://news.ycombinator.com/item?id=51051239 Points: 18 # Comments: 6"
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+   "image": null,
+   "published_at": "2026-12-25T16:47:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7",
+   "title": "Inference Cooperative is AI under users' control",
+   "summary": [
+    "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 56 # Comments: 8"
+   ],
+   "source": "Hacker News",
+   "url": "https://docs.inference.coop/",
+   "image": null,
+   "published_at": "2026-12-25T15:49:54Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2f7888b38015f388ba85280c93628bd45a754f6b",
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "summary": [
+    "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 52 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "image": null,
+   "published_at": "2026-12-25T14:59:14Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://grugbrain.dev/"
+    }
+   ]
+  },
+  {
+   "id": "c61199643eed1223f5567260c79870d54e5095c3",
+   "title": "Found a backdoor on my NixOS laptop",
+   "summary": [
+    "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 252 # Comments: 129"
+   ],
+   "source": "Hacker News",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "image": null,
+   "published_at": "2026-12-25T14:59:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "abd38badb6142f568f10ed949fb31e3821eb20da",
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "summary": [
+    "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 152 # Comments: 22"
+   ],
+   "source": "Hacker News",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "image": null,
+   "published_at": "2026-12-25T14:24:43Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "62eea42033cc6eb2073a5216692f1e6dc8cc6070",
+   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "summary": [
+    "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 30 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "image": null,
+   "published_at": "2026-12-25T14:05:26Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3edf8d050480ea2891ceceb302996a83b0ad914c",
+   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+   "summary": [
+    "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.Inspired from Blood Native, built by Claude Code.",
+    "Not sure if it is worth it to push further in the current AI agent age.",
+    "Probably a long way from SwiftUI feature parity."
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/cl3m/swift-native",
+   "image": null,
+   "published_at": "2026-12-25T14:02:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "db8881b34fa576978a1ed29d5d686a8e0406ddf5",
+   "title": "Cohere and AlephAlpha Merged",
+   "summary": [
+    "Article URL: https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination Comments URL: https://news.ycombinator.com/item?id=51049674 Points: 13 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+   "image": null,
+   "published_at": "2026-12-25T14:02:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "bddc6cda0d32e109817fdf94369543ff5766e299",
+   "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+   "summary": [
+    "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 36 # Comments: 3"
+   ],
+   "source": "Hacker News",
+   "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+   "image": null,
+   "published_at": "2026-12-25T14:00:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "10b88bd0c758b655352ee4d7d2f82bcd908abe37",
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "summary": [
+    "Article URL: https://hol.org/blog/france-antai-amendes-fine-payment-suspended Comments URL: https://news.ycombinator.com/item?id=51048999 Points: 74 # Comments: 17"
+   ],
+   "source": "Hacker News",
+   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "image": null,
+   "published_at": "2026-12-25T12:52:34Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+   "summary": [
+    "I have several hobby projects dating back few years ago in 2012.",
+    "I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted.Support is of course useless and unreachable.",
+    "Comments URL: https://news.ycombinator.com/item?id=51048950 Points: 94 # Comments: 34"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51048950",
+   "image": null,
+   "published_at": "2026-12-25T12:47:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "744ea34796e7d9d51ee4958a0265fcf4631a8d11",
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "summary": [
+    "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 569 # Comments: 218"
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "image": null,
+   "published_at": "2026-12-25T12:45:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0fe1e85b37038ea8320f1e049e0e4143e64c9fc8",
+   "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+   "summary": [
+    "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 56 # Comments: 17"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+   "image": null,
+   "published_at": "2026-12-25T12:36:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "efaadb6b492b99e7f7cb587ce7be7a1965a1b8d3",
+   "title": "How Perplexity made sessions faster",
+   "summary": [
+    "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 32 # Comments: 16"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+   "image": null,
+   "published_at": "2026-12-25T12:30:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7eae0a5f76de7419a001208bf79734b105e84f3d",
+   "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+   "summary": [
+    "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treatIn a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio.Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone that uses Ultra Violet (UV) light to destroy algal blooms, widespread slicks which kill aquatic life and present a significant danger to people and pets."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+   "image": "https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=140&quality=85&auto=format&fit=max&s=6e2b370b25bdb4ce967cecd43aba3c5b",
+   "published_at": "2026-12-25T12:00:53Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1b489e07c50c8277a02cd62a41cb334108d09bdd",
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "summary": [
+    "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 160 # Comments: 84"
+   ],
+   "source": "Hacker News",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "image": null,
+   "published_at": "2026-12-25T11:12:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7af4faf54ad90be4b1d355c93b4f0a96087f3e82",
+   "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+   "summary": [
+    "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapseIt’s been strange writing this year’s Diamond Family Review of the Year.",
+    "For much of 2026 I have felt like we’re teetering on the edge of a gaming abyss, with AI poised to ruin everything that EA, shouty YouTubers and microtransactions hadn’t ruined already.",
+    "Perhaps games will become like food, where some people buy free-range chicken and others a watery processed breast that’s been pissed and shit on, and kept in a tiny cage."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+   "image": "https://i.guim.co.uk/img/media/370452b882924d87ef8b8488724f3678f23726d5/0_43_1752_1402/master/1752.jpg?width=140&quality=85&auto=format&fit=max&s=064881ea20014abb1430b9dfdb156e82",
+   "published_at": "2026-12-25T10:00:49Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "8fcd3846b6ab0be465b783248c1a04f82cd6a675",
    "title": "CollectWise (YC F24) Is Hiring",
    "summary": [
@@ -37,41 +269,28 @@
    "related": []
   },
   {
-   "id": "57d7b2fa05f73d66cb9bd4e123b94cc072bae3e0",
-   "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+   "id": "f3f703be8340c859369ad1cb624af2ade07416d5",
+   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
    "summary": [
-    "Article URL: https://regolith-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=51046821 Points: 36 # Comments: 9"
+    "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shopsIf you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable."
    ],
-   "source": "Hacker News",
-   "url": "https://regolith-desktop.com/",
-   "image": null,
-   "published_at": "2026-12-25T06:44:12Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+   "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960",
+   "published_at": "2026-12-25T06:00:45Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "33c96ed3a0187bfab563c15a1b382ffae3acd33f",
-   "title": "Evenlab, a new color space",
+   "id": "0581f5f534d5e19b2f67f0b6c8bf7792066a6e23",
+   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
    "summary": [
-    "Article URL: https://meetevenlab.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51046539 Points: 51 # Comments: 10"
+    "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’DonnellWhitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said.Gus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”."
    ],
-   "source": "Hacker News",
-   "url": "https://meetevenlab.vercel.app/",
-   "image": null,
-   "published_at": "2026-12-25T05:54:30Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "30ad5ba73d850a0da46a58d895b564b1a99e4583",
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "summary": [
-    "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 588 # Comments: 187"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "image": null,
-   "published_at": "2026-12-25T05:34:38Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+   "image": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=140&quality=85&auto=format&fit=max&s=c0f5dd22efc3a3316f66e2b0af4e46e0",
+   "published_at": "2026-12-25T05:00:45Z",
    "category": "tech",
    "related": []
   },
@@ -91,76 +310,6 @@
    "related": []
   },
   {
-   "id": "fbfc715a010ac0801a6ee04ad5102c0de2c42629",
-   "title": "Windows 3.1 source code from OS/2 leaked",
-   "summary": [
-    "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 75 # Comments: 13"
-   ],
-   "source": "Hacker News",
-   "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-   "image": null,
-   "published_at": "2026-12-25T04:43:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "50e3a4876cc6e15f5d887475e4645ca6490e888f",
-   "title": "Anacron was backdoored, what now",
-   "summary": [
-    "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 66 # Comments: 40"
-   ],
-   "source": "Hacker News",
-   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-   "image": null,
-   "published_at": "2026-12-25T03:05:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "be3e9ff74ff179ad1ae46d45cdd26a3044c15ccc",
-   "title": "What's New in Ruby 4.1",
-   "summary": [
-    "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 161 # Comments: 61"
-   ],
-   "source": "Hacker News",
-   "url": "https://nithinbekal.com/posts/ruby-4-1/",
-   "image": null,
-   "published_at": "2026-12-25T02:58:54Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://arjunbajaj.com/roc-is-sans-io/"
-    }
-   ]
-  },
-  {
-   "id": "44ab773b7a441b325ebae837e3fe17a42261dedc",
-   "title": "Zerotier Data Security Incident",
-   "summary": [
-    "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 111 # Comments: 49"
-   ],
-   "source": "Hacker News",
-   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-   "image": null,
-   "published_at": "2026-12-25T02:49:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e7c44688cab2a535adc76bca505315f8c1e42c49",
-   "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-   "summary": [
-    "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 82 # Comments: 18"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-   "image": null,
-   "published_at": "2026-12-25T01:04:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "95c68ee5701809132329ce9f8c6303a56ba57a44",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "summary": [
@@ -170,58 +319,6 @@
    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
    "image": null,
    "published_at": "2026-12-24T22:32:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a2c3e55d182c5d4ba7687ffacbdee95916862add",
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "summary": [
-    "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 308 # Comments: 85"
-   ],
-   "source": "Hacker News",
-   "url": "https://calif.io/research/airdrop",
-   "image": null,
-   "published_at": "2026-12-24T21:42:31Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ed71a8a4f38babb61d14f5df720627b2f0ea1c38",
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "summary": [
-    "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 544 # Comments: 171"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "image": null,
-   "published_at": "2026-12-24T19:48:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d7e0467025cc9beea3c83b49f5632a291757b969",
-   "title": "An Ode to Header Files (2025)",
-   "summary": [
-    "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 125 # Comments: 96"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-   "image": null,
-   "published_at": "2026-12-24T18:33:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f723a10a3f87aeb4f48212feb0e40ab68e751c9a",
-   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "summary": [
-    "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 259 # Comments: 124"
-   ],
-   "source": "Hacker News",
-   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-   "image": null,
-   "published_at": "2026-12-24T17:05:01Z",
    "category": "tech",
    "related": []
   },
@@ -252,32 +349,6 @@
    "related": []
   },
   {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Tell HN: Merry Christmas",
-   "summary": [
-    "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51039205",
-   "image": null,
-   "published_at": "2026-12-24T15:58:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c239d2e73714f2e54162bf25dd2ee00dae70586f",
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "summary": [
-    "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 499 # Comments: 230"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "image": null,
-   "published_at": "2026-12-24T15:42:51Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "6bab177159c0d3c2262141e0aafada2db390331a",
    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
    "summary": [
@@ -300,6 +371,33 @@
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
    "image": null,
    "published_at": "2026-12-24T15:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4d3e17ecbcd2b4482ded41326755c94de63e8717",
+   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "summary": [
+    "Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year.",
+    "Meta also makes smart glasses in partnership with Oakley."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+   "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
+   "published_at": "2026-12-24T14:01:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6a03546e1beae0b070dba40ebf6015c3ae59765f",
+   "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+   "summary": [
+    "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satireGet our breaking news email, free app or daily news podcastA Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia.The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+   "image": "https://i.guim.co.uk/img/media/91e0d5a58d91ecb4107fe659c20412c807aa2d05/194_0_670_536/master/670.jpg?width=140&quality=85&auto=format&fit=max&s=b2bda6c13a2920abe3c07be12a68da08",
+   "published_at": "2026-12-24T14:00:27Z",
    "category": "tech",
    "related": []
   },
@@ -344,59 +442,6 @@
    "related": []
   },
   {
-   "id": "d259095bd86aa2f9fe69eff4edf61f382f5af5a7",
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "summary": [
-    "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1210 # Comments: 724"
-   ],
-   "source": "Hacker News",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "image": null,
-   "published_at": "2026-12-24T11:33:09Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1701629c505bc71f822ef102ee87c6c6b6385ecf",
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "summary": [
-    "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
-    "Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 847 # Comments: 1083"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "image": null,
-   "published_at": "2026-12-24T11:23:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8097098cc0a49436bba48cc69fdc43673a3d18d7",
-   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-   "summary": [
-    "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 269 # Comments: 96"
-   ],
-   "source": "Hacker News",
-   "url": "https://mackgrenfell.com/berlin-wall",
-   "image": null,
-   "published_at": "2026-12-24T11:07:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1eb7512eccc7afe76bede69c01b96ae3ff8574bc",
-   "title": "I built a live commentator for my kids' table hockey game",
-   "summary": [
-    "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 161 # Comments: 26"
-   ],
-   "source": "Hacker News",
-   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-   "image": null,
-   "published_at": "2026-12-24T10:33:33Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "8a3b702287f081e34bb17143b2a29932a4dc5fc9",
    "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
    "summary": [
@@ -435,19 +480,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
    "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304",
    "published_at": "2026-12-24T07:00:54Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fa035a94507ef2b4014b226d899c5fefb4fc0706",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "summary": [
-    "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "image": null,
-   "published_at": "2026-12-23T22:19:38Z",
    "category": "tech",
    "related": []
   }
