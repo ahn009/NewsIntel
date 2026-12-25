@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T17:38:37.733469Z",
- "story_count": 34,
+ "generated_at": "2026-12-25T22:45:04.484598Z",
+ "story_count": 33,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,193 +24,240 @@
  },
  "stories": [
   {
-   "id": "f57779c6b1aa02281dbfefb1f7d4b0b5577348c1",
-   "title": "I think I suffer from what I'd call AGI nihilism",
+   "id": "b9f41ff57616bcc1f3d86f43cab9c0e3b9c1ee2b",
+   "title": "Show HN: Zr – Ruby compiler written in Ruby",
    "summary": [
-    "Article URL: https://twitter.com/nicbstme/status/2135928039590805633 Comments URL: https://news.ycombinator.com/item?id=51051239 Points: 18 # Comments: 6"
+    "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code.",
+    "You can create Mach-O binaries directly from Ruby without any C compiler necessary.",
+    "Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes."
    ],
    "source": "Hacker News",
-   "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+   "url": "https://github.com/ryanseys/zr",
    "image": null,
-   "published_at": "2026-12-25T16:47:52Z",
+   "published_at": "2026-12-25T21:17:37Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7",
-   "title": "Inference Cooperative is AI under users' control",
+   "id": "46206e0e4b495928ace5364a131fcfc06f9f6f77",
+   "title": "/visualize (open-source skill to visualize anything)",
    "summary": [
-    "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 56 # Comments: 8"
+    "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 51 # Comments: 9"
    ],
    "source": "Hacker News",
-   "url": "https://docs.inference.coop/",
+   "url": "https://aaryan1524.github.io/Visualize/",
    "image": null,
-   "published_at": "2026-12-25T15:49:54Z",
+   "published_at": "2026-12-25T21:11:10Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "2f7888b38015f388ba85280c93628bd45a754f6b",
-   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "id": "fa5f6478473b31459e6ac35038b2329c89122b2a",
+   "title": "Recreation of the EIM-1 wedding alignment incident",
    "summary": [
-    "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 52 # Comments: 9"
+    "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 16 # Comments: 14"
    ],
    "source": "Hacker News",
-   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "url": "https://heartofthelake.art/",
    "image": null,
-   "published_at": "2026-12-25T14:59:14Z",
+   "published_at": "2026-12-25T20:44:57Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e06f5204c3ed91bb3cb55b414e8f6e84f3974f61",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "summary": [
+    "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 59 # Comments: 14"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/daedlock/hyperbox",
+   "image": null,
+   "published_at": "2026-12-25T20:26:59Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f620fcba7fd7723ae5864225c79303cefe75ee74",
+   "title": "I Built a Ruby Compiler",
+   "summary": [
+    "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 61 # Comments: 43"
+   ],
+   "source": "Hacker News",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "image": null,
+   "published_at": "2026-12-25T20:05:39Z",
    "category": "tech",
    "related": [
     {
      "source": "Hacker News",
-     "url": "https://grugbrain.dev/"
+     "url": "https://freenet.org/about/news/freenet-1-0/"
     }
    ]
   },
   {
-   "id": "c61199643eed1223f5567260c79870d54e5095c3",
-   "title": "Found a backdoor on my NixOS laptop",
+   "id": "2b362ec4f7110b649c3d0751167739ee9034f44c",
+   "title": "Hy4.1 Flash",
    "summary": [
-    "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 252 # Comments: 129"
+    "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 80 # Comments: 9"
    ],
    "source": "Hacker News",
-   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
    "image": null,
-   "published_at": "2026-12-25T14:59:10Z",
+   "published_at": "2026-12-25T19:50:33Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://typesafe.ai/blog/jev-1-16"
+    }
+   ]
+  },
+  {
+   "id": "6845b266dfa0826f12b55df07948aff5a07b9bba",
+   "title": "Why does England have green belts?",
+   "summary": [
+    "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 24 # Comments: 8"
+   ],
+   "source": "Hacker News",
+   "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+   "image": null,
+   "published_at": "2026-12-25T18:49:05Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "abd38badb6142f568f10ed949fb31e3821eb20da",
-   "title": "Coinbase Hack – $80M+ Stolen",
+   "id": "8449cb591dc15e8bc22f9f0437e6bac55ed92a06",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
    "summary": [
-    "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 152 # Comments: 22"
+    "https://www.space.com/space-exploration/international-space-...",
+    "Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 66 # Comments: 0"
    ],
    "source": "Hacker News",
-   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
    "image": null,
-   "published_at": "2026-12-25T14:24:43Z",
+   "published_at": "2026-12-25T18:32:19Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "62eea42033cc6eb2073a5216692f1e6dc8cc6070",
-   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "id": "9d43953e1118980381b00e898d3a22ff0c71bdf5",
+   "title": "Challenging projects every programmer should try (2019)",
    "summary": [
-    "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 30 # Comments: 2"
+    "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 95 # Comments: 39"
    ],
    "source": "Hacker News",
-   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
    "image": null,
-   "published_at": "2026-12-25T14:05:26Z",
+   "published_at": "2026-12-25T18:26:27Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "3edf8d050480ea2891ceceb302996a83b0ad914c",
-   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+   "id": "e1e925027ed89a990d54ea5d8adfa9f6da407896",
+   "title": "What makes a quantum programming language?",
    "summary": [
-    "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.Inspired from Blood Native, built by Claude Code.",
-    "Not sure if it is worth it to push further in the current AI agent age.",
-    "Probably a long way from SwiftUI feature parity."
+    "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 32 # Comments: 6"
    ],
    "source": "Hacker News",
-   "url": "https://github.com/cl3m/swift-native",
+   "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
    "image": null,
-   "published_at": "2026-12-25T14:02:29Z",
+   "published_at": "2026-12-25T17:59:16Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "db8881b34fa576978a1ed29d5d686a8e0406ddf5",
-   "title": "Cohere and AlephAlpha Merged",
+   "id": "679d2d2898ab02765f3d5ff886fda31465875b54",
+   "title": "World's largest telescope dome perform its first half-turn",
    "summary": [
-    "Article URL: https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination Comments URL: https://news.ycombinator.com/item?id=51049674 Points: 13 # Comments: 0"
+    "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 34 # Comments: 2"
    ],
    "source": "Hacker News",
-   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
    "image": null,
-   "published_at": "2026-12-25T14:02:10Z",
+   "published_at": "2026-12-25T17:57:49Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "bddc6cda0d32e109817fdf94369543ff5766e299",
-   "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+   "id": "43919d176085cc62eadeb75d2356677f06be2cdb",
+   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
    "summary": [
-    "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 36 # Comments: 3"
+    "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 51 # Comments: 6"
    ],
    "source": "Hacker News",
-   "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+   "url": "https://github.com/italianconcerto/roguelm",
    "image": null,
-   "published_at": "2026-12-25T14:00:12Z",
+   "published_at": "2026-12-25T17:48:18Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "10b88bd0c758b655352ee4d7d2f82bcd908abe37",
-   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
+   "title": "Leonard Bernstein – What is a Melody? [video]",
    "summary": [
-    "Article URL: https://hol.org/blog/france-antai-amendes-fine-payment-suspended Comments URL: https://news.ycombinator.com/item?id=51048999 Points: 74 # Comments: 17"
+    "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 23 # Comments: 4"
    ],
    "source": "Hacker News",
-   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
    "image": null,
-   "published_at": "2026-12-25T12:52:34Z",
+   "published_at": "2026-12-25T17:44:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9148e31342dd00b5755c79b249663887f068102b",
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "summary": [
+    "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 30 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "image": null,
+   "published_at": "2026-12-25T17:35:19Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b4d02b51c327675652204ff563a225a398b51166",
+   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+   "summary": [
+    "At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader.",
+    "I've made this available now as Rejigged.",
+    "There a some free designs available there, feedback welcome."
+   ],
+   "source": "Hacker News",
+   "url": "https://rejigged.app/",
+   "image": null,
+   "published_at": "2026-12-25T16:49:28Z",
    "category": "tech",
    "related": []
   },
   {
    "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+   "title": "Ask HN: Christmas HN Edition?",
    "summary": [
-    "I have several hobby projects dating back few years ago in 2012.",
-    "I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted.Support is of course useless and unreachable.",
-    "Comments URL: https://news.ycombinator.com/item?id=51048950 Points: 94 # Comments: 34"
+    "I noticed the numbers on HN are alternating red and green, is it just me?",
+    "Wishing all much joy and love today, may you also appreciate life for the little things.",
+    "Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 127 # Comments: 50"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51048950",
+   "url": "https://news.ycombinator.com/item?id=51050983",
    "image": null,
-   "published_at": "2026-12-25T12:47:03Z",
+   "published_at": "2026-12-25T16:21:43Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "744ea34796e7d9d51ee4958a0265fcf4631a8d11",
-   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "id": "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7",
+   "title": "Inference Cooperative",
    "summary": [
-    "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 569 # Comments: 218"
+    "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 243 # Comments: 92"
    ],
    "source": "Hacker News",
-   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "url": "https://docs.inference.coop/",
    "image": null,
-   "published_at": "2026-12-25T12:45:18Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0fe1e85b37038ea8320f1e049e0e4143e64c9fc8",
-   "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-   "summary": [
-    "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 56 # Comments: 17"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-   "image": null,
-   "published_at": "2026-12-25T12:36:02Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "efaadb6b492b99e7f7cb587ce7be7a1965a1b8d3",
-   "title": "How Perplexity made sessions faster",
-   "summary": [
-    "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 32 # Comments: 16"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-   "image": null,
-   "published_at": "2026-12-25T12:30:48Z",
+   "published_at": "2026-12-25T15:49:54Z",
    "category": "tech",
    "related": []
   },
@@ -228,19 +275,6 @@
    "related": []
   },
   {
-   "id": "1b489e07c50c8277a02cd62a41cb334108d09bdd",
-   "title": "KFC Japan breach exposes up to 17.45M app accounts",
-   "summary": [
-    "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 160 # Comments: 84"
-   ],
-   "source": "Hacker News",
-   "url": "https://japan.kfc.co.jp/news_release/8208",
-   "image": null,
-   "published_at": "2026-12-25T11:12:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "7af4faf54ad90be4b1d355c93b4f0a96087f3e82",
    "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
    "summary": [
@@ -252,19 +286,6 @@
    "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
    "image": "https://i.guim.co.uk/img/media/370452b882924d87ef8b8488724f3678f23726d5/0_43_1752_1402/master/1752.jpg?width=140&quality=85&auto=format&fit=max&s=064881ea20014abb1430b9dfdb156e82",
    "published_at": "2026-12-25T10:00:49Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8fcd3846b6ab0be465b783248c1a04f82cd6a675",
-   "title": "CollectWise (YC F24) Is Hiring",
-   "summary": [
-    "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure Comments URL: https://news.ycombinator.com/item?id=51046929 Points: 0 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-   "image": null,
-   "published_at": "2026-12-25T07:01:20Z",
    "category": "tech",
    "related": []
   },
@@ -306,6 +327,19 @@
    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
    "image": "https://i.guim.co.uk/img/media/55640d5a004d1eb1fc088e4e805250b93ab41b5c/658_0_6670_5336/master/6670.jpg?width=140&quality=85&auto=format&fit=max&s=e1636828c4400f89491cfb9bd9d9b9da",
    "published_at": "2026-12-25T05:00:44Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a6231a97974caba9a7d194e113e62f953266d4eb",
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "summary": [
+    "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeksDonald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2747d00c45c31ded8bbf476b5eb53",
+   "published_at": "2026-12-25T00:33:24Z",
    "category": "tech",
    "related": []
   },
@@ -438,48 +472,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
    "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
    "published_at": "2026-12-24T12:00:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8a3b702287f081e34bb17143b2a29932a4dc5fc9",
-   "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
-   "summary": [
-    "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test• The best heated clothes airersAside from hugging a fluffy hot-water bottle, sipping the Christmas whisky and ramping up the thermostat, an electric blanket or heated throw is the best way to ward off the winter chill.When you consider that more than half of a typical household’s energy bills go on heating and hot water, using electric blankets and heated throws to help reduce household energy consumption seems like a good idea."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
-   "image": "https://i.guim.co.uk/img/media/e585d63eef25383ab9c379e83dcbdbeee5ec5d04/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6868a551ae5d6358f7175abbac689951",
-   "published_at": "2026-12-24T10:00:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5f10711323791b59d5f35d9f80a8249b571afe38",
-   "title": "40 video games you may have missed in 2026",
-   "summary": [
-    "In the year of that big release, plenty of fantastic video games flew under the radar.",
-    "Our games critics pick this year’s hidden gems• More on the best culture of 2026PC Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
-   "image": "https://i.guim.co.uk/img/media/ea9e709fd79b49f0886aff0cc29aaef030dc4e90/613_0_2697_2160/master/2697.jpg?width=140&quality=85&auto=format&fit=max&s=5d6bfc41707cda333e030fe6c5d792fa",
-   "published_at": "2026-12-24T10:00:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b9f025166d5c64a123693ebb7a5810255a63cae4",
-   "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-   "summary": [
-    "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collectionsWhen the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack.",
-    "But when it was looked into more closely, the university team knew something about it was different.The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site.",
-    "Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-   "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304",
-   "published_at": "2026-12-24T07:00:54Z",
    "category": "tech",
    "related": []
   }
