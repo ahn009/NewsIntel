@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:45:04.484598Z",
+ "generated_at": "2026-12-26T02:54:03.046877Z",
  "story_count": 33,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,43 +24,137 @@
  },
  "stories": [
   {
-   "id": "b9f41ff57616bcc1f3d86f43cab9c0e3b9c1ee2b",
-   "title": "Show HN: Zr – Ruby compiler written in Ruby",
+   "id": "fd1532bd72bed68c749a300ab3d78eeafe66aaf3",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
    "summary": [
-    "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code.",
-    "You can create Mach-O binaries directly from Ruby without any C compiler necessary.",
-    "Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes."
+    "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=51056347 Points: 23 # Comments: 22"
    ],
    "source": "Hacker News",
-   "url": "https://github.com/ryanseys/zr",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
    "image": null,
-   "published_at": "2026-12-25T21:17:37Z",
+   "published_at": "2026-12-26T01:55:21Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "46206e0e4b495928ace5364a131fcfc06f9f6f77",
-   "title": "/visualize (open-source skill to visualize anything)",
+   "id": "a167c4554fe62d4788fd0c24fe677f84020cb808",
+   "title": "Thin NbP wires outperform copper in computer chips – ASM International",
    "summary": [
-    "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 51 # Comments: 9"
+    "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 8 # Comments: 1"
    ],
    "source": "Hacker News",
-   "url": "https://aaryan1524.github.io/Visualize/",
+   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
    "image": null,
-   "published_at": "2026-12-25T21:11:10Z",
+   "published_at": "2026-12-26T00:39:14Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "fa5f6478473b31459e6ac35038b2329c89122b2a",
-   "title": "Recreation of the EIM-1 wedding alignment incident",
+   "id": "99d53d2722ea456b520d5207037b7bac736078d1",
+   "title": "Dolphin Progress Release 2612",
    "summary": [
-    "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 16 # Comments: 14"
+    "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 48 # Comments: 9"
    ],
    "source": "Hacker News",
-   "url": "https://heartofthelake.art/",
+   "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
    "image": null,
-   "published_at": "2026-12-25T20:44:57Z",
+   "published_at": "2026-12-26T00:37:41Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://freenet.org/about/news/freenet-1-0/"
+    }
+   ]
+  },
+  {
+   "id": "16fc53a67e13b8a21f787d023c143d5893dc3a3e",
+   "title": "Bash is the only tool a coding agent needs",
+   "summary": [
+    "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 69 # Comments: 56"
+   ],
+   "source": "Hacker News",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "image": null,
+   "published_at": "2026-12-26T00:25:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "324d29ff2f86e8c31dae7174aa79e33a1484bff7",
+   "title": "Hardening Neural Networks for Space",
+   "summary": [
+    "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 16 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "image": null,
+   "published_at": "2026-12-26T00:19:57Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c19c8191276f9658ff9e177a5e2a693dd2bdf456",
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "summary": [
+    "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-26T00:15:05Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9511fc155b2f2668ffb538f2c8abf64895918953",
+   "title": "A look back at the European unicorns of 2026",
+   "summary": [
+    "57 new unicorns were born out of Europe in 2026 — more than one a week."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "image": null,
+   "published_at": "2026-12-25T23:45:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c29ce0efef089af14631f4c1a8df753e073b7033",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "summary": [
+    "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "image": null,
+   "published_at": "2026-12-25T23:25:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "43bbe3d2f1243da842879dcaf8414f6dad60dd55",
+   "title": "Evil Attractor States in LLMs",
+   "summary": [
+    "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 85 # Comments: 46"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "image": null,
+   "published_at": "2026-12-25T23:17:07Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1f76b7fe38f63886001e75598fe0432de2395c93",
+   "title": "150 Years of the Telephone",
+   "summary": [
+    "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 54 # Comments: 13"
+   ],
+   "source": "Hacker News",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "image": null,
+   "published_at": "2026-12-25T22:34:07Z",
    "category": "tech",
    "related": []
   },
@@ -68,7 +162,7 @@
    "id": "e06f5204c3ed91bb3cb55b414e8f6e84f3974f61",
    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
    "summary": [
-    "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 59 # Comments: 14"
+    "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 125 # Comments: 64"
    ],
    "source": "Hacker News",
    "url": "https://github.com/daedlock/hyperbox",
@@ -81,48 +175,53 @@
    "id": "f620fcba7fd7723ae5864225c79303cefe75ee74",
    "title": "I Built a Ruby Compiler",
    "summary": [
-    "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 61 # Comments: 43"
+    "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 107 # Comments: 60"
    ],
    "source": "Hacker News",
    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
    "image": null,
    "published_at": "2026-12-25T20:05:39Z",
    "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://freenet.org/about/news/freenet-1-0/"
-    }
-   ]
+   "related": []
+  },
+  {
+   "id": "ed76c0b96ecda009dabbb0e4e23ea9c8370068f6",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "summary": [
+    "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 237 # Comments: 135"
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "image": null,
+   "published_at": "2026-12-25T19:58:31Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "summary": [
+    "Other book threads lean heavily, almost exclusively, towards non-fiction.",
+    "However I'm interested in fiction novels hackers are reading.",
+    "What have you read this year?As for myself, I've finally read A Tale of Two Cities, by Charles Dickens.The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow."
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "image": null,
+   "published_at": "2026-12-25T19:53:20Z",
+   "category": "tech",
+   "related": []
   },
   {
    "id": "2b362ec4f7110b649c3d0751167739ee9034f44c",
    "title": "Hy4.1 Flash",
    "summary": [
-    "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 80 # Comments: 9"
+    "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 122 # Comments: 23"
    ],
    "source": "Hacker News",
    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
    "image": null,
    "published_at": "2026-12-25T19:50:33Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://typesafe.ai/blog/jev-1-16"
-    }
-   ]
-  },
-  {
-   "id": "6845b266dfa0826f12b55df07948aff5a07b9bba",
-   "title": "Why does England have green belts?",
-   "summary": [
-    "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 24 # Comments: 8"
-   ],
-   "source": "Hacker News",
-   "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-   "image": null,
-   "published_at": "2026-12-25T18:49:05Z",
    "category": "tech",
    "related": []
   },
@@ -131,7 +230,7 @@
    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
    "summary": [
     "https://www.space.com/space-exploration/international-space-...",
-    "Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 66 # Comments: 0"
+    "Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 128 # Comments: 7"
    ],
    "source": "Hacker News",
    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
@@ -144,7 +243,7 @@
    "id": "9d43953e1118980381b00e898d3a22ff0c71bdf5",
    "title": "Challenging projects every programmer should try (2019)",
    "summary": [
-    "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 95 # Comments: 39"
+    "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 135 # Comments: 72"
    ],
    "source": "Hacker News",
    "url": "https://austinhenley.com/blog/challengingprojects.html",
@@ -154,23 +253,10 @@
    "related": []
   },
   {
-   "id": "e1e925027ed89a990d54ea5d8adfa9f6da407896",
-   "title": "What makes a quantum programming language?",
-   "summary": [
-    "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 32 # Comments: 6"
-   ],
-   "source": "Hacker News",
-   "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-   "image": null,
-   "published_at": "2026-12-25T17:59:16Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "679d2d2898ab02765f3d5ff886fda31465875b54",
    "title": "World's largest telescope dome perform its first half-turn",
    "summary": [
-    "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 34 # Comments: 2"
+    "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 86 # Comments: 30"
    ],
    "source": "Hacker News",
    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
@@ -183,7 +269,7 @@
    "id": "43919d176085cc62eadeb75d2356677f06be2cdb",
    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
    "summary": [
-    "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 51 # Comments: 6"
+    "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 69 # Comments: 9"
    ],
    "source": "Hacker News",
    "url": "https://github.com/italianconcerto/roguelm",
@@ -196,7 +282,7 @@
    "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
    "title": "Leonard Bernstein – What is a Melody? [video]",
    "summary": [
-    "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 23 # Comments: 4"
+    "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 60 # Comments: 11"
    ],
    "source": "Hacker News",
    "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
@@ -209,7 +295,7 @@
    "id": "9148e31342dd00b5755c79b249663887f068102b",
    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
    "summary": [
-    "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 30 # Comments: 1"
+    "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 53 # Comments: 2"
    ],
    "source": "Hacker News",
    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
@@ -230,34 +316,6 @@
    "url": "https://rejigged.app/",
    "image": null,
    "published_at": "2026-12-25T16:49:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Christmas HN Edition?",
-   "summary": [
-    "I noticed the numbers on HN are alternating red and green, is it just me?",
-    "Wishing all much joy and love today, may you also appreciate life for the little things.",
-    "Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 127 # Comments: 50"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51050983",
-   "image": null,
-   "published_at": "2026-12-25T16:21:43Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7",
-   "title": "Inference Cooperative",
-   "summary": [
-    "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 243 # Comments: 92"
-   ],
-   "source": "Hacker News",
-   "url": "https://docs.inference.coop/",
-   "image": null,
-   "published_at": "2026-12-25T15:49:54Z",
    "category": "tech",
    "related": []
   },
@@ -405,73 +463,6 @@
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
    "image": null,
    "published_at": "2026-12-24T15:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4d3e17ecbcd2b4482ded41326755c94de63e8717",
-   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "summary": [
-    "Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year.",
-    "Meta also makes smart glasses in partnership with Oakley."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-   "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
-   "published_at": "2026-12-24T14:01:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6a03546e1beae0b070dba40ebf6015c3ae59765f",
-   "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-   "summary": [
-    "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satireGet our breaking news email, free app or daily news podcastA Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia.The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-   "image": "https://i.guim.co.uk/img/media/91e0d5a58d91ecb4107fe659c20412c807aa2d05/194_0_670_536/master/670.jpg?width=140&quality=85&auto=format&fit=max&s=b2bda6c13a2920abe3c07be12a68da08",
-   "published_at": "2026-12-24T14:00:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e7ebe7d26d66f49bccf709fc08a6b70f2ef60ed3",
-   "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-   "summary": [
-    "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-   "image": null,
-   "published_at": "2026-12-24T13:45:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "23e42147f32dc93174ba4a4b2a2ac40b87a89aaf",
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "summary": [
-    "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-24T12:52:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3d18ecb4e81b53ae1ef3cc19dccc64b81fb5fd4f",
-   "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-   "summary": [
-    "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear.",
-    "Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-   "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
-   "published_at": "2026-12-24T12:00:22Z",
    "category": "tech",
    "related": []
   }
