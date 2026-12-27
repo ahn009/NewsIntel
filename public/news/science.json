@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T00:35:12.698706Z",
- "story_count": 8,
+ "generated_at": "2026-12-27T07:01:40.948228Z",
+ "story_count": 7,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -23,6 +23,19 @@
   "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "1b282d15fd83ff67024eef654c8ff76d65cfeae3",
+   "title": "Can putting away digital screens make for a happier life?",
+   "summary": [
+    "Many UK adults spend more than four hours online a day - should we do something else with that time?"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-27T06:38:24Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "2cecd07f7aafc036932cf826d27314140e0873e7",
    "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
@@ -106,34 +119,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
    "image": null,
    "published_at": "2026-12-26T04:28:36Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "8bd18a8d71a5a34689f8f5778aa9c824287e3c04",
-   "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-   "summary": [
-    "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales.",
-    "While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-   "image": null,
-   "published_at": "2026-12-25T15:33:18Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "63fd8ac6d2807456fd374652edb388efb578fbad",
-   "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-   "summary": [
-    "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy.",
-    "Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-   "image": null,
-   "published_at": "2026-12-25T13:46:57Z",
    "category": "science",
    "related": []
   }
