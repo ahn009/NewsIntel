@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T00:58:44.674159Z",
- "story_count": 40,
+ "generated_at": "2026-12-29T08:08:45.589897Z",
+ "story_count": 38,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,43 +24,142 @@
  },
  "stories": [
   {
-   "id": "fe5519906ba7b93136abbd37d5fb8a0464378861",
-   "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+   "id": "8618b92c0e477fcba45c28c5871e37c26fa909f2",
+   "title": "AI Is Making Everything Sound the Same",
    "summary": [
-    "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks.",
-    "Despite being a small model, it works pretty well.",
-    "There's a lot of variety in crack patterns and this model doesn't work universally."
+    "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 105 # Comments: 49"
    ],
    "source": "Hacker News",
-   "url": "https://omalled.com/projects/apps/uncraq/",
+   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
    "image": null,
-   "published_at": "2026-12-29T00:28:19Z",
+   "published_at": "2026-12-29T05:47:47Z",
    "category": "tech",
    "related": []
+  },
+  {
+   "id": "4e1f63eaa5ab3ebaa7d3dbe79c7fea1aececa025",
+   "title": "rm -rf /usr (2011)",
+   "summary": [
+    "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 52 # Comments: 10"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+   "image": null,
+   "published_at": "2026-12-29T05:28:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f45ee87f7c531f4989afff623164da79c0d2dfb5",
+   "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+   "summary": [
+    "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 6 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/JacksonDam/32Silicon",
+   "image": null,
+   "published_at": "2026-12-29T05:21:30Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "93f2632c36eb44e0a6e19170e52cb8e81d11c4d8",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "summary": [
+    "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 275 # Comments: 139"
+   ],
+   "source": "Hacker News",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "image": null,
+   "published_at": "2026-12-29T04:13:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c02e31c0ce0ab0a3bbb42d73f9871edbb6210002",
+   "title": "Gratitude in the Time of Private Equity",
+   "summary": [
+    "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 47 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+   "image": null,
+   "published_at": "2026-12-29T03:48:08Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://de-claude.net/"
+    }
+   ]
+  },
+  {
+   "id": "4d5ac89fc699687c2b3a8949702178331809ff03",
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "summary": [
+    "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 35 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://facebookresearch.github.io/DeFormer/",
+   "image": null,
+   "published_at": "2026-12-29T02:34:20Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7028087f2d36047f6d5dd5c9bd997e49c232f3c6",
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "summary": [
+    "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-29T01:44:59Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "02098b1a61cb41f2b29553c0581190e7f8fdeb95",
+   "title": "Removing a fraud prevention test from Claude",
+   "summary": [
+    "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 442 # Comments: 303"
+   ],
+   "source": "Hacker News",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "image": null,
+   "published_at": "2026-12-29T01:18:53Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3d2199d80106420a7f97303b84f7969287b73f8f",
+   "title": "Humane",
+   "summary": [
+    "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 181 # Comments: 71"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.yanirnulman.com/humane",
+   "image": null,
+   "published_at": "2026-12-29T01:13:50Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://openuncensored.com"
+    }
+   ]
   },
   {
    "id": "cee4318db08c4480ea2fd64187135bdea710505c",
    "title": "Progress in the slow removal of high memory",
    "summary": [
-    "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 8 # Comments: 0"
+    "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 59 # Comments: 9"
    ],
    "source": "Hacker News",
    "url": "https://lwn.net/Articles/1111617/",
    "image": null,
    "published_at": "2026-12-28T23:09:32Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "cdf327fc9e8cf3a66e13a1ac143b60ff90842156",
-   "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-   "summary": [
-    "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 121 # Comments: 44"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.petervijeh.com/projects/cuba-strike",
-   "image": null,
-   "published_at": "2026-12-28T22:35:04Z",
    "category": "tech",
    "related": []
   },
@@ -78,41 +177,15 @@
    "related": []
   },
   {
-   "id": "ceb3969782cf9093d84828e52f0bb9759e12e105",
-   "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-   "summary": [
-    "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482 Points: 46 # Comments: 39"
-   ],
-   "source": "Hacker News",
-   "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-   "image": null,
-   "published_at": "2026-12-28T22:25:55Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "3222956589fe994fb7a42f78881293319884d62c",
    "title": "The recovery of the Morris Worm's original source code, after 38 years",
    "summary": [
-    "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 55 # Comments: 11"
+    "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 192 # Comments: 39"
    ],
    "source": "Hacker News",
    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
    "image": null,
    "published_at": "2026-12-28T22:13:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8ab70bb03a0d91b914ff40d281553d5851ec8e13",
-   "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-   "summary": [
-    "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL: https://news.ycombinator.com/item?id=51095170 Points: 19 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
-   "image": null,
-   "published_at": "2026-12-28T22:04:21Z",
    "category": "tech",
    "related": []
   },
@@ -159,85 +232,15 @@
    "related": []
   },
   {
-   "id": "589b5926d5b71a4139c50e46c2ed05905f4f01b4",
-   "title": "Fraude – Anthropic Wall of Shame",
-   "summary": [
-    "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 343 # Comments: 72"
-   ],
-   "source": "Hacker News",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "image": null,
-   "published_at": "2026-12-28T20:39:57Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1ade9793ca892de8cc88655840c0ad094828b588",
-   "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-   "summary": [
-    "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 99 # Comments: 30"
-   ],
-   "source": "Hacker News",
-   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-   "image": null,
-   "published_at": "2026-12-28T20:39:24Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "6d30b833ec75d5da54277eb75d80ca0b89f917da",
-   "title": "Check if Claude's trojan ran on your device",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
    "summary": [
-    "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 604 # Comments: 187"
+    "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 909 # Comments: 316"
    ],
    "source": "Hacker News",
    "url": "https://github.com/LayoutXML/Umber-Finch-check",
    "image": null,
    "published_at": "2026-12-28T20:36:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f0143b45719dd23c14d9fc7047891c4436525899",
-   "title": "Beyond the Git bottleneck: scaling Git on any server",
-   "summary": [
-    "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 44 # Comments: 9"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-   "image": null,
-   "published_at": "2026-12-28T20:36:38Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4534ed39f70b856383e889131b37c1d3cebd8a9c",
-   "title": "Time to DeClaude",
-   "summary": [
-    "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1056 # Comments: 228"
-   ],
-   "source": "Hacker News",
-   "url": "https://de-claude.net/",
-   "image": null,
-   "published_at": "2026-12-28T20:36:07Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://inference.coop/"
-    }
-   ]
-  },
-  {
-   "id": "6a21c6f1d84f6464c4bed9cacbb6460f0938ae47",
-   "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-   "summary": [
-    "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 58 # Comments: 11"
-   ],
-   "source": "Hacker News",
-   "url": "https://yacht-simulator.up.railway.app",
-   "image": null,
-   "published_at": "2026-12-28T20:35:37Z",
    "category": "tech",
    "related": []
   },
@@ -258,7 +261,7 @@
    "id": "e462367be38adbf91783eb9bbe0f3f34809a5f8c",
    "title": "Linux man-pages are no longer maintained due to lack of funding",
    "summary": [
-    "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 555 # Comments: 270"
+    "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 756 # Comments: 359"
    ],
    "source": "Hacker News",
    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
@@ -268,23 +271,10 @@
    "related": []
   },
   {
-   "id": "c47fdff204bd346362725ad1ecc72767980c5b90",
-   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-   "summary": [
-    "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist Comments URL: https://news.ycombinator.com/item?id=51093486 Points: 26 # Comments: 1"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-   "image": null,
-   "published_at": "2026-12-28T20:15:36Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "e2333778a8808a270a9092905911358a37ca2d1a",
    "title": "The Mind of a DeepSeek Engineer",
    "summary": [
-    "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 255 # Comments: 136"
+    "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 510 # Comments: 260"
    ],
    "source": "Hacker News",
    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
@@ -297,7 +287,7 @@
    "id": "00f43aeed65915cdaedfeeddaa89f01232719ad9",
    "title": "Old cRPGs on a Cheap Plastic Handheld",
    "summary": [
-    "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 80 # Comments: 26"
+    "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 121 # Comments: 38"
    ],
    "source": "Hacker News",
    "url": "https://max.engineer/miyoo-flip-crpgs",
@@ -323,7 +313,7 @@
    "id": "d07916855ac0bace753437068491227d0d87b256",
    "title": "What will enter the public domain in 2027?",
    "summary": [
-    "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 262 # Comments: 75"
+    "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 425 # Comments: 122"
    ],
    "source": "Hacker News",
    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
@@ -336,7 +326,7 @@
    "id": "0e64303490fc7d08b267c73f62d89a2070812243",
    "title": "Mosquito biting preferences at a large music festival",
    "summary": [
-    "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 108 # Comments: 59"
+    "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 176 # Comments: 99"
    ],
    "source": "Hacker News",
    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
@@ -384,12 +374,7 @@
    "image": null,
    "published_at": "2026-12-28T15:00:00Z",
    "category": "tech",
-   "related": [
-    {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
-    }
-   ]
+   "related": []
   },
   {
    "id": "6888ba84126b37b2075da084486153835c63a4fb",
@@ -471,6 +456,19 @@
    "related": []
   },
   {
+   "id": "01a804c278f9d42442c5431a1ff32dfb1444e009",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "summary": [
+    "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-28T03:37:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "be0c899e3043db53e1029f9d93e4fd6daa315384",
    "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
    "summary": [
@@ -532,32 +530,6 @@
    "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
    "image": null,
    "published_at": "2026-12-27T20:46:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ee7dbe58634772cf6e0ee03156928675e77843f2",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "summary": [
-    "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "image": null,
-   "published_at": "2026-12-27T19:32:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fd570beb6c838ea239653577fbe618f0ac1d6a14",
-   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-   "summary": [
-    "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-   "image": null,
-   "published_at": "2026-12-27T17:18:49Z",
    "category": "tech",
    "related": []
   }
