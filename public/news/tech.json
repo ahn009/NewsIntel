@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:07:40.383179Z",
+ "generated_at": "2026-12-29T23:26:37.402330Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,10 +24,277 @@
  },
  "stories": [
   {
-   "id": "c1761349393f0604497a287f7e5b45ee2683c3e6",
-   "title": "Building language models from scratch [video]",
+   "id": "9344b62c8f337d5a06e63eeeab129776764c94c5",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
    "summary": [
-    "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 6 # Comments: 0"
+    "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "image": null,
+   "published_at": "2026-12-29T23:23:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "48fe7c8261a18af9471133529068ef78bf58d789",
+   "title": "Why is everyone making the same game?",
+   "summary": [
+    "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 62 # Comments: 14"
+   ],
+   "source": "Hacker News",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "image": null,
+   "published_at": "2026-12-29T22:09:08Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "summary": [
+    "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accountsAnthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week.",
+    "The company stated it did not run the test on team or enterprise accounts, which are more commonly associated with businesses and sensitive data."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1",
+   "published_at": "2026-12-29T21:57:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5f3bfd0ce70c7a2fce6b181ccad165cbce1e90c8",
+   "title": "String operations are evil, pick a better data structure instead",
+   "summary": [
+    "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 29 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://boppreh.com/strings",
+   "image": null,
+   "published_at": "2026-12-29T21:29:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "13d74b6a67139f81e3f070bc6353dd0872e17e0a",
+   "title": "Simulation of Gravitation",
+   "summary": [
+    "Article URL: https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/ Comments URL: https://news.ycombinator.com/item?id=51109911 Points: 14 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+   "image": null,
+   "published_at": "2026-12-29T21:01:40Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://380kv.eu/"
+    }
+   ]
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: Best short but information dense books?",
+   "summary": [
+    "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information "
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "image": null,
+   "published_at": "2026-12-29T20:50:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3bc5d93c4c3ff5cc871f5420865e9f27ab3a00e7",
+   "title": "Tech Life",
+   "summary": [
+    "As a relentless year in tech ends, we choose some of our favourite Tech Life moments."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2026-12-29T20:30:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e14ef341ecf1ef67ccc28deb3c4fc7876b9dc539",
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "summary": [
+    "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 113 # Comments: 17"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "image": null,
+   "published_at": "2026-12-29T20:17:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e361a5de8c30c62140e36be1860237c8896f70af",
+   "title": "How Postgres Gets Developed",
+   "summary": [
+    "Article URL: https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/ Comments URL: https://news.ycombinator.com/item?id=51109285 Points: 14 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+   "image": null,
+   "published_at": "2026-12-29T20:16:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3893ff1c073a9fc82ba76aa3ff499440460472bb",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "summary": [
+    "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "image": null,
+   "published_at": "2026-12-29T20:15:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ed1854ceff0364b7d26c1415b6cbb8ecf9487d85",
+   "title": "5.4M Solar Panels",
+   "summary": [
+    "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 58 # Comments: 17"
+   ],
+   "source": "Hacker News",
+   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+   "image": null,
+   "published_at": "2026-12-29T20:13:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8aff43deddcae3a85a4e322e21cf05e9f5c03258",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "summary": [
+    "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 492 # Comments: 165"
+   ],
+   "source": "Hacker News",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "image": null,
+   "published_at": "2026-12-29T20:01:30Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "78ed1d3014dbe34758da26ec0ff5935df95a9f76",
+   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "summary": [
+    "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX.",
+    "And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "image": null,
+   "published_at": "2026-12-29T19:44:30Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "398585670b88ba51a81d703bb3f176e4c7ea2dda",
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "summary": [
+    "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 115 # Comments: 43"
+   ],
+   "source": "Hacker News",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "image": null,
+   "published_at": "2026-12-29T19:14:09Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "bf0067a8e8758643d58a9756c3d0efbbea8b1a91",
+   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+   "summary": [
+    "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 56 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://pentester.ca/blog/troomi",
+   "image": null,
+   "published_at": "2026-12-29T19:11:52Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "27b3d4fe2c062d7d2067ff14b31ab37d9d73c04a",
+   "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+   "summary": [
+    "Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 57 # Comments: 18"
+   ],
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2609.16720",
+   "image": null,
+   "published_at": "2026-12-29T18:48:53Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef",
+   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+   "summary": [
+    "The hacker ⁠stole copies of code from two of its latest AI ⁠models, Gemini 4 Hydrogen and Gemini 4 ​Carbon."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "image": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=012de430d1c548f5dff90b3e565348e7",
+   "published_at": "2026-12-29T17:50:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f676811c1bd331f687aeb30bba40ea557cf688a5",
+   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+   "summary": [
+    "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 121 # Comments: 13"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/kpdyer/dualcoll",
+   "image": null,
+   "published_at": "2026-12-29T17:38:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0e0db219b38fad47098eda56b563a3285eaa379b",
+   "title": "TexFont: A font that typesets LaTeX",
+   "summary": [
+    "Article URL: https://theblazehen.github.io/texfont/ Comments URL: https://news.ycombinator.com/item?id=51106701 Points: 25 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://theblazehen.github.io/texfont/",
+   "image": null,
+   "published_at": "2026-12-29T17:13:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "afa079acf892a50ba4c45bd74b0621314041adf3",
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "summary": [
+    "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 91 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "image": null,
+   "published_at": "2026-12-29T17:06:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c1761349393f0604497a287f7e5b45ee2683c3e6",
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "summary": [
+    "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 224 # Comments: 24"
    ],
    "source": "Hacker News",
    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
@@ -50,19 +317,6 @@
    "related": []
   },
   {
-   "id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef",
-   "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-   "summary": [
-    "They ⁠stole copies of code from two of its widely available AI ⁠models, Gemini 4 Hydrogen and Gemini 4 ​Carbon."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-   "image": "https://i.guim.co.uk/img/media/62d2067f3b73d2faa6ae4e2941364d1e5d9fbb89/766_0_5001_4002/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=57ac0498c8276ac8af5f1b40742b6a21",
-   "published_at": "2026-12-29T16:12:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "55697b2014a8395ddd8ae384f9be75f1940bd98b",
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "summary": [
@@ -80,7 +334,7 @@
    "id": "ba1488b8e8197d92f5e4ba156a1b63b11d7f5bf0",
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "summary": [
-    "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 102 # Comments: 26"
+    "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 412 # Comments: 110"
    ],
    "source": "Hacker News",
    "url": "https://github.com/simeronAI/marlin",
@@ -103,41 +357,30 @@
    "related": []
   },
   {
-   "id": "17c7e9b4dfe37bd5b34e39f0b8082b77aebde148",
-   "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+   "id": "cacf6fd1e1cf9d94e582fee38a406e296428ac6a",
+   "title": "The next wave of software innovation will come from removing layers",
    "summary": [
-    "Article URL: https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/ Comments URL: https://news.ycombinator.com/item?id=51104987 Points: 41 # Comments: 31"
+    "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 32 # Comments: 10"
    ],
    "source": "Hacker News",
-   "url": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
    "image": null,
-   "published_at": "2026-12-29T15:23:27Z",
+   "published_at": "2026-12-29T15:33:56Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "616dace46c4cfad62447c93bd82c27440630cb0c",
-   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+   "id": "7b54f449db29b6b808896201816530c195e43e5b",
+   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
    "summary": [
-    "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 98 # Comments: 77"
+    "This is a port of Windows 3.1 to WebAssembly.",
+    "Well, except for the WASM VM, but you get what I mean.This is a fairly complete port, done with Opus 5.6.",
+    "Apps, sound, printing, serial communications, and so on mostly work.It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire."
    ],
    "source": "Hacker News",
-   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+   "url": "https://john-leitch.github.io/win31.html",
    "image": null,
-   "published_at": "2026-12-29T15:20:13Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "42d3ffd57d6ce4dc62f3c438bd8a94949da7ada7",
-   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-   "summary": [
-    "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907 Points: 63 # Comments: 6"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-   "image": null,
-   "published_at": "2026-12-29T15:18:47Z",
+   "published_at": "2026-12-29T15:16:26Z",
    "category": "tech",
    "related": []
   },
@@ -156,69 +399,15 @@
    "related": []
   },
   {
-   "id": "f343a8a2fbad066b72414b2e95224d61c6244838",
-   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-   "summary": [
-    "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words.",
-    "We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving.",
-    "We are working on new tiny models with different voices and different languages too and will be launching them over the coming days!We'd love your feedback."
-   ],
-   "source": "Hacker News",
-   "url": "https://kantiai.com/",
-   "image": null,
-   "published_at": "2026-12-29T14:34:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "20a45cdbe61a43cac0064b653d285340123131ce",
    "title": "1700 rave tapes uploaded to the Internet Archive",
    "summary": [
-    "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 55 # Comments: 15"
+    "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 294 # Comments: 98"
    ],
    "source": "Hacker News",
    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
    "image": null,
    "published_at": "2026-12-29T14:34:50Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-   "summary": [
-    "Comments URL: https://news.ycombinator.com/item?id=51104172 Points: 33 # Comments: 36"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51104172",
-   "image": null,
-   "published_at": "2026-12-29T14:28:09Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "267d9a2dafc27024f0cf2b8f0164e3f0cd790934",
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "summary": [
-    "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 323 # Comments: 137"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "image": null,
-   "published_at": "2026-12-29T14:26:54Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d67f36dfc85e86ff8120694234b5bb897c2a7fe7",
-   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "summary": [
-    "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 682 # Comments: 387"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "image": null,
-   "published_at": "2026-12-29T14:16:35Z",
    "category": "tech",
    "related": []
   },
@@ -252,58 +441,6 @@
    "related": []
   },
   {
-   "id": "3c3a2a6cb5dcff03337a29a4825838833b413876",
-   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-   "summary": [
-    "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 147 # Comments: 101"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/constantterm/gln",
-   "image": null,
-   "published_at": "2026-12-29T11:58:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "cd103dbeb6bf8d0de22d6ab4ba93517e121e5e03",
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "summary": [
-    "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 477 # Comments: 256"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "image": null,
-   "published_at": "2026-12-29T11:37:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "summary": [
-    "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 402 # Comments: 152"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "image": null,
-   "published_at": "2026-12-29T11:12:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ae13f8f54bb8d892346cf057ec8f6d13de68e6aa",
-   "title": "Times the US military tried to shoot down the planet Venus",
-   "summary": [
-    "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com/item?id=51101836 Points: 215 # Comments: 46"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-   "image": null,
-   "published_at": "2026-12-29T10:54:19Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "24ef65fa53ee87f477999ab7405afa01c17e66a6",
    "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
    "summary": [
@@ -330,19 +467,6 @@
    "related": []
   },
   {
-   "id": "c02e31c0ce0ab0a3bbb42d73f9871edbb6210002",
-   "title": "Gratitude in the Time of Private Equity",
-   "summary": [
-    "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 183 # Comments: 81"
-   ],
-   "source": "Hacker News",
-   "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-   "image": null,
-   "published_at": "2026-12-29T03:48:08Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "7028087f2d36047f6d5dd5c9bd997e49c232f3c6",
    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
    "summary": [
@@ -356,50 +480,6 @@
    "related": []
   },
   {
-   "id": "02098b1a61cb41f2b29553c0581190e7f8fdeb95",
-   "title": "Removing a fraud prevention test from Claude",
-   "summary": [
-    "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 1002 # Comments: 699"
-   ],
-   "source": "Hacker News",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "image": null,
-   "published_at": "2026-12-29T01:18:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3d2199d80106420a7f97303b84f7969287b73f8f",
-   "title": "Humane",
-   "summary": [
-    "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 315 # Comments: 118"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.yanirnulman.com/humane",
-   "image": null,
-   "published_at": "2026-12-29T01:13:50Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://openuncensored.com"
-    }
-   ]
-  },
-  {
-   "id": "9948be96ad7104d3fb787a97fe103aaaaf2b6d02",
-   "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
-   "summary": [
-    "Article URL: https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/ Comments URL: https://news.ycombinator.com/item?id=51097277 Points: 11 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
-   "image": null,
-   "published_at": "2026-12-29T00:58:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "c9f18b4d6afcc0f79be8fcb6b9e1eebad6a051c2",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
    "summary": [
@@ -409,19 +489,6 @@
    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "image": null,
    "published_at": "2026-12-28T22:30:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3222956589fe994fb7a42f78881293319884d62c",
-   "title": "The recovery of the Morris Worm's original source code, after 38 years",
-   "summary": [
-    "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 336 # Comments: 66"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-   "image": null,
-   "published_at": "2026-12-28T22:13:22Z",
    "category": "tech",
    "related": []
   },
@@ -488,78 +555,6 @@
    "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
    "image": null,
    "published_at": "2026-12-28T19:08:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b683db05a1d6a6ffad3d803c09a609a8274a0ea9",
-   "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-   "summary": [
-    "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
-    "Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-   "image": null,
-   "published_at": "2026-12-28T16:00:00Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
-    }
-   ]
-  },
-  {
-   "id": "6888ba84126b37b2075da084486153835c63a4fb",
-   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-   "summary": [
-    "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spySingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China.The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a Chinese spy, had an affair with the chief executive of ​Nvidia, Jensen Huang, who is no relation."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-   "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3919e6f02edd7415f4a7338ef8e1b404",
-   "published_at": "2026-12-28T14:35:19Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8c9c35a8fcc065a60c0c6d3f55188b9e2196aa2c",
-   "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-   "summary": [
-    "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar termsFinancial conditions, you might think, were terrific for bitcoin in 2026.",
-    "Energy prices and on-off closures of the strait of Hormuz put a rocket under inflation."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-   "image": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=140&quality=85&auto=format&fit=max&s=32921ba349f55deb3e38bd5ea4b4dcd0",
-   "published_at": "2026-12-28T14:15:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "99ff331b792dcff88b1f985cc206718fbefaf3f5",
-   "title": "Energy storage had a big 2026. Its future looks even brighter.",
-   "summary": [
-    "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-   "image": null,
-   "published_at": "2026-12-28T14:04:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b6d3259fa7a300ff4cb52067e8969af7bfbc536c",
-   "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-   "summary": [
-    "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AIThe former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about increasing cyber-attacks.Jones, who was chief secretary to the prime minister under Keir Starmer, said he built the app within a few hours using an AI tool to help people build shopping lists and complete tasks to help prepare for natural disasters, cyber-attacks or blackouts."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-   "image": "https://i.guim.co.uk/img/media/9c7edc9319c7b6c3ee7763934ec0d8bac649d54e/915_683_6359_5090/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=08ab95ca4ace923bfc67e50d77cc4083",
-   "published_at": "2026-12-28T13:41:11Z",
    "category": "tech",
    "related": []
   }
