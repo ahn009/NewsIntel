@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T16:19:34.397725Z",
- "story_count": 31,
+ "generated_at": "2026-12-29T00:58:44.674159Z",
+ "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,6 +24,341 @@
  },
  "stories": [
   {
+   "id": "fe5519906ba7b93136abbd37d5fb8a0464378861",
+   "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+   "summary": [
+    "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks.",
+    "Despite being a small model, it works pretty well.",
+    "There's a lot of variety in crack patterns and this model doesn't work universally."
+   ],
+   "source": "Hacker News",
+   "url": "https://omalled.com/projects/apps/uncraq/",
+   "image": null,
+   "published_at": "2026-12-29T00:28:19Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cee4318db08c4480ea2fd64187135bdea710505c",
+   "title": "Progress in the slow removal of high memory",
+   "summary": [
+    "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 8 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://lwn.net/Articles/1111617/",
+   "image": null,
+   "published_at": "2026-12-28T23:09:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cdf327fc9e8cf3a66e13a1ac143b60ff90842156",
+   "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+   "summary": [
+    "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 121 # Comments: 44"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.petervijeh.com/projects/cuba-strike",
+   "image": null,
+   "published_at": "2026-12-28T22:35:04Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c9f18b4d6afcc0f79be8fcb6b9e1eebad6a051c2",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "summary": [
+    "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "image": null,
+   "published_at": "2026-12-28T22:30:28Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ceb3969782cf9093d84828e52f0bb9759e12e105",
+   "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
+   "summary": [
+    "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482 Points: 46 # Comments: 39"
+   ],
+   "source": "Hacker News",
+   "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+   "image": null,
+   "published_at": "2026-12-28T22:25:55Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3222956589fe994fb7a42f78881293319884d62c",
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "summary": [
+    "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 55 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "image": null,
+   "published_at": "2026-12-28T22:13:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8ab70bb03a0d91b914ff40d281553d5851ec8e13",
+   "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+   "summary": [
+    "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL: https://news.ycombinator.com/item?id=51095170 Points: 19 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+   "image": null,
+   "published_at": "2026-12-28T22:04:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "2a48b3e683c21f24802809df66270a6c23916d0a",
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "summary": [
+    "I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model.",
+    "It takes a song and separates out the vocals/drums/bass/other instruments inside of it.Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team).",
+    "The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now.Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark."
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "image": null,
+   "published_at": "2026-12-28T21:28:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0b23b08d87a7efd1baccd661dae480fcb029340d",
+   "title": "Can a word-guessing game keep AI under control?",
+   "summary": [
+    "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "image": null,
+   "published_at": "2026-12-28T21:27:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "11de2e3373d623dd253834a8242937b394fcf0e2",
+   "title": "Megaspeed now faces criminal charges in Singapore",
+   "summary": [
+    "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips.",
+    "The case is separate from the U.S. export investigation, and the company is due back in court in late February."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+   "image": null,
+   "published_at": "2026-12-28T21:24:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "589b5926d5b71a4139c50e46c2ed05905f4f01b4",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "summary": [
+    "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 343 # Comments: 72"
+   ],
+   "source": "Hacker News",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "image": null,
+   "published_at": "2026-12-28T20:39:57Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "1ade9793ca892de8cc88655840c0ad094828b588",
+   "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+   "summary": [
+    "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 99 # Comments: 30"
+   ],
+   "source": "Hacker News",
+   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+   "image": null,
+   "published_at": "2026-12-28T20:39:24Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6d30b833ec75d5da54277eb75d80ca0b89f917da",
+   "title": "Check if Claude's trojan ran on your device",
+   "summary": [
+    "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 604 # Comments: 187"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "image": null,
+   "published_at": "2026-12-28T20:36:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "f0143b45719dd23c14d9fc7047891c4436525899",
+   "title": "Beyond the Git bottleneck: scaling Git on any server",
+   "summary": [
+    "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 44 # Comments: 9"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+   "image": null,
+   "published_at": "2026-12-28T20:36:38Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "4534ed39f70b856383e889131b37c1d3cebd8a9c",
+   "title": "Time to DeClaude",
+   "summary": [
+    "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1056 # Comments: 228"
+   ],
+   "source": "Hacker News",
+   "url": "https://de-claude.net/",
+   "image": null,
+   "published_at": "2026-12-28T20:36:07Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://inference.coop/"
+    }
+   ]
+  },
+  {
+   "id": "6a21c6f1d84f6464c4bed9cacbb6460f0938ae47",
+   "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+   "summary": [
+    "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 58 # Comments: 11"
+   ],
+   "source": "Hacker News",
+   "url": "https://yacht-simulator.up.railway.app",
+   "image": null,
+   "published_at": "2026-12-28T20:35:37Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "85c63f7564c7efc98a42c76828b3413e66b33f20",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "summary": [
+    "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "image": null,
+   "published_at": "2026-12-28T20:33:01Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e462367be38adbf91783eb9bbe0f3f34809a5f8c",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "summary": [
+    "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 555 # Comments: 270"
+   ],
+   "source": "Hacker News",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "image": null,
+   "published_at": "2026-12-28T20:16:25Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c47fdff204bd346362725ad1ecc72767980c5b90",
+   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+   "summary": [
+    "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist Comments URL: https://news.ycombinator.com/item?id=51093486 Points: 26 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+   "image": null,
+   "published_at": "2026-12-28T20:15:36Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e2333778a8808a270a9092905911358a37ca2d1a",
+   "title": "The Mind of a DeepSeek Engineer",
+   "summary": [
+    "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 255 # Comments: 136"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "image": null,
+   "published_at": "2026-12-28T19:51:59Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "00f43aeed65915cdaedfeeddaa89f01232719ad9",
+   "title": "Old cRPGs on a Cheap Plastic Handheld",
+   "summary": [
+    "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 80 # Comments: 26"
+   ],
+   "source": "Hacker News",
+   "url": "https://max.engineer/miyoo-flip-crpgs",
+   "image": null,
+   "published_at": "2026-12-28T19:48:43Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a981bff7cb6f2e6163aad10de6d8eb6323e7e459",
+   "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+   "summary": [
+    "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+   "image": null,
+   "published_at": "2026-12-28T19:41:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d07916855ac0bace753437068491227d0d87b256",
+   "title": "What will enter the public domain in 2027?",
+   "summary": [
+    "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 262 # Comments: 75"
+   ],
+   "source": "Hacker News",
+   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "image": null,
+   "published_at": "2026-12-28T19:39:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0e64303490fc7d08b267c73f62d89a2070812243",
+   "title": "Mosquito biting preferences at a large music festival",
+   "summary": [
+    "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 108 # Comments: 59"
+   ],
+   "source": "Hacker News",
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+   "image": null,
+   "published_at": "2026-12-28T19:36:56Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ea6dd515f7ade321c34fe826765d5badca2eac7a",
+   "title": "How Hinge is courting an AI-wary Gen Z",
+   "summary": [
+    "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+   "image": null,
+   "published_at": "2026-12-28T19:08:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "b683db05a1d6a6ffad3d803c09a609a8274a0ea9",
    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
    "summary": [
@@ -34,19 +369,6 @@
    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
    "image": null,
    "published_at": "2026-12-28T16:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "10d1112b02bc0e6b7e1b67b0f86b7e25fb629585",
-   "title": "Magic the Gathering and D&D staff have unionized",
-   "summary": [
-    "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 19 # Comments: 1"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-   "image": null,
-   "published_at": "2026-12-28T15:43:25Z",
    "category": "tech",
    "related": []
   },
@@ -83,10 +405,24 @@
    "related": []
   },
   {
+   "id": "8c9c35a8fcc065a60c0c6d3f55188b9e2196aa2c",
+   "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+   "summary": [
+    "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar termsFinancial conditions, you might think, were terrific for bitcoin in 2026.",
+    "Energy prices and on-off closures of the strait of Hormuz put a rocket under inflation."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+   "image": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=140&quality=85&auto=format&fit=max&s=32921ba349f55deb3e38bd5ea4b4dcd0",
+   "published_at": "2026-12-28T14:15:21Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "99ff331b792dcff88b1f985cc206718fbefaf3f5",
    "title": "Energy storage had a big 2026. Its future looks even brighter.",
    "summary": [
-    "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further."
+    "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
@@ -96,93 +432,28 @@
    "related": []
   },
   {
-   "id": "a9b67732fc886c6b26de89d496aee4a968f0a6e4",
-   "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+   "id": "b6d3259fa7a300ff4cb52067e8969af7bfbc536c",
+   "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
    "summary": [
-    "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g Comments URL: https://news.ycombinator.com/item?id=51087392 Points: 15 # Comments: 1"
+    "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AIThe former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about increasing cyber-attacks.Jones, who was chief secretary to the prime minister under Keir Starmer, said he built the app within a few hours using an AI tool to help people build shopping lists and complete tasks to help prepare for natural disasters, cyber-attacks or blackouts."
    ],
-   "source": "Hacker News",
-   "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
-   "image": null,
-   "published_at": "2026-12-28T13:38:58Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+   "image": "https://i.guim.co.uk/img/media/9c7edc9319c7b6c3ee7763934ec0d8bac649d54e/915_683_6359_5090/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=08ab95ca4ace923bfc67e50d77cc4083",
+   "published_at": "2026-12-28T13:41:11Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "e95d5dcc5302b1b8fd6b8980b3f674156d0ac5b8",
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "id": "fa502ca499fe5e089135f456b90efc7e9beb610a",
+   "title": "Bakers bemoan impossible cake designs inspired by AI",
    "summary": [
-    "Article URL: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/ Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 100 # Comments: 11"
+    "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectationsFrom glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era.But now a growing number of bakers are reaching their wits’ end after being bombarded with impossible briefs thanks to customers using AI to mock up their dream cakes."
    ],
-   "source": "Hacker News",
-   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-   "image": null,
-   "published_at": "2026-12-28T13:07:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "014f70315948887b76dff0fc44e7bd807d3cb0ed",
-   "title": "FastAPI now supports MCP (powered by FastMCP)",
-   "summary": [
-    "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 79 # Comments: 21"
-   ],
-   "source": "Hacker News",
-   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-   "image": null,
-   "published_at": "2026-12-28T12:43:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b5ded3646b579c03afa6cfabd66cec003506aa81",
-   "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-   "summary": [
-    "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 596 # Comments: 167"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "image": null,
-   "published_at": "2026-12-28T12:36:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "92a15eaca05aa0cc640debf11104f2111bccd1e7",
-   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-   "summary": [
-    "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 212 # Comments: 65"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-   "image": null,
-   "published_at": "2026-12-28T11:09:37Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "57dfde0522180c229093c7b8b051fe46ecbd9134",
-   "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-   "summary": [
-    "Article URL: https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html Comments URL: https://news.ycombinator.com/item?id=51085553 Points: 136 # Comments: 13"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-   "image": null,
-   "published_at": "2026-12-28T11:07:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7442a41da8a327748b35dab031787aff45115e3a",
-   "title": "Exploring CPU Caches",
-   "summary": [
-    "Article URL: https://david.alvarezrosa.com/posts/exploring-cpu-caches/ Comments URL: https://news.ycombinator.com/item?id=51085152 Points: 40 # Comments: 7"
-   ],
-   "source": "Hacker News",
-   "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
-   "image": null,
-   "published_at": "2026-12-28T10:30:31Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+   "image": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=cdf8e952fa69635ec39ecd5215644878",
+   "published_at": "2026-12-28T12:00:19Z",
    "category": "tech",
    "related": []
   },
@@ -196,76 +467,6 @@
    "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
    "image": "https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=ce31eaef729e57b4d3dff4ffccb1d6f8",
    "published_at": "2026-12-28T06:00:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fbba19c6832dd9a65bfb8590be888f22d0d73f71",
-   "title": "University of Arizona Systems Down After Cybersecurity Incident",
-   "summary": [
-    "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 184 # Comments: 17"
-   ],
-   "source": "Hacker News",
-   "url": "https://it.arizona.edu/incident",
-   "image": null,
-   "published_at": "2026-12-28T03:45:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5885f4111c95492aa64c3a3c7f38cb1cc02f863f",
-   "title": "Writing Leads to Thinking",
-   "summary": [
-    "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 648 # Comments: 149"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-   "image": null,
-   "published_at": "2026-12-28T02:59:06Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.qbasically.com/"
-    }
-   ]
-  },
-  {
-   "id": "5837efec41d73713b9d980c3b99ee8b047fc3b56",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "summary": [
-    "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2131 # Comments: 600"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "image": null,
-   "published_at": "2026-12-28T02:32:15Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: What are you building in your Christmas holidays?",
-   "summary": [
-    "Comments URL: https://news.ycombinator.com/item?id=51080177 Points: 192 # Comments: 513"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51080177",
-   "image": null,
-   "published_at": "2026-12-28T01:14:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9622b49c6e402cbbe15a872ce212ff08f9bf9bc8",
-   "title": "M4 Max on Linux: up to 2.8× the battery life",
-   "summary": [
-    "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 663 # Comments: 331"
-   ],
-   "source": "Hacker News",
-   "url": "https://axxzywastaken.github.io/aurora-feed/",
-   "image": null,
-   "published_at": "2026-12-28T00:56:44Z",
    "category": "tech",
    "related": []
   },
@@ -351,95 +552,12 @@
    "id": "fd570beb6c838ea239653577fbe618f0ac1d6a14",
    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
    "summary": [
-    "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
+    "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom."
    ],
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
    "image": null,
    "published_at": "2026-12-27T17:18:49Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1048b4170192570a2d73a99c73d7d8d54265a188",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "summary": [
-    "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "image": null,
-   "published_at": "2026-12-27T17:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "eef8fcc4be880d4c169e1d53287467fc7d8bc261",
-   "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-   "summary": [
-    "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breachCybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems.The FTSE 100-listed company, which operates the largest mobile phone network in the UK and has about 30 million customers, said the breach on 22 December affected “limited parts” of its systems and compromised “limited information about some customers”."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-   "image": "https://i.guim.co.uk/img/media/226b55bd09ada7567f518c514f893ec0bf561438/508_76_4072_3258/master/4072.jpg?width=140&quality=85&auto=format&fit=max&s=fcf1922d1a574ce0c6db341596bd93fc",
-   "published_at": "2026-12-27T15:18:24Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
-   "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-   "summary": [
-    "We’ve spent lifetimes hearing that the singularity is not a matter of if but when."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-   "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0601e009b4a0f76b4760928d7a1a5aa4",
-   "published_at": "2026-12-27T14:00:53Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "cd71396825390553e726471fba695ef99849737b",
-   "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
-   "summary": [
-    "Instead, this unassuming coffee machine is more focused on brewing a delightful espresso, flat white or cappuccino.",
-    "The key difference is that the EC230 has non-pressurised baskets, meaning it delivers a more authentic flavour than the coffee you’ll brew in the EC260.",
-    "Coffee snobs think of them as training wheels for espresso machines, as they simulate authentic crema to give you that “proper coffee” experience."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
-   "image": "https://i.guim.co.uk/img/media/73d50d9c28dc76c3afb6494c104bd3480ee1a8cc/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=cfdb13c52917d51128dc267e6a4cc06e",
-   "published_at": "2026-12-27T10:00:49Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "800037130abb1815c0f4a172355c56b2c9464b3d",
-   "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
-   "summary": [
-    "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to dateIn some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not.",
-    "There have been heaps of masterful, under-seen examples of the genre in the 2020s alone: I’ve loved Paul B Preciado’s bewitching documentary-essay Orlando, A Political Biography, the cruisey and poetic A Prince and the Québécois drag romance Solo."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
-   "image": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=0c82469b82ab30be9dbd1cf2d1905345",
-   "published_at": "2026-12-27T10:00:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b76c32aa7bee7e7be137c1ae248e57ff3ac72a8b",
-   "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
-   "summary": [
-    "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselvesIt has been an interesting year for consumer electronics.",
-    "Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon”, driving up the cost of crucial components amid dramatic memory and chip shortages.",
-    "But even with that backdrop there were a few silver linings and more than a few standout new products."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
-   "image": "https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=140&quality=85&auto=format&fit=max&s=98d6dcf26f44d0b435400fc0744458ad",
-   "published_at": "2026-12-27T07:00:45Z",
    "category": "tech",
    "related": []
   }
