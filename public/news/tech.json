@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T14:03:31.146441Z",
- "story_count": 39,
+ "generated_at": "2026-12-30T23:32:36.760636Z",
+ "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,28 +24,385 @@
  },
  "stories": [
   {
-   "id": "e6c1288633464964a5664f5a64b350393b3a5eb0",
-   "title": "The end of coding, and the beginning of doing",
+   "id": "d674c6ddb831dd2d788e53f42ad2baef07d0a4ca",
+   "title": "How to Install Anubis on SteamOS",
    "summary": [
-    "Article URL: https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/ Comments URL: https://news.ycombinator.com/item?id=51118354 Points: 31 # Comments: 29"
+    "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 16 # Comments: 5"
    ],
    "source": "Hacker News",
-   "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
    "image": null,
-   "published_at": "2026-12-30T12:57:39Z",
+   "published_at": "2026-12-30T23:00:52Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
-   "title": "1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives",
+   "id": "4b5698cbcecce40b90f0d081bc32b70a2546721c",
+   "title": "A Forge for Fossil Repositories",
    "summary": [
-    "Article URL: https://www.youtube.com/watch?v=JqJ159pngY8 Comments URL: https://news.ycombinator.com/item?id=51118309 Points: 8 # Comments: 1"
+    "Article URL: https://zeitforge.app/r/dmestas/quarry Comments URL: https://news.ycombinator.com/item?id=51125759 Points: 4 # Comments: 0"
    ],
    "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=JqJ159pngY8",
+   "url": "https://zeitforge.app/r/dmestas/quarry",
    "image": null,
-   "published_at": "2026-12-30T12:53:45Z",
+   "published_at": "2026-12-30T22:50:20Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b3d738b4e099d68b91acb118481a53bbbd361597",
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "summary": [
+    "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 89 # Comments: 14"
+   ],
+   "source": "Hacker News",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "image": null,
+   "published_at": "2026-12-30T22:47:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "23389019f2c52179e909b9c4755efa6abbbb5a3a",
+   "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+   "summary": [
+    "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 26 # Comments: 3"
+   ],
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "image": null,
+   "published_at": "2026-12-30T22:34:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "28cf78d8474bbfaece413d5002d0c90e68f8d4a9",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "summary": [
+    "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 93 # Comments: 23"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "image": null,
+   "published_at": "2026-12-30T22:10:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "babbf24b7bcf6547a9335577ac0a8a1015f2b802",
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "summary": [
+    "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 48 # Comments: 8"
+   ],
+   "source": "Hacker News",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "image": null,
+   "published_at": "2026-12-30T22:09:49Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7cf1e042a0e8544f0fab50cd983e051afdb3bbc8",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "summary": [
+    "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 81 # Comments: 14"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "image": null,
+   "published_at": "2026-12-30T21:55:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3d5b7500a50faf40294ed134e98cd78f5fbf886e",
+   "title": "AI is taking away my vacation",
+   "summary": [
+    "Article URL: https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation Comments URL: https://news.ycombinator.com/item?id=51125001 Points: 7 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+   "image": null,
+   "published_at": "2026-12-30T21:55:23Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0b0c51291f08ce03f03c86faf49bd3b29458c196",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "summary": [
+    "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 255 # Comments: 90"
+   ],
+   "source": "Hacker News",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "image": null,
+   "published_at": "2026-12-30T20:12:23Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c141d6cfdb6ebc4f7e08f5140f0bb41297ea5100",
+   "title": "Terminal Graphics Kit",
+   "summary": [
+    "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 72 # Comments: 38"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.tgk.dev/",
+   "image": null,
+   "published_at": "2026-12-30T19:51:05Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7d7bad5e516b66e53291d7d87ea2ec05ae9de105",
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "summary": [
+    "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 72 # Comments: 49"
+   ],
+   "source": "Hacker News",
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "image": null,
+   "published_at": "2026-12-30T19:38:51Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a2c79f09049c815763be7ee72e2437d3bbb5217b",
+   "title": "Past Imperfect: The art of telling the full story",
+   "summary": [
+    "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 33 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+   "image": null,
+   "published_at": "2026-12-30T19:22:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9845a7a80348df957935cff1c9db7141286beaa9",
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "summary": [
+    "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 47 # Comments: 24"
+   ],
+   "source": "Hacker News",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "image": null,
+   "published_at": "2026-12-30T19:16:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0e957bbf586c3435443fc840c84db96105aa0764",
+   "title": "My Dinner with Rasputin (1924)",
+   "summary": [
+    "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 45 # Comments: 15"
+   ],
+   "source": "Hacker News",
+   "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+   "image": null,
+   "published_at": "2026-12-30T19:16:23Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://chuck.is/usb-c/"
+    }
+   ]
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: Which Linux distros are your favs?",
+   "summary": [
+    "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me.",
+    "I'm planning to try Arch too, what ones would you guys recommend?",
+    "Comments URL: https://news.ycombinator.com/item?id=51122670 Points: 58 # Comments: 111"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51122670",
+   "image": null,
+   "published_at": "2026-12-30T19:03:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0819fac89f6cfcf458bda97e62ed9612bb1bc06f",
+   "title": "Is Kalshi stacked against the little guy?",
+   "summary": [
+    "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+   "image": null,
+   "published_at": "2026-12-30T18:49:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ac0cc42c32388580a99440f71fd1184ecd5eb0f4",
+   "title": "Withings' reverses banning GrapheneOS after pressure",
+   "summary": [
+    "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 206 # Comments: 57"
+   ],
+   "source": "Hacker News",
+   "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+   "image": null,
+   "published_at": "2026-12-30T17:30:17Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6fa5a4bed364a5acd9bc1e5be0f2919996a317db",
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "summary": [
+    "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "image": null,
+   "published_at": "2026-12-30T17:05:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b612e2aaf432ab3e3c97fcdd71732c11ebf8d8c8",
+   "title": "Ladybird is now available for Windows",
+   "summary": [
+    "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 815 # Comments: 408"
+   ],
+   "source": "Hacker News",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "image": null,
+   "published_at": "2026-12-30T16:50:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c4d1c78129db2d7ef761f9e2fa2fde20a97254c1",
+   "title": "Geothermal promises to start reshaping the grid in 2027",
+   "summary": [
+    "Geothermal power made big strides in the past year, setting it up for a big 2027."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+   "image": null,
+   "published_at": "2026-12-30T16:45:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0b300c489c0916176039d1e461a0dae674e698a0",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "summary": [
+    "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 626 # Comments: 132"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "image": null,
+   "published_at": "2026-12-30T16:38:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6396aec831b3eeb030dbd6e821708a582bad7712",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "summary": [
+    "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 340 # Comments: 112"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "image": null,
+   "published_at": "2026-12-30T16:34:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cc60937352167b363416d5517a8677f62e913219",
+   "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+   "summary": [
+    "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrelyThe past year has seen remarkable advances in artificial intelligence.",
+    "AI today would baffle even a time traveler from January.At the same time, the year saw incredibly stupid behavior that threatened an industry in which hundreds of billions of dollars have been invested and on which the US stock market heavily depends.",
+    "It’s a young industry populated by people who wield stunning genius and basic ignorance with equal confidence."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+   "image": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=140&quality=85&auto=format&fit=max&s=9a8292fee2c3116520bbf2cbc0d9bea6",
+   "published_at": "2026-12-30T16:00:26Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3dfcfe52c9671ffbd61f3c0a37454ece84cd8513",
+   "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+   "summary": [
+    "While both have plenty to offer, there are differences that could make one a better fit than the other for you."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+   "image": null,
+   "published_at": "2026-12-30T15:43:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d415fc49f8085a1794d3b6fbe58a21970524a6a8",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "summary": [
+    "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "image": null,
+   "published_at": "2026-12-30T15:27:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9fd67145a1d66381d6c45ecd6f7708f6a3efd397",
+   "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
+   "summary": [
+    "​The gaming stories that captured your imagination in 2026 were often as surprising as the games themselves• Don’t get Pushing Buttons delivered to your inbox?",
+    "As is tradition, we’re rounding out the year by rounding up the Guardian’s most-read gaming stories of 2026.",
+    "By contrast, even after many years, I still can’t divine which Guardian games stories will take off."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
+   "image": "https://i.guim.co.uk/img/media/f0808be0d4f0562f0319900ccd5cd93f6e50401f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bfa5dc6017c2716a22fc792ac14e71bb",
+   "published_at": "2026-12-30T15:00:24Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e2dd71b0bdfb0ce1f113087304da595a2073100d",
+   "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+   "summary": [
+    "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+    "Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+   "image": null,
+   "published_at": "2026-12-30T15:00:00Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
+    }
+   ]
+  },
+  {
+   "id": "5951f16743d4610aea9805e29ff07aede9c279b4",
+   "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
+   "summary": [
+    "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks.",
+    "But why does that matter?Sign up for a weekly email featuring our best readsTime, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out from an infinitely dense singularity.Human measurement of time, in relative terms, is quite new.",
+    "We watched the stars, then sundials and shadow sticks."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
+   "image": "https://i.guim.co.uk/img/media/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=ce9d1ef9d3c50c6dd0976925dd6e63c5",
+   "published_at": "2026-12-30T14:00:26Z",
    "category": "tech",
    "related": []
   },
@@ -78,19 +435,6 @@
    "related": []
   },
   {
-   "id": "7b68585d969e26ee02485c5f1b1fe3f925e77fb5",
-   "title": "Show HN: Websites that closed for the holidays for security reasons",
-   "summary": [
-    "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 114 # Comments: 75"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-   "image": null,
-   "published_at": "2026-12-30T10:37:45Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "aaf19e0011664896b002285ce8d488cae86439fc",
    "title": "AI agents could be tasked with running disinformation drives, experts warn",
    "summary": [
@@ -119,32 +463,6 @@
    "related": []
   },
   {
-   "id": "7d4fd351974252ae5dfce1df69eb08489d239794",
-   "title": "A fast, formally verified, and trustworthy Wasm compiler",
-   "summary": [
-    "Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 112 # Comments: 40"
-   ],
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.42643",
-   "image": null,
-   "published_at": "2026-12-30T07:55:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "575dae7545d7532545cc281a0a093b1cf93cde13",
-   "title": "Beating Neural Nets with Code",
-   "summary": [
-    "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 169 # Comments: 64"
-   ],
-   "source": "Hacker News",
-   "url": "https://trinkle23897.github.io/beating-neural-nets/",
-   "image": null,
-   "published_at": "2026-12-30T06:35:19Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "780939bc43b5f654e012164639477bc177a5350c",
    "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
    "summary": [
@@ -154,32 +472,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
    "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/170_0_6501_5203/master/6501.jpg?width=140&quality=85&auto=format&fit=max&s=bf8038a45a3f3fd3341488dbf4a26cd0",
    "published_at": "2026-12-30T06:00:13Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "1738f965722066ab346ec68b40d652ff83422c2c",
-   "title": "Beating Super Mario Bros. In Under 1 Minute",
-   "summary": [
-    "Article URL: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/ Comments URL: https://news.ycombinator.com/item?id=51114644 Points: 77 # Comments: 39"
-   ],
-   "source": "Hacker News",
-   "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-   "image": null,
-   "published_at": "2026-12-30T05:06:33Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5d15ba3af1200e9f2a693056ab667c7c8a777a12",
-   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "summary": [
-    "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 792 # Comments: 307"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "image": null,
-   "published_at": "2026-12-30T04:39:27Z",
    "category": "tech",
    "related": []
   },
@@ -195,24 +487,6 @@
    "published_at": "2026-12-30T00:02:26Z",
    "category": "tech",
    "related": []
-  },
-  {
-   "id": "1c432229f396d1a36b9ff8e45bdbcc12980cd96d",
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "summary": [
-    "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 318 # Comments: 26"
-   ],
-   "source": "Hacker News",
-   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-   "image": null,
-   "published_at": "2026-12-29T23:33:38Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://380kv.eu/"
-    }
-   ]
   },
   {
    "id": "9344b62c8f337d5a06e63eeeab129776764c94c5",
@@ -242,32 +516,6 @@
    "related": []
   },
   {
-   "id": "5f3bfd0ce70c7a2fce6b181ccad165cbce1e90c8",
-   "title": "String operations are evil",
-   "summary": [
-    "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 214 # Comments: 108"
-   ],
-   "source": "Hacker News",
-   "url": "https://boppreh.com/strings",
-   "image": null,
-   "published_at": "2026-12-29T21:29:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Best short but information dense books?",
-   "summary": [
-    "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information "
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51109767",
-   "image": null,
-   "published_at": "2026-12-29T20:50:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "3bc5d93c4c3ff5cc871f5420865e9f27ab3a00e7",
    "title": "Tech Life",
    "summary": [
@@ -281,19 +529,6 @@
    "related": []
   },
   {
-   "id": "e14ef341ecf1ef67ccc28deb3c4fc7876b9dc539",
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "summary": [
-    "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 265 # Comments: 43"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "image": null,
-   "published_at": "2026-12-29T20:17:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "3893ff1c073a9fc82ba76aa3ff499440460472bb",
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
    "summary": [
@@ -303,19 +538,6 @@
    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
    "image": null,
    "published_at": "2026-12-29T20:15:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "8aff43deddcae3a85a4e322e21cf05e9f5c03258",
-   "title": "A 26-year-old glibc bug that gives you root without a password",
-   "summary": [
-    "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1219 # Comments: 537"
-   ],
-   "source": "Hacker News",
-   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "image": null,
-   "published_at": "2026-12-29T20:01:30Z",
    "category": "tech",
    "related": []
   },
@@ -334,71 +556,6 @@
    "related": []
   },
   {
-   "id": "398585670b88ba51a81d703bb3f176e4c7ea2dda",
-   "title": "We have forgotten that privacy is a means, not a goal [video]",
-   "summary": [
-    "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 239 # Comments: 144"
-   ],
-   "source": "Hacker News",
-   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-   "image": null,
-   "published_at": "2026-12-29T19:14:09Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "bf0067a8e8758643d58a9756c3d0efbbea8b1a91",
-   "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-   "summary": [
-    "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 233 # Comments: 79"
-   ],
-   "source": "Hacker News",
-   "url": "https://pentester.ca/blog/troomi",
-   "image": null,
-   "published_at": "2026-12-29T19:11:52Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "26b295a4abdcf81dc9b0d5a727f610219d7ace3b",
-   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-   "summary": [
-    "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risksFive of the world’s most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence.The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-   "image": "https://i.guim.co.uk/img/media/dc78004d494fd54b683c1575f0828645d8e13701/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0aeacc1d1898229d41c3c1c741ebbb1d",
-   "published_at": "2026-12-29T18:11:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "afa079acf892a50ba4c45bd74b0621314041adf3",
-   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-   "summary": [
-    "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 343 # Comments: 54"
-   ],
-   "source": "Hacker News",
-   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-   "image": null,
-   "published_at": "2026-12-29T17:06:32Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c1761349393f0604497a287f7e5b45ee2683c3e6",
-   "title": "Small, quirky, needy: building language models from scratch [video]",
-   "summary": [
-    "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 283 # Comments: 38"
-   ],
-   "source": "Hacker News",
-   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "image": null,
-   "published_at": "2026-12-29T16:30:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "41573f55bd7d47c676ed0e00f5718ddc1e478f24",
    "title": "Why nuclear startups are supersizing their small modular reactors",
    "summary": [
@@ -408,143 +565,6 @@
    "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
    "image": null,
    "published_at": "2026-12-29T16:17:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "55697b2014a8395ddd8ae384f9be75f1940bd98b",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "summary": [
-    "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
-    "Here are the semiconductor giant's largest investments."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "image": null,
-   "published_at": "2026-12-29T16:05:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d38cdd723587655de24bc75c14c1e5f9ed02cc68",
-   "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-   "summary": [
-    "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
-    "Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-   "image": null,
-   "published_at": "2026-12-29T16:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ba1488b8e8197d92f5e4ba156a1b63b11d7f5bf0",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "summary": [
-    "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 560 # Comments: 140"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/simeronAI/marlin",
-   "image": null,
-   "published_at": "2026-12-29T15:45:09Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6f15d55e036261e723461bdfaab24b31ca5b9591",
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "summary": [
-    "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "image": null,
-   "published_at": "2026-12-29T15:45:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "cacf6fd1e1cf9d94e582fee38a406e296428ac6a",
-   "title": "The next wave of software innovation will come from removing layers",
-   "summary": [
-    "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 332 # Comments: 204"
-   ],
-   "source": "Hacker News",
-   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "image": null,
-   "published_at": "2026-12-29T15:33:56Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7b54f449db29b6b808896201816530c195e43e5b",
-   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-   "summary": [
-    "This is a port of Windows 3.1 to WebAssembly.",
-    "Well, except for the WASM VM, but you get what I mean.This is a fairly complete port, done with Opus 5.6.",
-    "Apps, sound, printing, serial communications, and so on mostly work.It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire."
-   ],
-   "source": "Hacker News",
-   "url": "https://john-leitch.github.io/win31.html",
-   "image": null,
-   "published_at": "2026-12-29T15:16:26Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f4a52deee74c452da64e75bfabf8dd96bef5da52",
-   "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-   "summary": [
-    "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too.",
-    "Here are the 31 top enterprise and HR selectees, along with a note on what makes them special."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-   "image": null,
-   "published_at": "2026-12-29T15:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "57cd0aae01d1bb29e5937bbc327c72ab92c793de",
-   "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
-   "summary": [
-    "I thought I would free my inner bad girl with robberies and general antisocial shenanigans.",
-    "But I’ve now clocked about 70 hours in the game, and what have I done?",
-    "(In my real life, Strava has sat abandoned for weeks.) I’ve also spent significant time with my virtual binoculars out, trying to spot birds."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
-   "image": "https://i.guim.co.uk/img/media/c2ad8d5fb0c91e49c413f810342acb6b95debee6/570_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=b06328bbdbad065c2e9a2755223d1f06",
-   "published_at": "2026-12-29T13:00:52Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "24ef65fa53ee87f477999ab7405afa01c17e66a6",
-   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-   "summary": [
-    "Company reports near 80% drop in number of graduate jobs advertised on its website over past four yearsJobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said.James Reed, the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-   "image": "https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=140&quality=85&auto=format&fit=max&s=5146ad8fcc0936ce7b0e5a493ee17901",
-   "published_at": "2026-12-29T10:09:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "00657e23a5cd90498a5fe7ecec2ebf9486dafa9e",
-   "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-   "summary": [
-    "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadbandMillions of televisions could stop working in 2038 because of two Y2K-style bugs in them.The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-   "image": "https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=140&quality=85&auto=format&fit=max&s=738d952dd58fb4cfe2036b93eea97198",
-   "published_at": "2026-12-29T05:00:40Z",
    "category": "tech",
    "related": []
   }
