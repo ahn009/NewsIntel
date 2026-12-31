@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:32:36.760636Z",
+ "generated_at": "2026-12-31T01:38:05.180313Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
@@ -24,10 +24,41 @@
  },
  "stories": [
   {
-   "id": "d674c6ddb831dd2d788e53f42ad2baef07d0a4ca",
-   "title": "How to Install Anubis on SteamOS",
+   "id": "9fcadfbba58dd270e6d08e6a2fdbade82e9fa8a4",
+   "title": "Computer, Please",
    "summary": [
-    "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 16 # Comments: 5"
+    "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 8 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://computerplease.dev/",
+   "image": null,
+   "published_at": "2026-12-31T01:19:32Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://www.tgk.dev/"
+    }
+   ]
+  },
+  {
+   "id": "ecab40b4040b3078427b8a972045507bd0752068",
+   "title": "The Most Important Question of the Post-AI Era",
+   "summary": [
+    "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 37 # Comments: 24"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "image": null,
+   "published_at": "2026-12-30T23:16:43Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d674c6ddb831dd2d788e53f42ad2baef07d0a4ca",
+   "title": "How to install Anubis on SteamOS",
+   "summary": [
+    "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 53 # Comments: 21"
    ],
    "source": "Hacker News",
    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
@@ -37,23 +68,10 @@
    "related": []
   },
   {
-   "id": "4b5698cbcecce40b90f0d081bc32b70a2546721c",
-   "title": "A Forge for Fossil Repositories",
-   "summary": [
-    "Article URL: https://zeitforge.app/r/dmestas/quarry Comments URL: https://news.ycombinator.com/item?id=51125759 Points: 4 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://zeitforge.app/r/dmestas/quarry",
-   "image": null,
-   "published_at": "2026-12-30T22:50:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "b3d738b4e099d68b91acb118481a53bbbd361597",
    "title": "NIST – Cryptographic Algorithm Transitions",
    "summary": [
-    "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 89 # Comments: 14"
+    "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 258 # Comments: 102"
    ],
    "source": "Hacker News",
    "url": "https://csrc.nist.gov/projects/crypto-transitions",
@@ -63,10 +81,23 @@
    "related": []
   },
   {
-   "id": "23389019f2c52179e909b9c4755efa6abbbb5a3a",
-   "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+   "id": "1811522fb0b99f081b7b5639d30985bf19031541",
+   "title": "Running Windows NT on a PlayStation 2",
    "summary": [
-    "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 26 # Comments: 3"
+    "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 35 # Comments: 16"
+   ],
+   "source": "Hacker News",
+   "url": "https://rgsilva.com/blog/ps2-nt/",
+   "image": null,
+   "published_at": "2026-12-30T22:37:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "23389019f2c52179e909b9c4755efa6abbbb5a3a",
+   "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+   "summary": [
+    "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 94 # Comments: 27"
    ],
    "source": "Hacker News",
    "url": "https://arxiv.org/abs/2612.40127",
@@ -79,7 +110,7 @@
    "id": "28cf78d8474bbfaece413d5002d0c90e68f8d4a9",
    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
    "summary": [
-    "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 93 # Comments: 23"
+    "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 142 # Comments: 51"
    ],
    "source": "Hacker News",
    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
@@ -92,7 +123,7 @@
    "id": "babbf24b7bcf6547a9335577ac0a8a1015f2b802",
    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
    "summary": [
-    "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 48 # Comments: 8"
+    "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 94 # Comments: 28"
    ],
    "source": "Hacker News",
    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
@@ -105,7 +136,7 @@
    "id": "7cf1e042a0e8544f0fab50cd983e051afdb3bbc8",
    "title": "Cryptography's Main-Character-Syndrome Problem",
    "summary": [
-    "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 81 # Comments: 14"
+    "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 132 # Comments: 64"
    ],
    "source": "Hacker News",
    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
@@ -115,23 +146,10 @@
    "related": []
   },
   {
-   "id": "3d5b7500a50faf40294ed134e98cd78f5fbf886e",
-   "title": "AI is taking away my vacation",
-   "summary": [
-    "Article URL: https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation Comments URL: https://news.ycombinator.com/item?id=51125001 Points: 7 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
-   "image": null,
-   "published_at": "2026-12-30T21:55:23Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "0b0c51291f08ce03f03c86faf49bd3b29458c196",
    "title": "RSS is the best social media network/platform/protocol, here's why",
    "summary": [
-    "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 255 # Comments: 90"
+    "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 314 # Comments: 123"
    ],
    "source": "Hacker News",
    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
@@ -141,87 +159,30 @@
    "related": []
   },
   {
-   "id": "c141d6cfdb6ebc4f7e08f5140f0bb41297ea5100",
-   "title": "Terminal Graphics Kit",
+   "id": "e05ecd6830d4f0858c0f835f062dc7a65300e58c",
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
    "summary": [
-    "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 72 # Comments: 38"
+    "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society.",
+    "The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”.“I apologize for language I used at a private event last summer.",
+    "It was totally dumb and wrong and that’s on me,” Wang posted on X. “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” Continue reading..."
    ],
-   "source": "Hacker News",
-   "url": "https://www.tgk.dev/",
-   "image": null,
-   "published_at": "2026-12-30T19:51:05Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+   "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
+   "published_at": "2026-12-30T19:53:28Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "7d7bad5e516b66e53291d7d87ea2ec05ae9de105",
-   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "id": "dfba3efbb9b9d192ca5525cc33d66a54a9d6241f",
+   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
    "summary": [
-    "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 72 # Comments: 49"
+    "Article URL: https://twitter.com/Scott_Helme/status/2138230239595503641 Comments URL: https://news.ycombinator.com/item?id=51122603 Points: 30 # Comments: 9"
    ],
    "source": "Hacker News",
-   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
    "image": null,
-   "published_at": "2026-12-30T19:38:51Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a2c79f09049c815763be7ee72e2437d3bbb5217b",
-   "title": "Past Imperfect: The art of telling the full story",
-   "summary": [
-    "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 33 # Comments: 5"
-   ],
-   "source": "Hacker News",
-   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-   "image": null,
-   "published_at": "2026-12-30T19:22:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9845a7a80348df957935cff1c9db7141286beaa9",
-   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-   "summary": [
-    "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 47 # Comments: 24"
-   ],
-   "source": "Hacker News",
-   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-   "image": null,
-   "published_at": "2026-12-30T19:16:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0e957bbf586c3435443fc840c84db96105aa0764",
-   "title": "My Dinner with Rasputin (1924)",
-   "summary": [
-    "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 45 # Comments: 15"
-   ],
-   "source": "Hacker News",
-   "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-   "image": null,
-   "published_at": "2026-12-30T19:16:23Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://chuck.is/usb-c/"
-    }
-   ]
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Which Linux distros are your favs?",
-   "summary": [
-    "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me.",
-    "I'm planning to try Arch too, what ones would you guys recommend?",
-    "Comments URL: https://news.ycombinator.com/item?id=51122670 Points: 58 # Comments: 111"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51122670",
-   "image": null,
-   "published_at": "2026-12-30T19:03:14Z",
+   "published_at": "2026-12-30T18:58:40Z",
    "category": "tech",
    "related": []
   },
@@ -239,15 +200,28 @@
    "related": []
   },
   {
-   "id": "ac0cc42c32388580a99440f71fd1184ecd5eb0f4",
-   "title": "Withings' reverses banning GrapheneOS after pressure",
+   "id": "ef85d7745547c34c385a0f1a1f75bc4304579e17",
+   "title": "Safety recall: Oru woodstove temperature monitors",
    "summary": [
-    "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 206 # Comments: 57"
+    "Article URL: https://www.getoru.com/recall#refund Comments URL: https://news.ycombinator.com/item?id=51121923 Points: 41 # Comments: 16"
    ],
    "source": "Hacker News",
-   "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+   "url": "https://www.getoru.com/recall#refund",
    "image": null,
-   "published_at": "2026-12-30T17:30:17Z",
+   "published_at": "2026-12-30T18:06:46Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "df0751f970661779eee4b8b509972dc560027611",
+   "title": "Down the USB-C rabbit hole",
+   "summary": [
+    "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 309 # Comments: 186"
+   ],
+   "source": "Hacker News",
+   "url": "https://chuck.is/usb-c/",
+   "image": null,
+   "published_at": "2026-12-30T17:21:28Z",
    "category": "tech",
    "related": []
   },
@@ -268,7 +242,7 @@
    "id": "b612e2aaf432ab3e3c97fcdd71732c11ebf8d8c8",
    "title": "Ladybird is now available for Windows",
    "summary": [
-    "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 815 # Comments: 408"
+    "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 906 # Comments: 449"
    ],
    "source": "Hacker News",
    "url": "https://ladybird.org/posts/windows-alpha/",
@@ -291,10 +265,23 @@
    "related": []
   },
   {
+   "id": "250f6ed8882903d1a4035b735dc760491511e222",
+   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "summary": [
+    "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 106 # Comments: 31"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "image": null,
+   "published_at": "2026-12-30T16:38:42Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "0b300c489c0916176039d1e461a0dae674e698a0",
    "title": "How LLMs work, an intuitive and visual guide",
    "summary": [
-    "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 626 # Comments: 132"
+    "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 730 # Comments: 162"
    ],
    "source": "Hacker News",
    "url": "https://www.jonathanlhuang.com/llms/",
@@ -307,7 +294,7 @@
    "id": "6396aec831b3eeb030dbd6e821708a582bad7712",
    "title": "Shrooms.md – recreational drugs for your agent",
    "summary": [
-    "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 340 # Comments: 112"
+    "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 392 # Comments: 128"
    ],
    "source": "Hacker News",
    "url": "https://github.com/xraymemory/shrooms.md",
@@ -354,6 +341,32 @@
    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
    "image": null,
    "published_at": "2026-12-30T15:27:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "08623cd07357843e6f38f2ac66870209727fe33a",
+   "title": "Concord: End-to-end encrypted communities on Nostr",
+   "summary": [
+    "Article URL: https://concordprotocol.org/ Comments URL: https://news.ycombinator.com/item?id=51119817 Points: 44 # Comments: 1"
+   ],
+   "source": "Hacker News",
+   "url": "https://concordprotocol.org/",
+   "image": null,
+   "published_at": "2026-12-30T15:14:09Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "22d883547dd57e3bdb8a6b42522aee64854eb2d0",
+   "title": "Who gets the moon's radio spectrum?",
+   "summary": [
+    "Article URL: https://spectrum.ieee.org/moon-radio-spectrum Comments URL: https://news.ycombinator.com/item?id=51119713 Points: 75 # Comments: 51"
+   ],
+   "source": "Hacker News",
+   "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+   "image": null,
+   "published_at": "2026-12-30T15:06:49Z",
    "category": "tech",
    "related": []
   },
@@ -552,19 +565,6 @@
    "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
    "image": null,
    "published_at": "2026-12-29T19:44:30Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "41573f55bd7d47c676ed0e00f5718ddc1e478f24",
-   "title": "Why nuclear startups are supersizing their small modular reactors",
-   "summary": [
-    "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-   "image": null,
-   "published_at": "2026-12-29T16:17:00Z",
    "category": "tech",
    "related": []
   }
