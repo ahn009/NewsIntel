@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T23:26:26.404209Z",
- "story_count": 39,
+ "generated_at": "2027-01-01T06:34:56.914826Z",
+ "story_count": 31,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,10 +24,95 @@
  },
  "stories": [
   {
+   "id": "c4b34e3ceeb1a77f2aa7dc972a02cfc4fb1d2f73",
+   "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+   "summary": [
+    "Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution.I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami.",
+    "The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique.I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right.",
+    "I also added Minecraft block and head integration for fun, along with some folding animations in case you've never made one of these before, so it's really easy."
+   ],
+   "source": "Hacker News",
+   "url": "https://henrygetz.github.io/PhotoBomb3D/",
+   "image": null,
+   "published_at": "2027-01-01T06:00:27Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "cae20b09c1f11bc86622e9744cc3158003fa2eb9",
+   "title": "The Joy of Kintsugi",
+   "summary": [
+    "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 31 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+   "image": null,
+   "published_at": "2027-01-01T04:28:53Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://fil-c.org/forks"
+    }
+   ]
+  },
+  {
+   "id": "e7f20616daed1ba125aab2ec5d7f9c2d97b73bc8",
+   "title": "The Rest Is Noise",
+   "summary": [
+    "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 20 # Comments: 3"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+   "image": null,
+   "published_at": "2027-01-01T01:23:40Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "81e0163d72d7150562f7e5bd57fde54441ee5beb",
+   "title": "Keeping SSH keys off my laptop",
+   "summary": [
+    "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 60 # Comments: 15"
+   ],
+   "source": "Hacker News",
+   "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+   "image": null,
+   "published_at": "2027-01-01T01:13:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e1352b931355d184e6424164f634212d73078c84",
+   "title": "The $25B Eigenvector (2006) [pdf]",
+   "summary": [
+    "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 85 # Comments: 31"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "image": null,
+   "published_at": "2027-01-01T00:33:49Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c57326451c252b6a953b3f4ea1f3be43aa3156c4",
+   "title": "The government squeezes in one more startup stake before 2027",
+   "summary": [
+    "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "image": null,
+   "published_at": "2027-01-01T00:27:13Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "0919f6cffa22003e775d48af090d90177a76eff8",
    "title": "Open Problems in History",
    "summary": [
-    "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 26 # Comments: 5"
+    "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 142 # Comments: 41"
    ],
    "source": "Hacker News",
    "url": "https://historyproblems.com/about",
@@ -37,23 +122,10 @@
    "related": []
   },
   {
-   "id": "b68c4a588697031c29cc25bf4c06c1e713670af6",
-   "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-   "summary": [
-    "Article URL: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/ Comments URL: https://news.ycombinator.com/item?id=51139488 Points: 6 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-   "image": null,
-   "published_at": "2026-12-31T22:13:04Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "d80a30cbf72e06e4e6ad9edc76055ccd12ef609c",
    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
    "summary": [
-    "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 50 # Comments: 22"
+    "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 175 # Comments: 119"
    ],
    "source": "Hacker News",
    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
@@ -66,7 +138,7 @@
    "id": "a7b59f0abf7ac6ae5ef104c6ad84c8a575effdd8",
    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
    "summary": [
-    "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 5 # Comments: 0"
+    "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 42 # Comments: 10"
    ],
    "source": "Hacker News",
    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
@@ -77,7 +149,7 @@
   },
   {
    "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Good Alternatives to Claude?",
+   "title": "Ask HN: Good alternatives to Claude?",
    "summary": [
     "OK, after recent events, I guess I'm going to deClaude.",
     "And that's without getting into the recent privacy breaches.Astra is currently ...",
@@ -91,41 +163,15 @@
    "related": []
   },
   {
-   "id": "ba74a8e8f40814a550ffbf66eefbdbe0545463f3",
-   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "id": "7747e53e5297e861c23d01fa97bf1dd4d205fa99",
+   "title": "Squid reveal a different evolutionary route to complex nervous systems",
    "summary": [
-    "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 230 # Comments: 99"
+    "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 45 # Comments: 0"
    ],
    "source": "Hacker News",
-   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
    "image": null,
-   "published_at": "2026-12-31T21:12:35Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "23490dee76fdd4c8a58a23bea6c40557d640c346",
-   "title": "No One Knows What's Coming",
-   "summary": [
-    "Article URL: https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/ Comments URL: https://news.ycombinator.com/item?id=51138678 Points: 10 # Comments: 1"
-   ],
-   "source": "Hacker News",
-   "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-   "image": null,
-   "published_at": "2026-12-31T21:00:27Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "985e3526496b0edf285159846d31399cbb1788dd",
-   "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-   "summary": [
-    "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 43 # Comments: 9"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-   "image": null,
-   "published_at": "2026-12-31T20:11:10Z",
+   "published_at": "2026-12-31T21:37:17Z",
    "category": "tech",
    "related": []
   },
@@ -143,15 +189,54 @@
    "related": []
   },
   {
-   "id": "e012674e35269f48a86b406c8a70c7b05c3251c1",
-   "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+   "id": "6377a49918f2ec7c67e3c8a1bd0224da5f521aa0",
+   "title": "Humans will walk on the moon again before HS2 is finished",
    "summary": [
-    "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 79 # Comments: 13"
+    "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 75 # Comments: 84"
    ],
    "source": "Hacker News",
-   "url": "https://orlp.net/blog/anchorsort/",
+   "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
    "image": null,
-   "published_at": "2026-12-31T19:20:25Z",
+   "published_at": "2026-12-31T19:26:24Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "89121f33ffdff5b5ba928f4c6fcc771b0ac98238",
+   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+   "summary": [
+    "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 191 # Comments: 30"
+   ],
+   "source": "Hacker News",
+   "url": "https://thelastshelf.org/",
+   "image": null,
+   "published_at": "2026-12-31T19:19:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
+   "title": "Optimus Gen 3 plays soccer [video]",
+   "summary": [
+    "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 62 # Comments: 50"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+   "image": null,
+   "published_at": "2026-12-31T19:00:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "7d83241206c0d53f7dc6e3910d8a45dd73c3bbd5",
+   "title": "Bliss lies on the other side of boredom",
+   "summary": [
+    "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 48 # Comments: 4"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.henrikkarlsson.xyz/p/boredom",
+   "image": null,
+   "published_at": "2026-12-31T18:36:08Z",
    "category": "tech",
    "related": []
   },
@@ -159,7 +244,7 @@
    "id": "90f724a692a382dd8272e65b809ca641883bb692",
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "summary": [
-    "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 424 # Comments: 92"
+    "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 753 # Comments: 183"
    ],
    "source": "Hacker News",
    "url": "https://river.ai/river-1-base",
@@ -195,29 +280,10 @@
    "related": []
   },
   {
-   "id": "0da21465f344116e1dd9bb59af316fc715f1c3e8",
-   "title": "Nimony 6.0.0 – The final evolution of Nim",
-   "summary": [
-    "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 136 # Comments: 37"
-   ],
-   "source": "Hacker News",
-   "url": "https://nimony.org/version_6_0_0.html",
-   "image": null,
-   "published_at": "2026-12-31T16:39:45Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://fil-c.org/forks"
-    }
-   ]
-  },
-  {
    "id": "30ad3e9051d1066c6ad2d017784ce5c03e0f7792",
    "title": "Claude Sift Beacon Evidence",
    "summary": [
-    "https://x.com/DavidRBellamy/status/2138458339247833340Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:https://www.tomshardware.com/tech-industry/cyber-security/cl...",
-    "Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 555 # Comments: 520"
+    "Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 801 # Comments: 601"
    ],
    "source": "Hacker News",
    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
@@ -236,19 +302,6 @@
    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
    "image": null,
    "published_at": "2026-12-31T16:10:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e466802c392dd86b1319b144c2382a8cfbbfccb7",
-   "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-   "summary": [
-    "Article URL: https://alexalejandre.com/interviews/doug-moen/ Comments URL: https://news.ycombinator.com/item?id=51134572 Points: 16 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://alexalejandre.com/interviews/doug-moen/",
-   "image": null,
-   "published_at": "2026-12-31T16:03:25Z",
    "category": "tech",
    "related": []
   },
@@ -280,54 +333,15 @@
    "related": []
   },
   {
-   "id": "4ec137916908a6738aa933796649e2d3fa7cc596",
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "id": "e60b7534b92134fc81d79a50aefe33e78df1fb73",
+   "title": "Home Assistant, beyond the light switch",
    "summary": [
-    "https://github.com/openai/codex/issues/71902https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1240 # Comments: 443"
+    "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 148 # Comments: 81"
    ],
    "source": "Hacker News",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "url": "https://dr-knz.net/ha/",
    "image": null,
-   "published_at": "2026-12-31T15:01:25Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e7fdec104e3c00cbfb76e649e10b08eab4602049",
-   "title": "Niri 26.12 Released",
-   "summary": [
-    "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 166 # Comments: 77"
-   ],
-   "source": "Hacker News",
-   "url": "https://lwn.net/Articles/1117144/",
-   "image": null,
-   "published_at": "2026-12-31T14:58:42Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7d747892f22d37410d6169bc0b07660496ddf162",
-   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-   "summary": [
-    "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 392 # Comments: 248"
-   ],
-   "source": "Hacker News",
-   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-   "image": null,
-   "published_at": "2026-12-31T14:48:13Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "fd82ef929fc634e37f1215247ef93d8f246e24bb",
-   "title": "\"Good Enough\" Local Inference on Mac",
-   "summary": [
-    "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 235 # Comments: 143"
-   ],
-   "source": "Hacker News",
-   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-   "image": null,
-   "published_at": "2026-12-31T14:04:36Z",
+   "published_at": "2026-12-31T14:51:14Z",
    "category": "tech",
    "related": []
   },
@@ -356,7 +370,7 @@
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-   "image": "https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=140&quality=85&auto=format&fit=max&s=caea834b3f10edb78a3316ad2aeeb44f",
+   "image": "https://i.guim.co.uk/img/media/c841d9e34c3c5f4d74f4ada842fad223d62f692e/523_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f913050c8112f693274ccabb65e23774",
    "published_at": "2026-12-31T12:00:49Z",
    "category": "tech",
    "related": []
@@ -400,7 +414,7 @@
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
-   "image": "https://i.guim.co.uk/img/media/6339eb1839724bd640c3f80f362ef70c52d3e81a/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9f1e3e7405caeb87e2016e896b476c9c",
+   "image": "https://i.guim.co.uk/img/media/69ab14eb809b7281952206dcf2d7a1a562ef77d6/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=e8e6e56e14dcbe60b45f52f9431d9d71",
    "published_at": "2026-12-31T02:25:54Z",
    "category": "tech",
    "related": []
@@ -430,128 +444,6 @@
    "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
    "image": null,
    "published_at": "2026-12-30T18:49:46Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6fa5a4bed364a5acd9bc1e5be0f2919996a317db",
-   "title": "The worst hacks, breaches, and cyberattacks of 2026",
-   "summary": [
-    "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-   "image": null,
-   "published_at": "2026-12-30T17:05:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c4d1c78129db2d7ef761f9e2fa2fde20a97254c1",
-   "title": "Geothermal promises to start reshaping the grid in 2027",
-   "summary": [
-    "Geothermal power made big strides in the past year, setting it up for a big 2027."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-   "image": null,
-   "published_at": "2026-12-30T16:45:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3dfcfe52c9671ffbd61f3c0a37454ece84cd8513",
-   "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-   "summary": [
-    "While both have plenty to offer, there are differences that could make one a better fit than the other for you."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-   "image": null,
-   "published_at": "2026-12-30T15:43:18Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d415fc49f8085a1794d3b6fbe58a21970524a6a8",
-   "title": "How to get the AI pop-ups in your Google Docs to go away",
-   "summary": [
-    "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-   "image": null,
-   "published_at": "2026-12-30T15:27:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "9fd67145a1d66381d6c45ecd6f7708f6a3efd397",
-   "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
-   "summary": [
-    "​The gaming stories that captured your imagination in 2026 were often as surprising as the games themselves• Don’t get Pushing Buttons delivered to your inbox?",
-    "As is tradition, we’re rounding out the year by rounding up the Guardian’s most-read gaming stories of 2026.",
-    "By contrast, even after many years, I still can’t divine which Guardian games stories will take off."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
-   "image": "https://i.guim.co.uk/img/media/f0808be0d4f0562f0319900ccd5cd93f6e50401f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bfa5dc6017c2716a22fc792ac14e71bb",
-   "published_at": "2026-12-30T15:00:24Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e2dd71b0bdfb0ce1f113087304da595a2073100d",
-   "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-   "summary": [
-    "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
-    "Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-   "image": null,
-   "published_at": "2026-12-30T15:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "682a3d25eb86fd19287fe2ca82c5de68b300fea8",
-   "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-   "summary": [
-    "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’Get our breaking news email, free app or daily news podcastAustralia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year.Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring “AI the Australian way”."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-   "image": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=140&quality=85&auto=format&fit=max&s=c6ffffd90ea8ba9566ec56f14c4d5c96",
-   "published_at": "2026-12-30T14:00:25Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "782e88b45adc2b975f34d43b6d851fe3cd278dca",
-   "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-   "summary": [
-    "The AI boom has completely changed life in San Francisco, especially for job seekersRecently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do.",
-    "I passed on another listing to walk a robot dog because I didn’t feel like commuting.This is what the job hunt in San Francisco looks like in 2026.",
-    "When I left the city and my full-time reporting job for a master’s program in Paris in 2024, I didn’t realize I’d picked one of the most consequential stretches in history to step out of the US job market, and San Francisco."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-   "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&quality=85&auto=format&fit=max&s=2f6c02d2c546fc96117b01fda16cadf4",
-   "published_at": "2026-12-30T12:00:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
-   "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-   "summary": [
-    "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptopsNext year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said.Mustafa Suleyman, the chief executive of Microsoft AI and the co-founder of Deepmind, who has worked in AI for 17 years, said he was feeling “deeply shaken by what we’re seeing” as AI capabilities advanced more rapidly than humans’ ability to contain them."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-   "image": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=140&quality=85&auto=format&fit=max&s=a0bc5c7c531c09a4ca5427a94b101416",
-   "published_at": "2026-12-30T11:46:55Z",
    "category": "tech",
    "related": []
   }
