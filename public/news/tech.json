@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T15:44:21.511464Z",
- "story_count": 32,
+ "generated_at": "2027-01-01T22:08:29.586859Z",
+ "story_count": 36,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,19 +20,196 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
   {
-   "id": "f992ad5734a25d7f2e2acf56001ab18656bd5a44",
-   "title": "We exposed customer account details on December 30",
+   "id": "42bdcfd11a33dfcc0de3ad1b89c758c1883f2cbb",
+   "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
    "summary": [
-    "Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 8 # Comments: 0"
+    "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0"
    ],
    "source": "Hacker News",
-   "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+   "url": "https://www.heliosinc.ai/engineer",
    "image": null,
-   "published_at": "2027-01-01T15:11:12Z",
+   "published_at": "2027-01-01T21:00:50Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "16424d3f7c685a39bf9576ddc92df9922b440e90",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "summary": [
+    "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 36 # Comments: 8"
+   ],
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "image": null,
+   "published_at": "2027-01-01T20:54:03Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "3e191d259feed0d1974337339fbce4a0224f39cc",
+   "title": "Math Skill Trees",
+   "summary": [
+    "Article URL: https://mathy.game/skill-trees Comments URL: https://news.ycombinator.com/item?id=51152027 Points: 5 # Comments: 0"
+   ],
+   "source": "Hacker News",
+   "url": "https://mathy.game/skill-trees",
+   "image": null,
+   "published_at": "2027-01-01T20:53:05Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "72ae3dd8e13c0b477a10d62890c7a971ff7a069f",
+   "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+   "summary": [
+    "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 55 # Comments: 10"
+   ],
+   "source": "Hacker News",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "image": null,
+   "published_at": "2027-01-01T20:14:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "62847ff438bde87aabd8bb31b0fa90734c6c5bfb",
+   "title": "Fil-C's Legacy Capability Models",
+   "summary": [
+    "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 36 # Comments: 2"
+   ],
+   "source": "Hacker News",
+   "url": "https://fil-c.org/legacy_capability_models",
+   "image": null,
+   "published_at": "2027-01-01T20:03:12Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: Print Magazines Worth Supporting?",
+   "summary": [
+    "In an effort to reduce screen time, I’d like to subscribe to some print magazines.",
+    "It seems print magazines these days are mostly advertising.",
+    "Would love any recommendations for monthly or quarterly subscriptions you all find interesting."
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51149801",
+   "image": null,
+   "published_at": "2027-01-01T18:06:48Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ade22c93c6bf09853bd638108e3629805db6ee3a",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "summary": [
+    "Quitting social media is easier said than done.",
+    "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "image": null,
+   "published_at": "2027-01-01T18:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a3ddbb634769e803d744c0bf20d0f8fa3bdcfd5b",
+   "title": "SpaceX takes ownership of all inputs to Grok",
+   "summary": [
+    "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 223 # Comments: 62"
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/Senerman/status/2138786177440219534",
+   "image": null,
+   "published_at": "2027-01-01T17:37:41Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "6e41c9fcf626ce60ea402a137e4804061f95fef6",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "summary": [
+    "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "image": null,
+   "published_at": "2027-01-01T17:00:00Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "511a81fa11bcde73140023bf249fe4b7f25fd2d0",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "summary": [
+    "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 210 # Comments: 68"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "image": null,
+   "published_at": "2027-01-01T16:38:30Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a3aed719146130e75909420d6bde821ed6828b82",
+   "title": "Chongqing on Cyberpunk 35mm",
+   "summary": [
+    "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 171 # Comments: 44"
+   ],
+   "source": "Hacker News",
+   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "image": null,
+   "published_at": "2027-01-01T16:32:13Z",
+   "category": "tech",
+   "related": [
+    {
+     "source": "Hacker News",
+     "url": "https://microsoft.github.io/TRELLIS.3/"
+    }
+   ]
+  },
+  {
+   "id": "bf144c40343ef7a4cabe11fe4a36ed1d089893ce",
+   "title": "Crusader Kings III and AI Use",
+   "summary": [
+    "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 91 # Comments: 121"
+   ],
+   "source": "Hacker News",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "image": null,
+   "published_at": "2027-01-01T16:24:32Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8430610fe0ae766ce3933502a763a25e9cc40dcc",
+   "title": "What if the bottleneck is software demand, not supply?",
+   "summary": [
+    "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 341 # Comments: 362"
+   ],
+   "source": "Hacker News",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "image": null,
+   "published_at": "2027-01-01T15:43:02Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "0d418c92aa20eeaadc65895a2e250d7512a14e00",
+   "title": "The frustrations of Show HN in the AI age",
+   "summary": [
+    "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 229 # Comments: 153"
+   ],
+   "source": "Hacker News",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "image": null,
+   "published_at": "2027-01-01T15:42:20Z",
    "category": "tech",
    "related": []
   },
@@ -40,12 +217,66 @@
    "id": "5ffcdbc4e94886d9ff7667f882872837301e0c01",
    "title": "Public Domain Day 2027 in Literature",
    "summary": [
-    "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 4 # Comments: 1"
+    "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 160 # Comments: 29"
    ],
    "source": "Hacker News",
    "url": "https://standardebooks.org/blog/public-domain-day-2027",
    "image": null,
    "published_at": "2027-01-01T15:09:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c988cf4f6af06b955c44fe67e1c73d078c939aac",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "summary": [
+    "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 415 # Comments: 357"
+   ],
+   "source": "Hacker News",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "image": null,
+   "published_at": "2027-01-01T15:04:49Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "d78118109f334a6e6891bc5e7307f100de85643a",
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "summary": [
+    "What are the rest of us supposed to glean from them?"
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "image": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=8043f94f98550b22cc4a3dfeddc45f0b",
+   "published_at": "2027-01-01T15:00:23Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a757624a711ab849099eec1ade49a286a1b27189",
+   "title": "Inside the lobbying war over the US AI laws",
+   "summary": [
+    "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers sayThe billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom.",
+    "SB 7 will hurt my business & my customers.",
+    "We can’t afford it,” said one of Gavin Newsom.Dozens of these billboards blanketed Interstate 80, between the Bay Area and Sacramento, during the summer of 2025."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "image": "https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=140&quality=85&auto=format&fit=max&s=a4c0ec4c5769fea753a04681dfea4e83",
+   "published_at": "2027-01-01T15:00:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6",
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "summary": [
+    "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testingChina has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact.The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=140&quality=85&auto=format&fit=max&s=3e099255f637154dc7c60d2ab91e10f4",
+   "published_at": "2027-01-01T14:11:33Z",
    "category": "tech",
    "related": []
   },
@@ -63,59 +294,29 @@
    "related": []
   },
   {
-   "id": "920cd992dcd1d9864a46d10cad422fdf2475dc3c",
-   "title": "My ears are getting worse and disk space is getting more expensive",
+   "id": "e5001ce3a918a2629e6a26e3040ffbc56b5f6735",
+   "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
    "summary": [
-    "Article URL: https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/ Comments URL: https://news.ycombinator.com/item?id=51146258 Points: 20 # Comments: 5"
-   ],
-   "source": "Hacker News",
-   "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
-   "image": null,
-   "published_at": "2027-01-01T12:56:14Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "095f8c565d7310180c2d739306bc03f740a50d9c",
-   "title": "localhost has automatic subdomains",
-   "summary": [
-    "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 297 # Comments: 63"
-   ],
-   "source": "Hacker News",
-   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-   "image": null,
-   "published_at": "2027-01-01T12:46:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a81ef920a56e0eed577abb76772c2eb88e0898a4",
-   "title": "How not to release historic source code (2024)",
-   "summary": [
-    "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 56 # Comments: 13"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-   "image": null,
-   "published_at": "2027-01-01T12:23:28Z",
-   "category": "tech",
-   "related": [
-    {
-     "source": "Hacker News",
-     "url": "https://www.notrace.how/"
-    }
-   ]
-  },
-  {
-   "id": "c425ecf7cb62b701bd1bc5e7f98c79aee1c2b405",
-   "title": "US school group that educates children using AI prepares to open London branch",
-   "summary": [
-    "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027.Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation."
+    "Tutus used to get caught in the wheels of Suzie Birchwood’s chair.",
+    "Pushing against the chair to stand, she stretches her body into long lines that would be the envy of an able-bodied ballet dancer."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-   "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3",
-   "published_at": "2027-01-01T12:00:19Z",
+   "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+   "image": "https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=140&quality=85&auto=format&fit=max&s=58ed05515c2e970f41d106659b8a26b1",
+   "published_at": "2027-01-01T14:00:20Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "fd7000602dea3fcd7ffc9dae382c4d8e7594b7c6",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "summary": [
+    "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with."
+   ],
+   "source": "Hacker News",
+   "url": "https://ooopsie.dev/",
+   "image": null,
+   "published_at": "2027-01-01T13:29:19Z",
    "category": "tech",
    "related": []
   },
@@ -129,19 +330,6 @@
    "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
    "image": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ee26a8381b8000f03148eb059655946a",
    "published_at": "2027-01-01T11:00:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "249e559107cd12e28525f35bfa2d183cdf76c34f",
-   "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-   "summary": [
-    "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 48 # Comments: 14"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/ianchitdas/Cadence",
-   "image": null,
-   "published_at": "2027-01-01T10:46:35Z",
    "category": "tech",
    "related": []
   },
@@ -161,32 +349,6 @@
    "related": []
   },
   {
-   "id": "5149b68ba3af82fea86ff95732fb99623197b31e",
-   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-   "summary": [
-    "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 210 # Comments: 64"
-   ],
-   "source": "Hacker News",
-   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-   "image": null,
-   "published_at": "2027-01-01T08:13:18Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "32cc0a7aa8e26327fb13a10b71537b4f1fce4c12",
-   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-   "summary": [
-    "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 796 # Comments: 190"
-   ],
-   "source": "Hacker News",
-   "url": "https://github.com/openai/codex/issues/71902",
-   "image": null,
-   "published_at": "2027-01-01T07:21:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "8c7d81125f5fdda09709e345060a188fe36a24c9",
    "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
    "summary": [
@@ -200,28 +362,17 @@
    "related": []
   },
   {
-   "id": "e147d5792052ba61273f80a3140d02eeaa4c74be",
-   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "id": "04bb3262a012a693b476f0661b3df5a1b80c3539",
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
    "summary": [
-    "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 379 # Comments: 115"
+    "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economyThe coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US.",
+    "As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise.This is the consensus view from financial experts.",
+    "After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading..."
    ],
-   "source": "Hacker News",
-   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-   "image": null,
-   "published_at": "2027-01-01T05:54:22Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "81e0163d72d7150562f7e5bd57fde54441ee5beb",
-   "title": "Keeping SSH keys off my laptop",
-   "summary": [
-    "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 186 # Comments: 84"
-   ],
-   "source": "Hacker News",
-   "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-   "image": null,
-   "published_at": "2027-01-01T01:13:03Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "image": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&quality=85&auto=format&fit=max&s=e761fe937f13686e827a5437b11d5314",
+   "published_at": "2027-01-01T05:00:10Z",
    "category": "tech",
    "related": []
   },
@@ -239,47 +390,6 @@
    "related": []
   },
   {
-   "id": "0919f6cffa22003e775d48af090d90177a76eff8",
-   "title": "Open Problems in History",
-   "summary": [
-    "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 203 # Comments: 53"
-   ],
-   "source": "Hacker News",
-   "url": "https://historyproblems.com/about",
-   "image": null,
-   "published_at": "2026-12-31T22:28:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Good alternatives to Claude?",
-   "summary": [
-    "OK, after recent events, I guess I'm going to deClaude.",
-    "And that's without getting into the recent privacy breaches.Astra is currently ...",
-    "OK, but not as good as Opus 5.5, I guess."
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51139409",
-   "image": null,
-   "published_at": "2026-12-31T22:05:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7747e53e5297e861c23d01fa97bf1dd4d205fa99",
-   "title": "Squid reveal a different evolutionary route to complex nervous systems",
-   "summary": [
-    "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 147 # Comments: 24"
-   ],
-   "source": "Hacker News",
-   "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-   "image": null,
-   "published_at": "2026-12-31T21:37:17Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "c0d9030908fd4312ba522657eb2660216d2b365e",
    "title": "AI is coming up with math that even experts find strange",
    "summary": [
@@ -289,32 +399,6 @@
    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
    "image": null,
    "published_at": "2026-12-31T19:27:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "6377a49918f2ec7c67e3c8a1bd0224da5f521aa0",
-   "title": "Humans will walk on the Moon again before HS2 is finished",
-   "summary": [
-    "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 141 # Comments: 204"
-   ],
-   "source": "Hacker News",
-   "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-   "image": null,
-   "published_at": "2026-12-31T19:26:24Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "89121f33ffdff5b5ba928f4c6fcc771b0ac98238",
-   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-   "summary": [
-    "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 833 # Comments: 183"
-   ],
-   "source": "Hacker News",
-   "url": "https://thelastshelf.org/",
-   "image": null,
-   "published_at": "2026-12-31T19:19:02Z",
    "category": "tech",
    "related": []
   },
@@ -424,36 +508,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
    "image": "https://i.guim.co.uk/img/media/c841d9e34c3c5f4d74f4ada842fad223d62f692e/523_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f913050c8112f693274ccabb65e23774",
    "published_at": "2026-12-31T12:00:49Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "046da2f4f6241a7227be5b93450ff30871a0e46f",
-   "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-   "summary": [
-    "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world warThe Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm.",
-    "The crew and scientists onboard are preparing to study chemical weapons dumped at sea after the second world war and their long-term impact on the ecosystem.",
-    "A probe stands ready to be submerged, as does a sediment tray swaying from a crane.Then someone spots two white contrails cutting across the sky. “Jamming is under way,” a distorted voice announces from the bridge through a loudspeaker."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
-   "image": "https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=140&quality=85&auto=format&fit=max&s=71cbf2ee9e0e4ea786aa749eb58340b4",
-   "published_at": "2026-12-31T10:00:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "07f34b85bdd79e344078a54e94abf75ce87261ed",
-   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-   "summary": [
-    "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power.",
-    "To be the one who gets to share an amazing story.Simon Rich did it to save our souls.",
-    "Terrified, Rich decided to warn the world about the mortal peril into which it’s now pitched."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-   "image": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=140&quality=85&auto=format&fit=max&s=96cb6e84e7341de7864c3b03a964dcc5",
-   "published_at": "2026-12-31T05:00:44Z",
    "category": "tech",
    "related": []
   }

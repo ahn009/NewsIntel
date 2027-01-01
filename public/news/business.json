@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T15:44:21.511792Z",
- "story_count": 11,
+ "generated_at": "2027-01-01T22:08:29.587264Z",
+ "story_count": 7,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,7 +20,7 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
   {
@@ -115,58 +115,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
    "image": "https://i.guim.co.uk/img/media/d6634a2330941253261eb901a8615011fa710a39/400_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=5c3bcf9d5cce4ea40f79b2ecc0a0c889",
    "published_at": "2026-12-31T11:00:48Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "8bd85bdd88e39bbf8f00db6b57973ddf96686c3d",
-   "title": "Household energy bills forecast to fall in spring - but by just 1%",
-   "summary": [
-    "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T09:21:59Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "9768d9f23619afeef2ea11198b0431e49e641d4e",
-   "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-   "summary": [
-    "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers“It has been a nightmare,” says Jane."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
-   "image": "https://i.guim.co.uk/img/media/84fdbf3656c169746d1433f849b4b15246ab7b9c/500_29_3244_2597/master/3244.jpg?width=140&quality=85&auto=format&fit=max&s=d5c4478031a46b63c9d327fae2c4035e",
-   "published_at": "2026-12-31T09:00:46Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "5973b503032d06ef08ee33ffae9308bedbe57a41",
-   "title": "Bet365 boss gets £276m payout but profits fall",
-   "summary": [
-    "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T08:11:04Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "79952f4178171f0df6ee354bbecdd753c1c13cf0",
-   "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-   "summary": [
-    "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heardGreece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections.Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful to Greece’s interests and national security."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-   "image": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=140&quality=85&auto=format&fit=max&s=3da5f63146221fd0e495e2f7973dfe7b",
-   "published_at": "2026-12-31T06:00:43Z",
    "category": "business",
    "related": []
   }

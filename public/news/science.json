@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T15:44:21.511945Z",
- "story_count": 22,
+ "generated_at": "2027-01-01T22:08:29.587440Z",
+ "story_count": 16,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -20,9 +20,48 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
+  "https://www.espn.com/espn/rss/news": "ok"
  },
  "stories": [
+  {
+   "id": "e62388aba1db469976069f63b3f1deaf8d152ce2",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "summary": [
+    "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T19:31:21Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "a7749593784f4e0f7426c8bd79b35336541a419c",
+   "title": "Kashmir avalanches kill at least 72 people",
+   "summary": [
+    "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T18:29:39Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "07c35b44f1c17b1529248536a29c866adf80e484",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "summary": [
+    "Search and rescue operations are taking place after avalanches struck a valley."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T17:44:05Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "31d5823e014c1b5ff9ab49b6501aed020252b960",
    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
@@ -33,19 +72,6 @@
    "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2027-01-01T15:42:07Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "07c35b44f1c17b1529248536a29c866adf80e484",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "summary": [
-    "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T15:17:33Z",
    "category": "science",
    "related": []
   },
@@ -89,32 +115,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
    "image": null,
    "published_at": "2027-01-01T12:53:41Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "e62388aba1db469976069f63b3f1deaf8d152ce2",
-   "title": "Storm Eric brings snow and ice warnings for parts of UK",
-   "summary": [
-    "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T12:47:33Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "a7749593784f4e0f7426c8bd79b35336541a419c",
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "summary": [
-    "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T11:53:42Z",
    "category": "science",
    "related": []
   },
@@ -235,86 +235,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
    "image": null,
    "published_at": "2026-12-31T10:27:35Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "695000c0a34584acc883a2396a54a406ca784bb9",
-   "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
-   "summary": [
-    "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land.",
-    "Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
-   "image": null,
-   "published_at": "2026-12-31T09:07:41Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "a4596e44aa19eb8960dd60925585a423c8bb102f",
-   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-   "summary": [
-    "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T06:52:41Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "57fe0ed7d23c246c353840c2a7584c61679a6819",
-   "title": "Astronaut wants to inspire more girls into space",
-   "summary": [
-    "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T06:14:43Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "abe04bb9b570166ff01eb0da448b18c68a00d491",
-   "title": "What hit the headlines in Sussex this year?",
-   "summary": [
-    "Here are some of Sussex's biggest stories of 2026."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T06:13:34Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "38c60890cae6da0c29351bc3c3273fba3d295fe8",
-   "title": "How heatwaves are causing mass fish deaths",
-   "summary": [
-    "More than half of fish deaths incidents are over the summer: what might more heat mean for them?"
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T06:10:39Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "96b73c2568f6da9933f7304a3bcf928fabd61d94",
-   "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
-   "summary": [
-    "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases.",
-    "The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
-   "image": null,
-   "published_at": "2026-12-31T04:05:50Z",
    "category": "science",
    "related": []
   }
