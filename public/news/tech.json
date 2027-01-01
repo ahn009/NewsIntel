@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T06:34:56.914826Z",
- "story_count": 31,
+ "generated_at": "2027-01-01T15:44:21.511464Z",
+ "story_count": 32,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,48 +24,191 @@
  },
  "stories": [
   {
-   "id": "c4b34e3ceeb1a77f2aa7dc972a02cfc4fb1d2f73",
-   "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+   "id": "f992ad5734a25d7f2e2acf56001ab18656bd5a44",
+   "title": "We exposed customer account details on December 30",
    "summary": [
-    "Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution.I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami.",
-    "The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique.I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right.",
-    "I also added Minecraft block and head integration for fun, along with some folding animations in case you've never made one of these before, so it's really easy."
+    "Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 8 # Comments: 0"
    ],
    "source": "Hacker News",
-   "url": "https://henrygetz.github.io/PhotoBomb3D/",
+   "url": "https://37signals.com/notice/2026-12-30/post-mortem",
    "image": null,
-   "published_at": "2027-01-01T06:00:27Z",
+   "published_at": "2027-01-01T15:11:12Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "cae20b09c1f11bc86622e9744cc3158003fa2eb9",
-   "title": "The Joy of Kintsugi",
+   "id": "5ffcdbc4e94886d9ff7667f882872837301e0c01",
+   "title": "Public Domain Day 2027 in Literature",
    "summary": [
-    "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 31 # Comments: 4"
+    "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 4 # Comments: 1"
    ],
    "source": "Hacker News",
-   "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+   "url": "https://standardebooks.org/blog/public-domain-day-2027",
    "image": null,
-   "published_at": "2027-01-01T04:28:53Z",
+   "published_at": "2027-01-01T15:09:29Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "9b29e9cfd2be5db6f34c387b3d1be213c0eda560",
+   "title": "Black Box: The Chatbots | The Line | Episode 5",
+   "summary": [
+    "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line?"
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+   "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+   "published_at": "2027-01-01T14:00:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "920cd992dcd1d9864a46d10cad422fdf2475dc3c",
+   "title": "My ears are getting worse and disk space is getting more expensive",
+   "summary": [
+    "Article URL: https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/ Comments URL: https://news.ycombinator.com/item?id=51146258 Points: 20 # Comments: 5"
+   ],
+   "source": "Hacker News",
+   "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+   "image": null,
+   "published_at": "2027-01-01T12:56:14Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "095f8c565d7310180c2d739306bc03f740a50d9c",
+   "title": "localhost has automatic subdomains",
+   "summary": [
+    "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 297 # Comments: 63"
+   ],
+   "source": "Hacker News",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "image": null,
+   "published_at": "2027-01-01T12:46:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "a81ef920a56e0eed577abb76772c2eb88e0898a4",
+   "title": "How not to release historic source code (2024)",
+   "summary": [
+    "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 56 # Comments: 13"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+   "image": null,
+   "published_at": "2027-01-01T12:23:28Z",
    "category": "tech",
    "related": [
     {
      "source": "Hacker News",
-     "url": "https://fil-c.org/forks"
+     "url": "https://www.notrace.how/"
     }
    ]
   },
   {
-   "id": "e7f20616daed1ba125aab2ec5d7f9c2d97b73bc8",
-   "title": "The Rest Is Noise",
+   "id": "c425ecf7cb62b701bd1bc5e7f98c79aee1c2b405",
+   "title": "US school group that educates children using AI prepares to open London branch",
    "summary": [
-    "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 20 # Comments: 3"
+    "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027.Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+   "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3",
+   "published_at": "2027-01-01T12:00:19Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "812341a1e9bc2e597adb6305da640338021dee30",
+   "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+   "summary": [
+    "And the trend is only expected to continue in 2027, according to industry analysts and the companies that operate those marketplaces."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+   "image": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ee26a8381b8000f03148eb059655946a",
+   "published_at": "2027-01-01T11:00:17Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "249e559107cd12e28525f35bfa2d183cdf76c34f",
+   "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+   "summary": [
+    "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 48 # Comments: 14"
    ],
    "source": "Hacker News",
-   "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+   "url": "https://github.com/ianchitdas/Cadence",
    "image": null,
-   "published_at": "2027-01-01T01:23:40Z",
+   "published_at": "2027-01-01T10:46:35Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "256681961908e2f33c95cab8976394f3182e4f2b",
+   "title": "The iPhone is turning 20: share your memories",
+   "summary": [
+    "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memoriesThe iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world.",
+    "More than three billion units have sold since its launch – and it’s not unlikely that you’re using one to read this.To mark 20 years of the iPhone, we’d like to hear your memories.",
+    "Has your relationship with your phone changed over time?"
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+   "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=c57c70be21536994b0d04eb6f280498e",
+   "published_at": "2027-01-01T09:00:16Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "5149b68ba3af82fea86ff95732fb99623197b31e",
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "summary": [
+    "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 210 # Comments: 64"
+   ],
+   "source": "Hacker News",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "image": null,
+   "published_at": "2027-01-01T08:13:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "32cc0a7aa8e26327fb13a10b71537b4f1fce4c12",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "summary": [
+    "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 796 # Comments: 190"
+   ],
+   "source": "Hacker News",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "image": null,
+   "published_at": "2027-01-01T07:21:10Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "8c7d81125f5fdda09709e345060a188fe36a24c9",
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "summary": [
+    "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacityBritain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said.MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=3bcde5132664a15b3c944df2bda83dec",
+   "published_at": "2027-01-01T06:00:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "e147d5792052ba61273f80a3140d02eeaa4c74be",
+   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "summary": [
+    "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 379 # Comments: 115"
+   ],
+   "source": "Hacker News",
+   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+   "image": null,
+   "published_at": "2027-01-01T05:54:22Z",
    "category": "tech",
    "related": []
   },
@@ -73,25 +216,12 @@
    "id": "81e0163d72d7150562f7e5bd57fde54441ee5beb",
    "title": "Keeping SSH keys off my laptop",
    "summary": [
-    "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 60 # Comments: 15"
+    "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 186 # Comments: 84"
    ],
    "source": "Hacker News",
    "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
    "image": null,
    "published_at": "2027-01-01T01:13:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e1352b931355d184e6424164f634212d73078c84",
-   "title": "The $25B Eigenvector (2006) [pdf]",
-   "summary": [
-    "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 85 # Comments: 31"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-   "image": null,
-   "published_at": "2027-01-01T00:33:49Z",
    "category": "tech",
    "related": []
   },
@@ -112,38 +242,12 @@
    "id": "0919f6cffa22003e775d48af090d90177a76eff8",
    "title": "Open Problems in History",
    "summary": [
-    "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 142 # Comments: 41"
+    "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 203 # Comments: 53"
    ],
    "source": "Hacker News",
    "url": "https://historyproblems.com/about",
    "image": null,
    "published_at": "2026-12-31T22:28:34Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "d80a30cbf72e06e4e6ad9edc76055ccd12ef609c",
-   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-   "summary": [
-    "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 175 # Comments: 119"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-   "image": null,
-   "published_at": "2026-12-31T22:05:10Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "a7b59f0abf7ac6ae5ef104c6ad84c8a575effdd8",
-   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-   "summary": [
-    "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 42 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-   "image": null,
-   "published_at": "2026-12-31T22:05:00Z",
    "category": "tech",
    "related": []
   },
@@ -166,7 +270,7 @@
    "id": "7747e53e5297e861c23d01fa97bf1dd4d205fa99",
    "title": "Squid reveal a different evolutionary route to complex nervous systems",
    "summary": [
-    "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 45 # Comments: 0"
+    "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 147 # Comments: 24"
    ],
    "source": "Hacker News",
    "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
@@ -190,9 +294,9 @@
   },
   {
    "id": "6377a49918f2ec7c67e3c8a1bd0224da5f521aa0",
-   "title": "Humans will walk on the moon again before HS2 is finished",
+   "title": "Humans will walk on the Moon again before HS2 is finished",
    "summary": [
-    "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 75 # Comments: 84"
+    "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 141 # Comments: 204"
    ],
    "source": "Hacker News",
    "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
@@ -205,51 +309,12 @@
    "id": "89121f33ffdff5b5ba928f4c6fcc771b0ac98238",
    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
    "summary": [
-    "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 191 # Comments: 30"
+    "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 833 # Comments: 183"
    ],
    "source": "Hacker News",
    "url": "https://thelastshelf.org/",
    "image": null,
    "published_at": "2026-12-31T19:19:02Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
-   "title": "Optimus Gen 3 plays soccer [video]",
-   "summary": [
-    "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 62 # Comments: 50"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-   "image": null,
-   "published_at": "2026-12-31T19:00:02Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "7d83241206c0d53f7dc6e3910d8a45dd73c3bbd5",
-   "title": "Bliss lies on the other side of boredom",
-   "summary": [
-    "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 48 # Comments: 4"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.henrikkarlsson.xyz/p/boredom",
-   "image": null,
-   "published_at": "2026-12-31T18:36:08Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "90f724a692a382dd8272e65b809ca641883bb692",
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "summary": [
-    "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 753 # Comments: 183"
-   ],
-   "source": "Hacker News",
-   "url": "https://river.ai/river-1-base",
-   "image": null,
-   "published_at": "2026-12-31T18:35:42Z",
    "category": "tech",
    "related": []
   },
@@ -280,15 +345,15 @@
    "related": []
   },
   {
-   "id": "30ad3e9051d1066c6ad2d017784ce5c03e0f7792",
-   "title": "Claude Sift Beacon Evidence",
+   "id": "c47f7fcfe210022a8af782306e993648d9cfb586",
+   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
    "summary": [
-    "Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 801 # Comments: 601"
+    "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connectedBT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027.Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027."
    ],
-   "source": "Hacker News",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "image": null,
-   "published_at": "2026-12-31T16:22:24Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+   "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=9f641e247f46868162dff62752d578e6",
+   "published_at": "2026-12-31T18:09:38Z",
    "category": "tech",
    "related": []
   },
@@ -329,19 +394,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
    "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
    "published_at": "2026-12-31T15:45:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e60b7534b92134fc81d79a50aefe33e78df1fb73",
-   "title": "Home Assistant, beyond the light switch",
-   "summary": [
-    "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 148 # Comments: 81"
-   ],
-   "source": "Hacker News",
-   "url": "https://dr-knz.net/ha/",
-   "image": null,
-   "published_at": "2026-12-31T14:51:14Z",
    "category": "tech",
    "related": []
   },
@@ -402,48 +454,6 @@
    "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
    "image": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=140&quality=85&auto=format&fit=max&s=96cb6e84e7341de7864c3b03a964dcc5",
    "published_at": "2026-12-31T05:00:44Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "31186b5574e42678ca2b74476eb07df6dadf061d",
-   "title": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
-   "summary": [
-    "Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantlyGet our weekend culture and lifestyle emailIn 2026, by the time a viral story surfaced in most group chats, someone was likely already selling a T-shirt of it.",
-    "The meme-to-merch pipeline has shortened to “minutes”.Thanks to a combination of print-on-demand services, which allow people to sell designs to consumers before any physical products are made, and generative AI, monetising viral momentum has never been easier, or faster.Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
-   "image": "https://i.guim.co.uk/img/media/69ab14eb809b7281952206dcf2d7a1a562ef77d6/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=e8e6e56e14dcbe60b45f52f9431d9d71",
-   "published_at": "2026-12-31T02:25:54Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "e05ecd6830d4f0858c0f835f062dc7a65300e58c",
-   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-   "summary": [
-    "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society.",
-    "The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”.“I apologize for language I used at a private event last summer.",
-    "It was totally dumb and wrong and that’s on me,” Wang posted on X. “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-   "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
-   "published_at": "2026-12-30T19:53:28Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0819fac89f6cfcf458bda97e62ed9612bb1bc06f",
-   "title": "Is Kalshi stacked against the little guy?",
-   "summary": [
-    "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-   "image": null,
-   "published_at": "2026-12-30T18:49:46Z",
    "category": "tech",
    "related": []
   }
