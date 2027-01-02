@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T11:18:24.594562Z",
- "story_count": 13,
+ "generated_at": "2027-01-02T18:13:07.548883Z",
+ "story_count": 16,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
@@ -24,15 +24,44 @@
  },
  "stories": [
   {
-   "id": "3b02d47192a6917d6736bde19e91e3d6b39f0573",
-   "title": "Four new year wildlife walks in Lincolnshire",
+   "id": "a0fe682f2f985e80e979dbdedfc88614301e9d73",
+   "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
    "summary": [
-    "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife."
+    "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution.",
+    "These nearly invisible particles could permeate entire marine food chains, with consequences that remain largely unknown."
    ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
    "image": null,
-   "published_at": "2027-01-02T07:25:34Z",
+   "published_at": "2027-01-02T15:37:19Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "b9ac859df53e0a74c914a558f539169677aaf318",
+   "title": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+   "summary": [
+    "A rare 4.1-billion-year-old meteorite offers an unprecedented window into a warmer, wetter, and potentially habitable Mars.",
+    "Its unusual chemical signatures reveal evidence of ancient water activity, providing valuable clues about when and where life might once have emerged on the Red Planet."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+   "image": null,
+   "published_at": "2027-01-02T14:41:40Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "4f3ae22b13b7f63528566dc5c988932a8cfaa409",
+   "title": "Scientists may have cracked the mystery of a volcanic giant beneath the Pacific",
+   "summary": [
+    "Scientists may have cracked the mystery of how Earth's largest oceanic plateau formed beneath the Pacific Ocean.",
+    "Their findings suggest that an unusual combination of intense heat and dense, easily melted rock deep within Earth could explain the origins of this enormous volcanic structure."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225741.htm",
+   "image": null,
+   "published_at": "2027-01-02T11:52:34Z",
    "category": "science",
    "related": []
   },
@@ -45,7 +74,34 @@
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T07:05:48Z",
+   "published_at": "2027-01-02T11:21:44Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "81049ba782d5b58f4d6743a98f00853f497271b8",
+   "title": "A radical new Alzheimer’s drug could restore memory by reprogramming brain cells",
+   "summary": [
+    "Scientists have developed an experimental Alzheimer’s drug that reprograms gene activity in brain cells, reducing harmful protein buildup while restoring memory and cognitive function in animal models.",
+    "The breakthrough could usher in a new generation of treatments that target the underlying mechanisms of Alzheimer’s rather than individual symptoms or pathological markers."
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225747.htm",
+   "image": null,
+   "published_at": "2027-01-02T10:13:10Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "3b02d47192a6917d6736bde19e91e3d6b39f0573",
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "summary": [
+    "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T07:25:34Z",
    "category": "science",
    "related": []
   },
@@ -72,6 +128,19 @@
    "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2027-01-02T01:17:07Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "19c9dcd23f1fcea3af1101b6fc35e6bb4a4d949d",
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "summary": [
+    "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T22:23:24Z",
    "category": "science",
    "related": []
   },
@@ -129,21 +198,6 @@
    "related": []
   },
   {
-   "id": "67a1fd49f875ceee7290f9c3a1687ebf40399538",
-   "title": "CERN may have just uncovered the hidden structure of empty space",
-   "summary": [
-    "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago.",
-    "Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons.",
-    "If confirmed, the discovery would demonstrate that seemingly empty space possesses a complex underlying structure capable of influencing particle collisions."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
-   "image": null,
-   "published_at": "2027-01-01T13:46:05Z",
-   "category": "science",
-   "related": []
-  },
-  {
    "id": "ee544ee98e61d0f2a5dffb3cf15b5034ee4d9c11",
    "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
    "summary": [
@@ -180,19 +234,6 @@
    "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2027-01-01T06:39:03Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "3135d8fe8a55b45c1228ab70f1f6aed1249eb5e3",
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": [
-    "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T02:43:08Z",
    "category": "science",
    "related": []
   }
