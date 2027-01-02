@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T03:19:22.940594Z",
- "story_count": 35,
+ "generated_at": "2027-01-02T11:18:24.593566Z",
+ "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
-  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/home": "ok",
+  "https://www.dawn.com/feeds/pakistan": "ok",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -20,549 +20,609 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
-   "id": "f27a3aba25fccfe3bd7eed4c03e59aad0dfe11b5",
-   "title": "US, Israel launch new large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
+   "id": "0536ceb4cb720e4f4e768196e3ec7be0cf177b7a",
+   "title": "Govt decides to keep power tariff unchanged for another year after Nepra okays 11-paisa hike",
    "summary": [
-    "The US and Israel launched a fresh wave of large-scale military strikes across Iran early Saturday, prompting Tehran to retaliate with successive waves of missile attacks against Israel as the two sides returned to major hostilities.",
-    "US President Donald Trump confirmed that American forces had launched major missile, air and drone strikes against Iran, accusing Tehran of plotting to assassinate him, members of his Cabinet, US lawmakers and military personnel.",
-    "Iran launches successive waves of missiles at Israel Iranian state television initially reported that the country’s armed forces had begun firing missiles at “the enemy.” The Israeli military subsequently confirmed that missiles had been launched from Iran toward Israel."
+    "The Power Division added that the National Electricity Policy and Plan empowered the government to maintain a uniform consumer-end tariff for K-Electric and state-owned distribution companies (even after privatisation) through the incorporation of direct/indirect subsidies.",
+    "A day earlier, Nepra had approved a slightly higher consumer-end base tariff of about Rs33.49 per unit to help 11 distribution companies meet their Rs3.349tr revenue requirements for 2027.",
+    "The base rate also applies to K-Electric under the government’s uniform tariff policy and any difference between the national tariff and that of K-Electric is bridged through a budget subsidy."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
-   "image": null,
-   "published_at": "2027-01-01T18:33:45Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055520/govt-decides-to-keep-power-tariff-unchanged-for-another-year-after-nepra-okays-11-paisa-hike",
+   "image": "https://i.dawn.com/large/2026/02/270813331fa2ba8.webp",
+   "published_at": "2027-01-02T10:58:55Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "94ea7703b49685fc6ca090a34fd52f40cfbb5b08",
-   "title": "PM orders robust digital defences",
+   "id": "f63040c0b4e7640237ed00ea1d8abdc58e6ad63c",
+   "title": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
    "summary": [
-    "Prime Minister Shehbaz Sharif on Friday directed the authorities to strengthen national cybersecurity capabilities and ensure the protection of citizens' personal information, financial institutions and critical digital infrastructure against emerging threats.",
-    "Chairing a high-level meeting on cybersecurity, the prime minister stressed the need to bring national security capabilities in line with evolving requirements, particularly to protect sensitive data relating to logistics and supply chains, financial institutions and citizens.",
-    "According to a statement issued by the Prime Minister's Office, Shehbaz called for preventive measures in accordance with national guidelines and international best practices to counter cyber threats and safeguard critical national digital infrastructure."
+    "PIA Temporarily Suspends Flights to UAE, Dammam, and RiyadhDue to the airspace restrictions in the Middle East, PIA has temporarily suspended all flight operations to the UAE, Dammam, & Riyadh until midnight (12 AM Jan 3, 27).",
+    "Flight disruptions spread across the Middle East on Saturday as Iraq closed its airspace for 24 hours, Saudi Airlines cancelled some Gulf flights, and Dubai reported delays and cancellations following renewed hostilities in the US-Iran war.",
+    "Dubai International Airport, one of the world’s busiest for international travel, said early on Saturday that some flights had been delayed or cancelled following the temporary partial closure of the UAE’s airspace “amid evolving regional developments”."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648532/pm-orders-robust-digital-defences",
-   "image": null,
-   "published_at": "2027-01-01T16:56:50Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+   "image": "https://i.dawn.com/large/2025/01/1014323837fc869.jpg",
+   "published_at": "2027-01-02T10:36:08Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "95629291d933c650191328f4ebb18b4118605734",
-   "title": "200,000 stranded as snow crisis grips G-B",
+   "id": "6a20224a27243b4fa60a0d6eb757cd4fbaff432b",
+   "title": "Dar speaks to Iran's Araghchi, stresses need for restraint and de-escalation following fresh US-Israeli strikes",
    "summary": [
-    "The district administration, Gilgit-Baltistan Disaster Management Authority (GBDMA) and Public Works Department have deployed heavy machinery and bulldozers to clear blocked routes and restore access to remote settlements.",
-    "The district administration said clearance work on Astore Road and other link roads was continuing, expressing hope that, weather and ground conditions permitting, machinery would reopen the route to Astore headquarters by Saturday.",
-    "Meanwhile, the Provincial Disaster Management Authority (PDMA) in Khyber-Pakhtunkhwa warned of further rain and snowfall in Hazara Division and other upper parts of the province on January 2 and 3, urging district administrations to remain on high alert."
+    "The Foreign Office said that Deputy Prime Minister and Foreign Minister Ishaq Dar spoke on the phone with Iranian Foreign Minister Abbas Araghchi on Saturday, hours after the US and Israel launched a major new round of strikes across the neighbouring country.",
+    "It added that the Dar stressed the need for immediate de-escalation and underscored the importance of resolving differences through dialogue and diplomacy. “Both leaders agreed to continue coordination within the R-4 framework to promote regional peace and stability,” it said.",
+    "Meanwhile, Qatar on Saturday expressed deep concern over the renewed US and Israeli military operations against Iran and Iranian retaliation on countries in the region, calling for “immediate de-escalation and a return to dialogue and diplomacy”."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648537/200000-stranded-as-snow-crisis-grips-g-b",
-   "image": null,
-   "published_at": "2027-01-01T16:56:50Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055511/dar-speaks-to-irans-araghchi-stresses-need-for-restraint-and-de-escalation-following-fresh-us-israeli-strikes",
+   "image": "https://i.dawn.com/large/2026/02/111305488861886.webp",
+   "published_at": "2027-01-02T10:26:35Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "902f65f92f72df376ddf27e0a39f84c2acd44520",
-   "title": "R4, Qatar FMs to explore exit from US-Iran deadlock",
+   "id": "e30330076ea20da4851dc2f90075f7e53354efde",
+   "title": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
    "summary": [
-    "Iran confirmed that the foreign ministers of Pakistan, Türkiye, Saudi Arabia, Egypt and Qatar will travel to Tehran for the rare meeting, which will focus on regional security, confidence-building and cooperation.",
-    "Indian role in terrorism Meanwhile, the Foreign Office also used Friday's briefing to reiterate Pakistan's concerns over India's role in regional security and terrorism.",
-    "The Foreign Office also rejected India's criticism of Pakistan's counterterrorism operations inside Afghanistan, maintaining that the strikes targeted terrorist infrastructure and not the Afghan people."
+    "Meanwhile, the Designated Districts Alternative Dispute Resolution Ordinance 2026 was also approved, which will establish alternative dispute resolution systems under court supervision in designated districts as well within a specified period.",
+    "The president also approved the KP Prosecution Service (Constitution, Functions and Powers) (Amendment) Ordinance 2026, which abolishes prosecutors’ authority to withdraw cases, the statement said.",
+    "The final ordinance approved by the president was the KP Medical Teaching Institutions Reforms (Amendment) Ordinance 2026."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648533/r4-qatar-fms-to-explore-exit-from-us-iran-deadlock",
-   "image": null,
-   "published_at": "2027-01-01T16:56:50Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
+   "image": "https://i.dawn.com/large/2025/08/3113080905f56f6.webp",
+   "published_at": "2027-01-02T09:23:40Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "397720c9407c8299afc7e9003e0db28e81bde13d",
-   "title": "Fuel price mechanism extended till Jan 7",
+   "id": "f6afa0b2456bfdaed38d129ef87a9e2e24bb1a64",
+   "title": "6 dead in Bangladesh clashes in ex-PM Sheikh Hasina's home district",
    "summary": [
-    "The federal cabinet has temporarily extended the existing mechanism for determining the petroleum levy on petrol until January 7, 2027, while a committee has been formed to review the pricing system and recommend a future course of action, official sources said.",
-    "The prime minister has constituted the committee to examine the mechanism to be followed after January 7, following a request by the All Pakistan Petrol Pump Owners Association to discontinue daily changes in petroleum prices and restore the previous system of monthly revisions.",
-    "In a letter to the prime minister, the association said frequent price adjustments were causing dealers unrecoverable financial losses, urging the government to restore the previous system of monthly price revisions."
+    "Bangladesh’s interior minister defended the use of force against supporters of ousted prime minister Sheikh Hasina on Saturday, saying security personnel had come under attack, as clashes left six dead and dozens wounded.",
+    "Authorities vowed to continue security operations following Friday’s violence in Gopalganj, Hasina’s home district, after tensions over the former leader’s failed attempt to return from India last month.",
+    "Hanif Gazi, a veteran Awami League leader, told AFP that its supporters would continue protests. “Our fate has been sealed."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648536/fuel-price-mechanism-extended-till-jan-7",
-   "image": null,
-   "published_at": "2027-01-01T16:56:50Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055501/6-dead-in-bangladesh-clashes-in-ex-pm-sheikh-hasinas-home-district",
+   "image": "https://i.dawn.com/large/2027/01/0213440643f61b0.webp",
+   "published_at": "2027-01-02T08:44:34Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "5ac24e886d69b393c5793b55f2085f761fc87cf3",
-   "title": "Ethiopians flee border town after Sudan strikes",
+   "id": "c516d7913dec74dca671639e3e132cd1993272e5",
+   "title": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
    "summary": [
-    "Deadly clashes have erupted over the past week in Sudan's Gedaref state, where the Sudanese army says fighters from the paramilitary Rapid Support Forces (RSF) crossed from Ethiopia to attack its positions.",
-    "Ethiopia has denied helping the RSF, and on Wednesday accused Sudan of shelling and carrying out drone strikes on Metema, killing \"scores of civilians\" and damaging public utilities.",
-    "Sudan has in turn denied those accusations."
+    "Chief of Naval Staff Admiral Naveed Ashraf said on Saturday that Pakistan was ready to “thwart any misadventure” that threatened the country.",
+    "The naval chief warned that India’s “unbridled warmongering and unextinguished desire to become a regional hegemon will compel it to embark on yet another misadventure” and that Pakistan could not lower its guard.",
+    "However, he added that the country’s restraint should not be mistaken for weakness, as anyone who threatened Pakistan by land, sea or air would meet “the same resolve”. “We were ready, we are ready and we shall be ready to thwart any misadventure,” he said."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648527/ethiopians-flee-border-town-after-sudan-strikes",
-   "image": null,
-   "published_at": "2027-01-01T16:48:59Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+   "image": "https://i.dawn.com/large/2026/11/19135133ccac4fd.webp",
+   "published_at": "2027-01-02T08:35:15Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "61536b7c6cf2c9d67e628093ff304852a5d6720f",
-   "title": "Hamza thanks Shujaat for 2022 support",
+   "id": "7b4baa820fba3e6585572542b98fe867bf3c1f9b",
+   "title": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
    "summary": [
-    "Former Punjab chief minister Hamza Shehbaz on Friday called on PML-Q President Chaudhry Shujaat Hussain at his residence and recalled the veteran politician's support during his tenure as chief minister.",
-    "Hamza inquired after Shujaat's health and expressed his desire to personally meet him and pay his respects.",
-    "Hamza described Shujaat as an elder and reiterated his gratitude for the support extended to him during his tenure as chief minister."
+    "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate.",
+    "Iran reported the attack killed its former chief nuclear negotiator and targeted its Fordo atomic site, while US allies in the Gulf and Israel said they were battling Iranian drone and missile attacks.",
+    "US President Donald Trump posted on his Truth Social platform that Iran was being subjected to “a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era”."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648524/hamza-thanks-shujaat-for-2022-support",
-   "image": null,
-   "published_at": "2027-01-01T16:34:02Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+   "image": "https://i.dawn.com/large/2027/01/02092109860cf0a.webp",
+   "published_at": "2027-01-02T08:30:12Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "558310ff1bb9ecb016713ad792051729f76d6a39",
-   "title": "Pakistan, India swap prisoner, nuclear lists",
+   "id": "826592dcbd6875f0c14c2054f43e066b55aa7728",
+   "title": "With strikes on Cuba and Iran, Trump looks past risks to his legacy",
    "summary": [
-    "Pakistan handed over a list of 252 Indian prisoners held in the country, including 55 civilian prisoners.",
-    "They exchanged lists of their respective nuclear installations and facilities under the Agreement on Prohibition of Attacks against Nuclear Installations and Facilities.",
-    "The list was handed over to a representative of the Indian High Commission at the Ministry of Foreign Affairs in Islamabad."
+    "With military strikes this week on Iran and Cuba, US President Donald Trump has sent a clear signal to Congress and American voters: in foreign policy, he has no intention of being a lame duck.",
+    "The prospect of two final years of disruptive foreign policy by Trump also carries longer-term dangers, further destabilising the US-led post-World War Two order and possibly emboldening adversaries including Russia and China, analysts said.",
+    "Trump seeks legacy upending postwar order “It is not clear what another round of attacks in Iran will accomplish,” Richard Haass, a veteran US diplomat and president emeritus of the Council on Foreign Relations, wrote on X."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648515/pakistan-india-swap-prisoner-nuclear-lists",
-   "image": null,
-   "published_at": "2027-01-01T16:34:01Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
+   "image": "https://i.dawn.com/large/2026/12/30104036a77d60b.webp",
+   "published_at": "2027-01-02T07:07:42Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "2cf972b14c15c1f2689b71e78de97fa4d8f04452",
-   "title": "Cosmetics cannot cure a judiciary's crisis",
+   "id": "f0af791a1ca21aa2284f1697462cc897b7f3ff79",
+   "title": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
    "summary": [
-    "His remarks came in response to an article by Supreme Court Director of Public Relations Shahid Kamboyo, which highlighted initiatives introduced under CJP Afridi, including the Gender-Responsive Justice Initiative (GRJI) and Women Facilitation Centres.",
-    "Former Lahore High Court judge Raheel Kamran Sheikh also flagged shortcomings in the proposed reforms, particularly their implementation, institutional safeguards and failure to account for the different circumstances of women seeking justice.",
-    "Taking particular issue with CJP Afridi's National E-Filing pilot project, also described as digital justice, the former SC judge said the court was entering 2027 celebrating administrative reforms while remaining oblivious to the judiciary's more fundamental crisis."
+    "Australian opener Travis Head has described a reported three-year, Aud$23.2 million offer from Pakistan Super League (PSL) franchise Multan Sultans as a “hugely exciting opportunity”, but insists his immediate priorities remain Test cricket and family commitments.",
+    "Family life and the work-life balance in international cricket is really important for me.",
+    "However, Head made it clear that his plans for the next 12 months remain unchanged, with Test cricket and family taking precedence over lucrative franchise opportunities. “I think with all of it, my stance hasn’t changed."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648523/cosmetics-cannot-cure-a-judiciarys-crisis",
-   "image": null,
-   "published_at": "2027-01-01T16:34:01Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+   "image": "https://i.dawn.com/large/2027/01/02114445ab31e7f.webp",
+   "published_at": "2027-01-02T06:45:25Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "a6c8df33a0488f8e71d7cbac288129cdd2b7e767",
-   "title": "Govt asked to protect Rs257tr digital payments",
+   "id": "a2040b6ddf3b32ad00c7f4b633b7d133ede05dc6",
+   "title": "CDA moves to begin work on Safari park near Malpur in Islamabad Capital Territory",
    "summary": [
-    "The establishment of the National Cybersecurity Task Force is a welcome development, but protecting digital payments worth Rs257 trillion from AI-driven attacks and service disruptions is imperative.",
-    "According to the SBP's financial year 2026 data, Pakistan processes 13.2 billion digital retail transactions annually, involving payments worth Rs257 trillion, accounting for 92.3% of the total volume of retail payments.",
-    "Even if just 10% of banking services remain unavailable for one hour, approximately 151,000 payments and business transactions worth Rs2.93 billion would be delayed."
+    "Heavy machinery being used to develop track at the site of the project. — Dawn ISLAMABAD: Work on the National Wildlife Park-Nature Kingdom near Malpur is expected to begin soon as the contractor has mobilised machinery at the site.",
+    "Contractor sets up camp at 450-acre site ahead of formal bid approval It is relevant to note here that CDA wants to start construction activities in the first phase of NWPNK, covering work on boundary walls, entry and exit points and main internal roads.",
+    "Under the first phase, the boundary wall, entry and exit gate and road work are going to be started. “Meanwhile, during the second week, another tender will be opened and when that tender is finalised, the boundary work will be in progress,” said another deputy director of CDA."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648511/govt-asked-to-protect-rs257tr-digital-payments",
-   "image": null,
-   "published_at": "2027-01-01T16:24:38Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055291/cda-moves-to-begin-work-on-safari-park-near-malpur-in-islamabad-capital-territory",
+   "image": "https://i.dawn.com/large/2027/01/02112455240ac55.webp",
+   "published_at": "2027-01-02T06:25:35Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "98b9cd8b9e24c874cb85e714b841c1bb719eeb4b",
-   "title": "Inflation rises to 10% on flour shock",
+   "id": "2f633a5dc8ce0dd550359bf8ea3011ced33ac09a",
+   "title": "29 held for violating ban on aerial firing, wheeling in Rawalpindi",
    "summary": [
-    "PBS stated that wheat and flour prices were around 55% higher than a year ago.",
-    "The PBS bulletin stated that non-energy and non-food inflation eased for the fourth straight month to below 7% in December, challenging the central bank's assumption, used when raising the policy rate, that increasing energy and food prices may \"seep into core inflation\".",
-    "PBS reported that urban core inflation, excluding volatile energy and food prices, eased to 7.5%, while rural inflation fell further to 6.4% in December."
+    "Special police squads, pickets and personnel deployed on rooftops remained engaged in preventing aerial firing.",
+    "He said more than 5,000 police officers and personnel were on duty for security, while 580 were deployed for traffic arrangements.",
+    "He said on New Year and for the worship programmes of the Christian community, more than 5,000 officers of Rawalpindi police had been deployed with over 70 special pickets set up across the city."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648504/inflation-rises-to-10-on-flour-shock",
-   "image": null,
-   "published_at": "2027-01-01T16:24:37Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055292/29-held-for-violating-ban-on-aerial-firing-wheeling-in-rawalpindi",
+   "image": "https://i.dawn.com/large/2027/01/0201161615a0e36.webp",
+   "published_at": "2027-01-02T06:21:30Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "c7fc77cca52d8e3d74dd38323bd21a72ed478193",
-   "title": "SPI reading re-entersdouble digits",
+   "id": "426a970d6e1334c2494d0f1e026ef82f8eb3c4d9",
+   "title": "Nadra asked to set up centre for verification of Afghans in Rawalpindi",
    "summary": [
-    "Meanwhile, the monthly Consumer Price Index (CPI) increased by 10% year-on-year in December 2026 as compared to a hike of 9.7% in the previous month and 5.6% in December 2025.",
-    "Urban CPI increased by 9.4% year-on-year in December 2026 as compared to a rise of 9.3% in the previous month and an increase of 5.8% in December 2025.",
-    "Rural CPI rose by 10.9% year-on-year in December 2026 against an increase of 10.4% in the previous month and a growth of 5.4% in December 2025."
+    "RAWALPINDI: The district administration has asked the National Database and Registration Authority (Nadra) to establish a special desk for verification of Afghan nationals to expedite the resolution of their pending cases.",
+    "When contacted, the DC told Dawn that the district administration had decided to establish a special desk of Nadra in Rawalpindi for the verification of Afghan nationals.",
+    "It may be noted that 12,000 Afghan nationals are currently residing in Rawalpindi district, while more than 6,000 have been deported after being found without valid documents."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648505/spi-reading-re-entersdouble-digits",
-   "image": null,
-   "published_at": "2027-01-01T16:24:37Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055281/nadra-asked-to-set-up-centre-for-verification-of-afghans-in-rawalpindi",
+   "image": "https://i.dawn.com/large/2026/03/030827009cc60fa.webp",
+   "published_at": "2027-01-02T06:18:35Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "7247c1f12ae81d57710fef1838fe2a0a241aa332",
-   "title": "Oil industry awaits clearance of dues",
+   "id": "452c1f247a1f0511a51fe19b1d7496e39a151943",
+   "title": "Special polio campaign to cover children missed out during last drive begins in Islamabad today",
    "summary": [
-    "A pricing mechanism that could force refineries to sell finished petroleum products below their raw material and processing costs will undermine the commercial viability of refining operations, industry players say.",
-    "\"How can refineries be expected to import crude oil, incur substantial processing costs and undertake multibillion-dollar investments when the regulator is advocating a pricing mechanism that could compromise their ability to recover even their production costs?\" they asked.",
-    "Reacting to the development, Attock Refinery Limited Chief Executive Officer Adil Khattak, in a statement issued on Friday, said the unilateral revision of the petrol pricing mechanism had inflicted losses exceeding Rs40 billion on domestic refineries in just two months."
+    "ISLAMABAD: A special two-day anti-polio campaign will begin in Islamabad today (Saturday) to vaccinate 6,152 children of less than five years who missed out during the previous drive.",
+    "Ministry of Health spokesperson stated that following directives from Federal Minister for Health Services Mustafa Kamal, it has been decided to conduct a special polio catch-up campaign across all Union Councils of Islamabad on January 2 and 3.",
+    "APP adds: Federal Minister for Health Syed Mustafa Kamal was given a detailed briefing on the proposed National Policy for Advancing Indigenous Vaccine Production, aimed at strengthening Pakistan’s domestic vaccine manufacturing capacity and reducing reliance on imports."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648509/oil-industry-awaits-clearance-of-dues",
-   "image": null,
-   "published_at": "2027-01-01T16:24:37Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055287/special-polio-campaign-to-cover-children-missed-out-during-last-drive-begins-in-islamabad-today",
+   "image": "https://i.dawn.com/large/2023/01/021055139cc8ce1.jpg",
+   "published_at": "2027-01-02T06:12:39Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "2136a5c86d97267fc52714135e27b901b56abf3b",
-   "title": "Beyond tolerance",
+   "id": "2043841b0399c28d7a58e5956280d40fd6af2855",
+   "title": "Food department foils bid to smuggle 36 tonnes of flour from Punjab to KP",
    "summary": [
-    "Following the suicide bombing at the Khyber funeral that killed 27 people, Pakistan's top military brass - meeting at GHQ under Field Marshal Syed Asim Munir - demanded tangible, consistent and verifiable action against cross-border sanctuaries.",
-    "UN monitoring reports, as well as security assessments by the US and the UK, have repeatedly shown that Afghanistan serves as a safe haven for terrorist groups - especially the banned TTP, which is out to bleed Pakistan with complete impunity.",
-    "If the Afghan Taliban regime refuses to shut down terrorist hideouts on its soil, there should be little doubt that the retribution warned of by the chief military spokesperson will follow, in line with Pakistan's right to defend its people."
+    "He added that the department was pursuing a zero-tolerance policy towards the illegal movement, hoarding and diversion of subsidised flour, adding that indiscriminate action would be taken against flour mills, dealers and transporters found involved in such practices.",
+    "Responding to another question, he said that the district has a daily wheat quota of 121 metric tonnes, with the aggregate daily flour production projected at 8,470 bags.",
+    "He said the distribution network had been designed to ensure equitable availability of flour across the district, particularly in areas where uninterrupted supplies were essential to protect consumers from artificial shortages and overcharging."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648467/beyond-tolerance",
-   "image": null,
-   "published_at": "2027-01-01T15:13:30Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055284/food-department-foils-bid-to-smuggle-36-tonnes-of-flour-from-punjab-to-kp",
+   "image": "https://i.dawn.com/large/2025/09/2012210077fe285.webp",
+   "published_at": "2027-01-02T06:08:56Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "b56c21e200e8409e17b8bcef89c136928e55d102",
-   "title": "FTA with GCC",
+   "id": "f62136209cc526b151e8e84040524e04d22eadc1",
+   "title": "Bajaur JUI-F demands release of party chief, other leaders",
    "summary": [
-    "The backing of Saudi Arabia has moved Pakistan closer to a Free Trade Agreement (FTA) with the six-nation Gulf Cooperation Council (GCC).",
-    "Last year, Pakistan also inked an accord with Riyadh to export $3 billion worth of food products, including red meat, alongside cooperation in water-efficient agricultural technologies.",
-    "Pakistan's push to diversify its trade potential has seen it reach out to Russia, with which bilateral trade is expected to reach $5 billion by 2030."
+    "BAJAUR: Workers of Jamiat Ulema-i-Islam-Fazl (JUI-F) on Friday staged a protest demonstration against the alleged house arrest of party chief Maulana Fazlur Rahman and other senior party leaders.",
+    "Addressing the gathering, JUI-F Bajaur chapter chief Maulana Abdur Rasheed, general secretary Maulana Mohammad Fayyaz, Maulana Tariq, Imran Mahir and Nizamuddin described the alleged house arrest and detention of party leaders as unjustified and unlawful.",
+    "They accused the federal and Punjab governments of placing the party’s central leadership, including Maulana Fazlur Rahman, under house arrest for raising their voices for strengthening democracy."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648468/fta-with-gcc",
-   "image": null,
-   "published_at": "2027-01-01T15:13:30Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055285/bajaur-jui-f-demands-release-of-party-chief-other-leaders",
+   "image": "https://i.dawn.com/large/2027/01/02020412c3199c2.webp",
+   "published_at": "2027-01-02T05:59:17Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "0c3820f41860ce85815746c487be87650225ecd0",
-   "title": "Organ dealers",
+   "id": "041fb878b84a176fef2cfae50a5d4174dc312d7c",
+   "title": "Stampede at New Year event in Peshawar kills 1, injures 9",
    "summary": [
-    "Illegal organ trade continues to thrive in Pakistan, with the most recent raid on an illegal transplant racket in Abbottabad illustrating the global reach of the business.",
-    "A concerning number of organ donations in Pakistan are illegal, and the recipients are usually local.",
-    "Perhaps the saddest part of all this is that Pakistan has had a robust law on the books since 2010, with penalties of up to 10 years' imprisonment and fines of up to Rs1 million."
+    "PESHAWAR: One person died, and nine others sustained injuries following a stampede during the New Year celebrations outside Arbab Niaz Cricket Stadium here.",
+    "They added that a stampede that occurred during entry to the stadium caused the death of one person and injuries to nine others.",
+    "A spokesperson for Lady Reading Hospital said that it received nine injured persons and one body."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648469/organ-dealers",
-   "image": null,
-   "published_at": "2027-01-01T15:13:30Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055280/stampede-at-new-year-event-in-peshawar-kills-1-injures-9",
+   "image": "https://i.dawn.com/large/2020/09/5f61981703730.jpg",
+   "published_at": "2027-01-02T05:56:32Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "9c030c6cf6fe1aed57950c178f7b368c71adfb83",
-   "title": "Winter wisdom",
+   "id": "3869fffde019d5fe4d7592fab3a75a706e86e25c",
+   "title": "Coordination body member shot dead in KP's South Waziristan",
    "summary": [
-    "Yet, winter vacations generally begin around December 20, long after freezing temperatures have become a daily reality for thousands of children.",
-    "More importantly, what compelling academic or administrative consideration prevents educational institutions from concluding their activities by November 30 and commencing winter vacations on December 1?",
-    "Annual examinations, school functions, sports competitions and other academic activities can be scheduled before December or after institutions reopen."
+    "Deputy commissioner Musarat Zaman told Dawn over the phone that the incident took place in the Doag area in the jurisdiction of the Wana city police station.",
+    "Wana police also confirmed the incident, saying that one person was killed and another injured in the attack.",
+    "According to his family, Gul was travelling in his vehicle from his home towards Rustam Bazaar in Wana when unidentified armed men abducted him and took him to an undisclosed location."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648466/winter-wisdom",
-   "image": null,
-   "published_at": "2027-01-01T15:13:30Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055294/coordination-body-member-shot-dead-in-kps-south-waziristan",
+   "image": "https://i.dawn.com/large/2026/01/02085114a040278.webp",
+   "published_at": "2027-01-02T05:52:29Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "1748837e756905060944478af4443fd8947c7694",
-   "title": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
+   "id": "409fc08bc0e49a94744ae4453512e3be67c20f06",
+   "title": "Khyber jirga opposes formation of tribal lashkars",
    "summary": [
-    "Storm Eric cut power to about 400,000 households in France on Friday as it swept east across the country, bringing violent ​winds, heavy rain and snow and disrupting transport.",
-    "Rail operator SNCF suspended train services across large parts of ​western and northern France as a precaution, and said some high-speed TGV ​services were expected to be disrupted.",
-    "Meteo-France said the storm, which came ⁠in from ​southern England and the Channel, was expected ​to move toward central Europe in the evening, with the wind easing."
+    "KHYBER: A representative jirga of all major tribes here on Friday agreed to make joint efforts for the restoration of peace and reiterated opposition to the formation of so-called peace committees or tribal lashkars.",
+    "The participants expressed complete support for the Dec 28 declaration issued by the Bar Qambarkhel Qaumi Ittehad and agreed to make joint efforts for the restoration of peace, provision of justice to the affected families and establishment of lasting peace in the region.",
+    "The participants also paid tribute to those who lost lives in the recent Bar Qambarkhel tragedy and decided that Dec 24 would be observed as a day of mourning by all Afridi tribes."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648465/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport",
-   "image": null,
-   "published_at": "2027-01-01T13:49:38Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055295/khyber-jirga-opposes-formation-of-tribal-lashkars",
+   "image": "https://i.dawn.com/large/2027/01/02020514e75a259.webp",
+   "published_at": "2027-01-02T05:49:34Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "0ea75daee93497b8707d501b862f2347570ddea3",
-   "title": "5,100 missing children expose child-safety crisis",
+   "id": "82e996d9a1d9b46ab0425c28a42732d1b41fb9f2",
+   "title": "Amid rising flour prices, KP, Punjab to reactivate digital permit tracking system",
    "summary": [
-    "Sindh topped the provincial tally with 2,048 cases, while 44 missing children were sexually assaulted and murdered, according to an annual report released by Roshni Helpline.",
-    "The report also highlighted an alarming dimension of child exploitation, revealing that 44 children reported missing during the year were sexually assaulted before being murdered.",
-    "Roshni Helpline urged citizens to remain vigilant and immediately report missing children to the nearest police station or its helpline at 1138, stressing the need for collective efforts to strengthen child-protection mechanisms."
+    "PESHAWAR: The Khyber Pakhtunkhwa and Punjab food departments have agreed to reactivate a QR code-based permit tracking system to give KP real-time visibility of flour movement amid skyrocketing flour prices across the province.",
+    "It discussed a three-point agenda, including additional Passco wheat for KP, Punjab permits for the supply of flour to KP as well as records of mills’ supplies as well as the movement of wheat from Punjab by eligible dealers in KP.",
+    "Similarly, the food department and district administrations across the province have set up special teams to monitor flour production from government wheat at the mills in accordance with the policy."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648464/5100-missing-children-expose-child-safety-crisis",
-   "image": null,
-   "published_at": "2027-01-01T13:23:31Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055293/amid-rising-flour-prices-kp-punjab-to-reactivate-digital-permit-tracking-system",
+   "image": "https://i.dawn.com/large/2026/10/0807482694fecc1.webp",
+   "published_at": "2027-01-02T05:45:51Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "f22214931e5f9b84801d2a8378ca258a3d8e4f16",
-   "title": "FAA finalises deal for potential stake in AI startup Air Space Intelligence",
+   "id": "82bc468b7ccccab90fa6ad452d416e5a6b38032c",
+   "title": "Provincial Development Working Party okays over Rs167bn uplift schemes in Punjab",
    "summary": [
-    "\"The agreement will give the US Government and the FAA priority ​access to key technologies ​to modernise America's critical infrastructure,\" the ‌FAA ⁠said in its statement."
+    "LAHORE: The Provincial Development Working Party (PDWP) on Friday approved seven development schemes with an estimated cost of Rs167.332 billion and three position papers from different sectors.",
+    "It approved construction of new courts at Faisalabad district headquarters, (ongoing/revised), at a cost of Rs3.33bn and construction of Judicial Complex at Chiniot district headquarters, (ongoing /revised) at a cost of Rs2.696bn.",
+    "The PDWP also approved position papers for the establishment of a climate observatory in Punjab."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648463/faa-finalises-deal-for-potential-stake-in-ai-startup-air-space-intelligence",
-   "image": null,
-   "published_at": "2027-01-01T13:16:59Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055304/provincial-development-working-party-okays-over-rs167bn-uplift-schemes-in-punjab",
+   "image": "https://i.dawn.com/large/2019/06/5d048cbe75818.jpg",
+   "published_at": "2027-01-02T05:36:32Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "d7c81dbc35faa832fabd7a9656ee4a0fd959e6f6",
-   "title": "7 injured in New York City when parked truck explodes: reports",
+   "id": "949725bb0bda5c179a6cdde2542e834e5f17aa8f",
+   "title": "Development work accelerated in Lahore's Walled City areas before Basant",
    "summary": [
-    "Seven people were injured on Friday when a box truck exploded on a street in New York City's East Village neighbourhood, local media reported.",
-    "The truck was parked on East 10th Street in Manhattan when it exploded just after 11.30 am local time (1630GMT), according to local outlet ABC7 New York.",
-    "Truck explodes in NYC, blowing out windows and sending debris flying in terrifying scene https://t.co/MZFj9dQ9jY pic.twitter.com/coeyoDfvUB — New York Post (@nypost) January 1, 2027 The explosion is being investigated as accidental, it added."
+    "LAHORE: The government has accelerated work on the construction of parking plazas, shops, facade improvements and removal of encroachments at Mochi, Texali and Sheranwala gates and bazaars ahead of Basant.",
+    "Lahore Commissioner Muhammad Jahanzeb Awan also paid a visit to Mochi Gate where the work on the construction of a parking facility for more than 550 vehicles and a shopping plaza comprising over 2,400 shops was underway.",
+    "PROMOTIONS: The Inspector General (IG) of Pakistan Railways Police approved the promotion of 86 officers and officials to their next ranks."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648462/7-injured-in-new-york-city-when-parked-truck-explodes-reports",
-   "image": null,
-   "published_at": "2027-01-01T13:08:17Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055308/development-work-accelerated-in-lahores-walled-city-areas-before-basant",
+   "image": "https://i.dawn.com/large/2026/01/29103721451b2f8.webp",
+   "published_at": "2027-01-02T05:29:56Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "e9d3b7d053ba244cdf3e85febaa5dfafa3a0b9fd",
-   "title": "Govt keeps petrol, diesel prices unchanged till Jan 4",
+   "id": "aae80c2fb66efeeeba8dd44ae7ea73e4ce75bf66",
+   "title": "Pilot project launched in Lahore: Tandoors to get subsidised flour to sell affordable roti",
    "summary": [
-    "The Oil and Gas Regulatory Authority (Ogra) on Friday announced that petrol and diesel prices would remain unchanged over the weekend, until January 4.",
-    "On November 2, the government announced that oil refineries would bear a burden of Rs15 billion per month, which would allow petrol to be sold Rs15 cheaper than it was in the global market amid the US-Israeli war on Iran.",
-    "Around 10 million two-wheeler users and 800,000 three-wheeler users would be entitled to relief on 20 litres of fuel per month, translating into a maximum monthly benefit of Rs2,000 per beneficiary."
+    "LAHORE: The Punjab Food Department has launched a pilot project in the provincial metropolis to ensure the availability of affordable roti and naan for the public by providing subsidised wheat flour and maida (fine flour) to registered tandoor owners.",
+    "Food Department Director General Saif Anwar Jappa says that 50,000 wheat flour bags, each weighing 10kg, will be supplied per day to the registered tandoor owners under an arrangement with flour mills in the first phase.",
+    "He says that special registration centres have been established for the tandoor owners willing to join the scheme."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648461/govt-keeps-petrol-diesel-prices-unchanged-until-jan-4",
-   "image": null,
-   "published_at": "2027-01-01T12:56:02Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055314/pilot-project-launched-in-lahore-tandoors-to-get-subsidised-flour-to-sell-affordable-roti",
+   "image": "https://i.dawn.com/large/2019/08/5d42419fafb65.jpg",
+   "published_at": "2027-01-02T05:23:18Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "535e3620304ea4d100a0043b9280555ad9ce5e73",
-   "title": "Heavy snowfall cuts off Astore villages, leaves nearly 200,000 people stranded",
+   "id": "7ca3ce4254c353381d727f10539c67781325dfb7",
+   "title": "Dar urges 'immediate de-escalation' in calls with Saudi, Iranian FMs after US strikes",
    "summary": [
-    "Nearly 200,000 people have been stranded in the snowbound Astore valley of Gilgit-Baltistan following heavy snowfall, with the regional government lacking helicopters and drones to reach isolated communities, Chief Minister Amjad Hussain said on Friday.",
-    "Read: Russian tourist rescued from snowbound Hushe Valley in G-B The chief minister said he had to borrow a helicopter from the Aga Khan Development Network (AKDN) to reach Astore after heavy snowfall disrupted road connectivity.",
-    "Describing snowfall as both a blessing and a source of hardship, he said the immediate priority was to restore road connectivity and reach communities cut off by the heavy snowfall."
+    "According to the statement issued by the Ministry of Foreign Affairs (MoFA), FM Dar received a telephone call from Iranian Foreign Minister Abbas Araghchi, during which the two leaders discussed the latest regional developments.",
+    "Deputy Prime Minister/Foreign Minister Senator Mohammad Ishaq Dar @MIshaqDar50 received a telephone call from the Foreign Minister of the Islamic Republic of Iran, H.E.",
+    "US President Donald Trump confirmed that American forces had launched major missile, air and drone strikes against Iran, accusing Tehran of plotting to assassinate him, members of his Cabinet, US lawmakers and military personnel."
    ],
    "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648459/heavy-snowfall-cuts-off-astore-villages-leaves-nearly-200000-people-stranded",
+   "url": "https://tribune.com.pk/story/2648564/dar-urges-immediate-de-escalation-in-calls-with-saudi-iranian-fms-after-us-strikes",
    "image": null,
-   "published_at": "2027-01-01T11:34:23Z",
+   "published_at": "2027-01-02T05:16:20Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "c50632638517adcab74234fc7816ca9aee54880a",
-   "title": "New provinces debate should be about better governance, not political confrontation: Tariq Fazal",
+   "id": "da68d52b0b3eb6e194f69687b25bfbdf5ef3a9fc",
+   "title": "Bolan University of Medical and Health Sciences VC booked in Rs395 million embezzlement case",
    "summary": [
-    "Read: 'Karachi is Sindh’s jugular vein': President Zardari vows to oppose division of province He said the debate should also consider whether creating new provinces would further widen this divide.",
-    "He added that the Pakistan Peoples Party (PPP), which forms the provincial government in Sindh, should also listen to the \"views and opinions\" of Muttahida Qaumi Movement-Pakistan (MQM-P) and Federal Minister for Health Mustafa Kamal on the matter.",
-    "In response, Sindh CM Murad rejected Naqvi’s assessment that the governance system had collapsed and called the proposal outdated, warning that no bloodshed would be allowed over the creation of new provinces."
+    "Bolan University of Medical and Health Sciences VC booked in Rs395 million embezzlement case"
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648458/new-provinces-debate-should-be-about-better-governance-not-political-confrontation-tariq-fazal",
-   "image": null,
-   "published_at": "2027-01-01T10:35:51Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055455/bolan-university-of-medical-and-health-sciences-vc-booked-in-rs395-million-embezzlement-case",
+   "image": "https://i.dawn.com/large/2020/06/5ef961dc203c6.jpg",
+   "published_at": "2027-01-02T05:15:29Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "a90c340f61b4939b3771e3eb05960f910a10f137",
-   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "id": "854179d5fb9354c9baf8ff512f53d39a57a90bac",
+   "title": "Rat attack not ruled out as probe into newborn’s death in Khairpur continues",
    "summary": [
-    "Anthropic will ​audit its data collection practices and vendor relationships after ‌disclosing two privacy incidents over the past week, its chief technology officer, Rahul Patil, said on Thursday.",
-    "In a post on the company's X account, Patil said ​Anthropic had found mistakes while reviewing its user ​privacy practices and anti-fraud systems, without specifying their nature.",
-    "In ⁠a separate notice from December 31, the Claude maker said ​it had inadvertently shared chat, project and artefact titles from ​its Claude AI service with Sift, a third-party fraud prevention vendor, along with mobile location data in limited cases."
+    "The newborn’s father, Imtiaz Bhanbhro, has kept insisting that the baby was bitten to death by rats in the Neonatal Intensive Care Unit (NICU) of the hospital — a part of the Khairpur Civil Hospital.",
+    "It further stated that at around 7:30am, while preparations were being made to hand over the body to the family, “the doctor on duty noticed a large bleeding wound on the baby’s left shoulder and arm”.",
+    "He said he returned to the Khairpur Civil Hospital and asked doctors about the injury. “I was told that the baby was bitten by rats,” he claimed."
    ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648457/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
-   "image": null,
-   "published_at": "2027-01-01T10:02:51Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055269/rat-attack-not-ruled-out-as-probe-into-newborns-death-in-khairpur-continues",
+   "image": "https://i.dawn.com/large/2019/01/5c2b300a84b9b.jpg",
+   "published_at": "2027-01-02T05:04:58Z",
    "category": "pakistan",
    "related": []
   },
   {
-   "id": "0b08c26c48dc58e23205653eb8be13f25a1b4bc4",
-   "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+   "id": "fc9d0484a1da1062e9de35f03597b0d404ebf769",
+   "title": "Pakistan ready to host US, Iran talks again, says Naval Chief",
    "summary": [
-    "Israeli strikes in Gaza killed at least 20 people on Friday, Palestinian officials said, the highest single-day ​death toll in the devastated territory since Gadi Eisenkot replaced Benjamin Netanyahu as Israeli prime minister on December 10.",
-    "While Eisenkot has tempered Netanyahu's harsh rhetoric and vowed to crack down on Jewish settler attacks in the Israeli-occupied West Bank, the former military chief has also urged continued strikes on Hamas in Gaza and Hezbollah in Lebanon.",
-    "The death toll in Gaza from Israel's military campaign, launched in response to the Hamas attacks of October 7, 2023, that killed 1,200 people, topped 75,000 this week according to Palestinian authorities."
+    "We want the sea lanes to remain open for every nation that depends on them,” he said while addressing the commissioning parade for the 126th Midshipmen and 34th Short Service Commission Course at the Pakistan Naval Academy in Karachi.",
+    "Read: Iran’s response to US-Israeli attacks will be ‘crushing’: Iranian president Highlighting the importance of maritime security for Pakistan's economy, the naval chief said around 95% of the country's trade was conducted through the sea.",
+    "The chief said the Pakistan Navy had launched Operation Muhafizul Bahr in March to escort Pakistani-bound merchant vessels through dangerous waters, adding that young naval officers were already playing an important role in safeguarding the country's maritime interests."
    ],
    "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648456/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot",
+   "url": "https://tribune.com.pk/story/2648563/pakistan-ready-to-host-us-iran-talks-again-says-naval-chief",
    "image": null,
-   "published_at": "2027-01-01T09:46:06Z",
+   "published_at": "2027-01-02T05:03:13Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "4c044684f1020fe12d4774d0bf1d9e6567f70ce2",
+   "title": "Who needs an educated Pakistan?",
+   "summary": [
+    "IN Pakistan, 25.4 million children between the ages of five and 16 were out of school when we last counted our population.",
+    "Poverty, child labour, distant schools, poor teaching, and restrictions on girls’ mobility all help explain why children are out of school.",
+    "The resulting employment opportunities weaken the incentive for poor households to bear the considerable cost of keeping their children in school."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055378/who-needs-an-educated-pakistan",
+   "image": "https://i.dawn.com/large/2026/06/200857433329cfe.webp",
+   "published_at": "2027-01-02T05:02:26Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "2f75d18042cf4b74400689af12185c999b9cf859",
+   "title": "Paradox of writ",
+   "summary": [
+    "The minister’s emphasis on enforcing the state’s writ, even if it means ignoring the mandate of a province’s people, may align with the imperatives of a hybrid system that sustains KP’s ‘dual’ administration under a distorted politico-constitutional order.",
+    "And can the state enforce its writ on the strength of its security and administrative machinery alone, transcending the will of the people and constitutional boundaries?",
+    "It’s the people who form the state and forge its set of laws — the Constitution."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055379/paradox-of-writ",
+   "image": "https://i.dawn.com/large/2025/03/67c91173f15c3.png",
+   "published_at": "2027-01-02T05:00:01Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "f6707ce74c49074c7d06755dddead87ef470a865",
+   "title": "Three ‘RAW agents’ remanded in CTD custody in Karachi for three days",
+   "summary": [
+    "KARACHI: An anti-terrorism court (ATC) on Friday remanded three alleged agents of the Indian intelligence agency, Research and Analysis Wing (RAW), in the custody of the Counter Terrorism Department (CTD) in a case pertaining to the possession of explosive substances.",
+    "The CTD had claimed to have arrested the three suspected Indian agents — Abdul Sattar, Zia-ur-Rehman and Abdullah — in a raid in Soldier Bazaar a day earlier.",
+    "Four separate cases were registered at the CTD police station on charges of terrorism and possession of explosive substances."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055273/three-raw-agents-remanded-in-ctd-custody-in-karachi-for-three-days",
+   "image": "https://i.dawn.com/large/2020/11/5fa0f7c247822.jpg",
+   "published_at": "2027-01-02T04:53:40Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "ec0f40d0b23cd06ef1d0c24f108c66fbf8ede1fc",
+   "title": "New Year celebratory firing in Sindh claims three lives",
+   "summary": [
+    "A 12-year-old boy was hit by a bullet near People’s Chowrangi in the Buffer Zone area and died.",
+    "Nearly three dozen people suffer bullet wounds; police claim arrest of 174 suspects in Karachi, Hyderabad and Larkana He was taken to the Abbasi Shaheed Hospital where doctors pronounced him dead on arrival.",
+    "24 held in Larkana Having imposed a ban on aerial firing and the illegal display of weapons for the occasion, Larkana police carried out operations within the remit of the Waleed, Civil Lines, Ali Gohar Abad and Allahabad police stations and arrested 24 suspects."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055277/new-year-celebratory-firing-in-sindh-claims-three-lives",
+   "image": "https://i.dawn.com/large/2027/01/02010241ceed56b.webp",
+   "published_at": "2027-01-02T04:46:18Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "1ef3b7d086a310bbeb751f0aeee0a7aaf327d7ac",
+   "title": "Rampant terrorism",
+   "summary": [
+    "Both Balochistan and KP adjoin Afghanistan, and have borne the brunt of attacks carried out by terrorist groups, especially the BLA and TTP, which have found sanctuary across the border under the Taliban.",
+    "Pakistan’s military has warned the Taliban of “retribution” for harbouring such elements and has periodically conducted strikes on terrorist camps inside Afghanistan.",
+    "While necessary, security operations must be supported by non-kinetic measures, such as enlisting the help of regional countries to apply strong diplomatic pressure on the Taliban to act against terrorist groups on their soil."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055374/rampant-terrorism",
+   "image": null,
+   "published_at": "2027-01-02T04:46:04Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "da47c268c7907a60066588234b97b85d45cccf4f",
+   "title": "Power shutdown at Hub station to affect Karachi's water supply tomorrow",
+   "summary": [
+    "KARACHI: Water supply to Orangi and Metroville will be partially affected on Sunday (tomorrow) due to a 10-hour power suspension at the Hub Pumping Station for K-Electric’s annual maintenance work.",
+    "A spokesperson for the Karachi Water and Sewerage Corporation (KWSC) said electricity supply to the pumping station would remain suspended from 10am to 8pm, resulting in an estimated shortfall of 50 million gallons per day.",
+    "The spokesperson said supply from the Dhabeji and Gharo pumping stations would remain unaffected."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+   "image": "https://i.dawn.com/large/2026/05/300234041432348.webp",
+   "published_at": "2027-01-02T04:34:00Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "a623060a8a9af34d2f92541ac05dc0cf45f16e19",
+   "title": "Israel says Iran assault will take time",
+   "summary": [
+    "Israeli Prime Minister Gadi Eisenkot said on Saturday that the military operation against Iran would take time and that it was launched because Tehran had accelerated efforts to arm itself with nuclear weapons and \"mass destruction capabilities\".",
+    "He said the joint US-Israeli attacks would be \"intense, focused on significantly damaging the Iranian regime's nuclear and military capabilities over time.\" Eisenkot said he had spoken to Trump several times over the past few weeks.",
+    "The Israeli military official said the operation would take place in stages."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648558/israel-says-iran-assault-will-take-time",
+   "image": null,
+   "published_at": "2027-01-02T04:22:53Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "e3cd315f3bc69039a4f73693109dfa67aeb278c2",
+   "title": "Hamza Shehbaz's courtesy call on Chaudhry Shujaat spurs speculations",
+   "summary": [
+    "Hamza not only met Shujaat but also interacted with his sons, Salik Hussain and Punjab Minister for Commerce and Investment Shafay Hussain, conveying his good wishes for the veteran politician’s health and well-being.",
+    "The outreach comes despite Maryam’s recent public criticism of Salik, who had accused the Punjab government of corruption and questioned, what he described as, extravagant government expenditure, particularly the chief minister’s use of an official aircraft.",
+    "Shujaat had supported Hamza during his brief tenure as Punjab chief minister in 2022, despite opposition from members of his own family, particularly the camp led by Chaudhry Parvez Elahi who subsequently ousted him (Hamza) from the coveted post."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055319/hamza-shehbazs-courtesy-call-on-chaudhry-shujaat-spurs-speculations",
+   "image": "https://i.dawn.com/large/2027/01/02091124982c813.webp",
+   "published_at": "2027-01-02T04:13:36Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "14b37fa4f12517bec40b53163d34e143d13c80bd",
+   "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+   "summary": [
+    "Saudi Arabia's defence ministry said on Saturday it intercepted and ​destroyed five ballistic missiles launched from Iran toward Al ‌Kharj, the site of a US military base, after the United States and Israel began a fresh wave of attacks on Iran.",
+    "Saudi air ​defences later intercepted and destroyed two more ballistic missiles ​launched from Iran towards Al Kharj, southeast of the ⁠capital Riyadh, the Saudi state news agency reported, citing ​the defence ministry.",
+    "Read: Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes The ministry reaffirmed Saudi Arabia's \"legitimate right to take all necessary measures to preserve its security and interests and protect its territory, airspace, ​citizens and residents\"."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648556/saudi-arabia-says-it-intercepts-seven-missiles-launched-from-iran-reserves-right-to-respond",
+   "image": null,
+   "published_at": "2027-01-02T04:10:25Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "2e370f52a54dc4c5f1cd4600eaac9dea1123fc5b",
+   "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
+   "summary": [
+    "Flight disruptions spread across the Middle East on Saturday as Iraq closed its airspace for 24 hours, Saudi Airlines cancelled some Gulf flights, and Dubai reported delays and cancellations following renewed hostilities in the US-Iran war.",
+    "The UAE's General Civil Aviation Authority said it had activated operational response plans and was coordinating with airlines and airport operators to ensure air traffic safety.",
+    "Closures and cancellations across the region Iraq's Civil Aviation Authority announced a 24-hour closure of its airspace to all flights, while Saudi Airlines cancelled flights to Kuwait, Abu Dhabi, Dubai and Bahrain until Sunday morning."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648555/air-travel-disrupted-across-middle-east-after-renewed-us-iran-hostilities",
+   "image": null,
+   "published_at": "2027-01-02T03:50:39Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "08f72f99577399c960e81815e65d65d2b6aa8aa0",
+   "title": "Minister says new canals ‘remain in consideration’",
+   "summary": [
+    "LAHORE: With the proposal to create new provinces already divi­ding opinion across the political spectrum, Minister for Water Res­ources Moeen Wattoo has revived another contentious issue: the proposed construction of new canals.",
+    "He said the earlier decision of the Indus River System Authority (Irsa) on the availability of water for the proposed Cholistan canal had been referred back to the authority by the Council of Common Interests (CCI) after it became controversial.",
+    "The Cholistan canal became the principal flashpoint, with Sindh arguing that the proposed diversion would undermine its water rights under the 1991 Water App­ortionment Accord and aggravate shortages in the lower riparian province."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055353/minister-says-new-canals-remain-in-consideration",
+   "image": "https://i.dawn.com/large/2027/01/020836150b6d51a.webp",
+   "published_at": "2027-01-02T03:38:47Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "bedbf1d8aae3784358f9ff729d010c8fd9723f13",
+   "title": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
+   "summary": [
+    "The Baltistan, Astore Valley and Kargil-Skardu roads have been cut for over a week, along with link roads to upper areas of Astore, Skardu, Shigar, Ghanche and Ghizer.",
+    "Astore was the worst-hit district, with up to 10 feet of snow in its upper areas.",
+    "Those who must travel should check road conditions with district administrations, traffic police or disaster management units, ensure their vehicles are roadworthy and carry emergency supplies."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
+   "image": "https://i.dawn.com/large/2027/01/020344589d88cb1.webp",
+   "published_at": "2027-01-02T03:17:25Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "6fe4a9a1ed0ddbe91545a7684b2cf5e42a5fe77f",
+   "title": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
+   "summary": [
+    "Iran’s Islamic Revolutionary Guard Corps (IRGC) announced that it had launched missile and drone attacks against US and Israeli targets, later confirming operations against targets in Israel, Kuwait, Saudi Arabia, Qatar and the UAE.",
+    "Saudi Arabia’s Defence Ministry said its air defences intercepted and destroyed seven missiles launched from Iran that targeted the eastern province of Al-Kharj.",
+    "Meanwhile, Iran launched successive waves of missile attacks against Israel following the resumption of large-scale US-Israeli military operations against the Islamic Republic early Saturday."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648552/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes",
+   "image": null,
+   "published_at": "2027-01-02T03:07:24Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "6304f62edf39d23738fa8a8e310a7a63ae03e70a",
+   "title": "Cuba says drones built at bombed military site were strictly for defence",
+   "summary": [
+    "Cuba said on Friday that drones manufactured at a military-industrial complex struck by US bombs ‌were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had housed a drone manufacturing facility.",
+    "Read: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Lazaro Hernandez, director of the Granma military-industrial complex, said two ​buildings were destroyed and two others partially destroyed during the strike.",
+    "The ​other, a grey, catamaran-shaped marine ⁠drone on display for reporters, was labelled \"Mariana.\" A third table displayed what Cuban military officials told reporters were strap-like pieces of the bombs used by the US and recovered from the site."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648551/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defence",
+   "image": null,
+   "published_at": "2027-01-02T03:05:13Z",
    "category": "pakistan",
    "related": [
     {
-     "source": "Express Tribune",
-     "url": "https://tribune.com.pk/story/2648528/under-eisenkot-20-killed-in-gazas-deadliest-day"
-    }
-   ]
-  },
-  {
-   "id": "2925a63cbca2e6618e4e7ad8925b7316b30f7ee5",
-   "title": "New York's AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-   "summary": [
-    "Frontier artificial intelligence (AI) developers operating in New York must now report critical safety incidents to a state agency within 72 hours and publish transparency reports when they release new or substantially different models, Governor Kathy Hochul said on Friday.",
-    "Larger frontier AI developers, which are defined in the law as those with more than $500 ​million in annual gross revenue including affiliates, have additional requirements.",
-    "Hochul signed the bill in December 2025 after negotiating changes with ⁠lawmakers. ​Under the law's text, the state's attorney general can bring ​civil actions against large frontier developers for failing to submit required reporting or making false statements."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648451/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents",
-   "image": null,
-   "published_at": "2027-01-01T08:56:22Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "b18556357fba9c1c08543b1fca793a8ae0f26139",
-   "title": "Deep snow, bad weather hamper rescue efforts at IIOJK avalanche site",
-   "summary": [
-    "Deep snow and freezing temperatures are hampering rescue efforts ​in a remote avalanche-hit village in Indian Illegally Occupied Jammu and Kashmir (IIOJK), an Indian army official ‌said on Friday, as more bodies were recovered and people from nearby areas were evacuated.",
-    "Read: 65 perish in IIOJK avalanche Teams ​of rescuers had to cross areas of 14-foot-deep snow, slowing access to remote ​locations, the Indian army official said, adding that several people were still believed to be trapped under the snow.",
-    "A helipad has been set up near GG Sheikh ​village to bring in the National Disaster Response Force in ​order to ⁠speed up evacuation and rescue operations, the local official said."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648450/deep-snow-bad-weather-hamper-rescue-efforts-at-iiojk-avalanche-site",
-   "image": null,
-   "published_at": "2027-01-01T08:21:34Z",
-   "category": "pakistan",
-   "related": [
-    {
-     "source": "Express Tribune",
-     "url": "https://tribune.com.pk/story/2648525/bad-weather-hampers-iiojk-avalanche-rescue"
-    }
-   ]
-  },
-  {
-   "id": "36487ce102107e58a2ae185f2e4178cd3956b211",
-   "title": "Dar directs ministries to meet commitments to retain Pakistan’s GSP+ status",
-   "summary": [
-    "Chairing an inter-ministerial meeting in Islamabad to review Pakistan’s GSP+ status, Dar emphasised the importance of timely compliance and called for the engagement of technical experts to facilitate the process.",
-    "In a statement shared on X, the Foreign Office (FO) said, “The DPM/FM underscored the importance of Pakistan’s GSP Plus status in promoting exports and supporting economic development.",
-    "Read: GSP+ alone won't keep EU open Pakistan’s ambassador to Belgium and the European Union, the special secretary interior, senior FO officials and representatives of other concerned ministries and departments also attended."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648447/dar-directs-ministries-to-meet-commitments-to-retain-pakistans-gsp-status",
-   "image": null,
-   "published_at": "2027-01-01T07:34:14Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "131faa9ea7a1fd1ee83053a60b9b48c218511a35",
-   "title": "PM Shehbaz stresses need to align cybersecurity capabilities with modern requirements",
-   "summary": [
-    "\"National cybersecurity capabilities must be aligned with modern requirements to protect national digital assets and critical information systems in light of emerging cyber threats,\" he said, according to a statement issued by the Prime Minister's Office (PMO) on X.",
-    "The briefing further stated that all federal and provincial institutions had been directed to upload details of their digital assets to the National Cyber Emergency Response Team's (nCERT) digital portal.",
-    "The ministry said Pakistan was strengthening its national cybersecurity framework in response to these challenges and shifting towards “a more proactive, intelligence-driven and coordinated national cyber defence”."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648446/pm-orders-regular-security-audits-to-protect-pakistans-critical-digital-infrastructure",
-   "image": null,
-   "published_at": "2027-01-01T07:31:44Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "676ca22555d067543a71169b8b7d50dd7497d756",
-   "title": "FO terms India's criticism of PSL's ability to attract foreign players 'unwarranted'",
-   "summary": [
-    "The spokesperson also reiterated Pakistan's rejection of India's December 23 statement concerning its counterterrorism operations in Afghanistan.",
-    "FM Dar's visit to Berlin Earlier in the briefing, the spokesperson highlighted Deputy Prime Minister and Foreign Minister Senator Mohammad Ishaq Dar's visit to Berlin from December 18 to 19, during which he participated in several regional and international engagements.",
-    "The spokesperson said the engagement reflected Pakistan's continued commitment to strengthening relations with Bangladesh and promoting greater regional cooperation in South Asia."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648445/pakistan-rejects-indias-criticism-of-afghanistan-strikes-questions-silence-on-reko-diq-attack",
-   "image": null,
-   "published_at": "2027-01-01T06:58:12Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "fbf891457ae9f7f1df109bb460b257aac3ba9a93",
-   "title": "China’s new CG vows to deepen economic cooperation with Sindh, Balochistan",
-   "summary": [
-    "In his New Year message issued by the Consulate General, Yao, who is the 18th Chinese consul general in Karachi, said both provinces remained central to advancing bilateral relations and translating the potential of CPEC into tangible development outcomes.",
-    "The Chinese consulate's jurisdiction covers Sindh and Balochistan, two provinces that host several strategic Chinese investment and infrastructure projects.",
-    "Read: China backs Pakistan’s counterterrorism drive, eyes deeper CPEC cooperation The initiative, he said, would be closely aligned with Pakistan's Uraan Pakistan economic development framework, which is built around the five Es."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648444/chinas-new-cg-vows-to-deepen-economic-cooperation-with-sindh-balochistan",
-   "image": null,
-   "published_at": "2027-01-01T06:57:00Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "bb6596043ce375f3b591245a1beaaac625ab2f36",
-   "title": "Mike Hesson scours President’s Cup talent",
-   "summary": [
-    "Pakistan have intensified efforts to assemble a strong squad for the ICC Men's Cricket World Cup, with head coach Mike Hesson and members of the national selection committee closely monitoring players' performances in the ongoing President's Cup One-Day tournament in Karachi.",
-    "Players who impress in the President's Cup will strengthen their claims for selection in the national squad for the three-match ODI series against Ireland, scheduled to take place in Lahore this month.",
-    "The Ireland series will be an important opportunity for players performing consistently in domestic cricket to demonstrate their ability at international level and make a case for inclusion in Pakistan's World Cup plans."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648443/mike-hesson-scours-presidents-cup-talent",
-   "image": null,
-   "published_at": "2027-01-01T06:43:52Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "0081e1dd73b9f9db4f4092172b79fcebcecbc105",
-   "title": "'Don't harbour terrorists or send them to us': DG ISPR warns Afghanistan of retribution",
-   "summary": [
-    "Asked why he believed Kabul was supporting the Tehreek-e-Taliban Pakistan (TTP), Chaudhry questioned the legitimacy and inclusiveness of the Afghan Taliban regime, asking whether it represented the country's population or had come to power through an electoral process.",
-    "\"Pakistan, keeping on the policy that whoever is in Kabul, we engage with them, we engaged with the Taliban, because they were the so-called power centre at the time,\" Chaudhry said.",
-    "Chaudhry accused India of supporting terrorist organisations operating against Pakistan through Afghanistan and said Islamabad had evidence of financial transfers, meetings, training and medical assistance involving Indian officials and terrorist outfits."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648418/dg-ispr-warns-afghanistan-of-retribution-for-harbouring-terrorists",
-   "image": null,
-   "published_at": "2027-01-01T03:02:58Z",
-   "category": "pakistan",
-   "related": [
-    {
-     "source": "Express Tribune",
-     "url": "https://tribune.com.pk/story/2648535/army-warns-kabul-of-retribution-amid-terror-surge"
-    }
-   ]
-  },
-  {
-   "id": "0389de98e724cb47f4072b5a5b297fa122e15570",
-   "title": "Security forces kill two terrorists in Balochistan operation: state media",
-   "summary": [
-    "Security forces killed two terrorists belonging to Fitna al-Hindustan during an intelligence-based operation (IBO) in the Haji Shahr area of Balochistan's Kachhi district, Radio Pakistan reported on Friday, citing security sources.",
-    "Read: 22 terrorists killed in multiple K-P operations: ISPR Terrorism is a growing problem for Pakistan, with the number of attacks rising every year since 2022, according to Armed Conflict Location & Event Data (ACLED), a global monitoring organisation.",
-    "Over the past few years, Balochistan has witnessed an increase in terrorist attacks, with terrorists frequently targeting convoys, abducting security personnel and civilians, and attacking security and civilian installations."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648405/security-forces-kill-two-terrorists-in-balochistan-operation-state-media",
-   "image": null,
-   "published_at": "2027-01-01T01:16:32Z",
-   "category": "pakistan",
-   "related": [
-    {
-     "source": "Express Tribune",
-     "url": "https://tribune.com.pk/story/2648517/forces-kill-two-terrorists-in-balochistan-op"
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence"
     }
    ]
   }

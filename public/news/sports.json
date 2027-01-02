@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T03:19:22.941820Z",
+ "generated_at": "2027-01-02T11:18:24.594731Z",
  "story_count": 40,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
-  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/home": "ok",
+  "https://www.dawn.com/feeds/pakistan": "ok",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -20,343 +20,220 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
-   "id": "ec51f91eb7b3c160ba8987202626c7919960299d",
-   "title": "Dunleavy: Porzingis' no-show was 'lowbrow move,' put Warriors in tough spot",
+   "id": "d6f84f5f4b962b7cd275c9923a32cc0e3dd77acf",
+   "title": "Brighton v Manchester United: Premier League – live",
    "summary": [
-    "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"lowbrow move\" that put the Warriors in a difficult spot."
+    "⚽ Premier League updates from the 12.30pm GMT kick-off⚽ Live scores | Table | Follow us on Instagram | Mail BarryFor Manchester United, Leny Yoro and Carlos Baleba remain sidelined with hamstring injuries, while Mason Mount is expected to miss “a few weeks” with an ankle injury.",
+    "Benjamin Sesko, Matthijs De Ligt, Matheus Cunha and Manuel Ugarte are also out, while there are still doubts over the fitness of Lisandro Martinez.",
+    "Andrey Santos is suspended after picking up his fifth booking of the season against Sunderland."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+   "image": "https://i.guim.co.uk/img/media/f8b9b639ded6e2d96a5ed71a499e31aa921d048a/1194_1434_2629_2103/master/2629.jpg?width=140&quality=85&auto=format&fit=max&s=97cc26d8dc585551e6ffa92c08d44424",
+   "published_at": "2027-01-02T11:00:47Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "2a404ae151f5ac271594b4380fd26989c0b2afbe",
-   "title": "Lions' Campbell: 'Full movement' in extremities, responding in 'incredible ways'",
+   "id": "db8febfecd743e0decf135c50cbeef22ac6f9f68",
+   "title": "Fleetwood say Neal sacked for ‘alleged discriminatory behaviour’; Calvert-Lewin on death threats – matchday live",
    "summary": [
-    "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\""
+    "Is Bruno Fernandes a kettle, blowing hot and cold?"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "image": "https://i.guim.co.uk/img/media/af5c2db588833e137c9fc9e2f0c8c136d6a15184/0_340_2336_1869/master/2336.jpg?width=140&quality=85&auto=format&fit=max&s=b19b6163941569b02d2c68e1a7aa2f19",
+   "published_at": "2027-01-02T11:00:14Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "0199e3713870dff76b748de0b29782460f37518f",
-   "title": "Peach perfect: Stockton, No. 1 Dawgs dominate BYU to reach CFP semifinals",
+   "id": "de09219690e02c8db50b0bf4ded2a12558cee59a",
+   "title": "What lies ahead in the 2027 GAA inter-county season?",
    "summary": [
-    "Chris Cole recovered a blocked punt in the end zone, Gunner Stockton passed for two touchdowns and No. 1 Georgia dominated BYU to reach the CFP semifinals."
+    "As the GAA's inter-county season returns, BBC Sport NI looks at some of the talking points before the action begins."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50941876/gunner-stockton-no-1-georgia-rout-byu-reach-cfp-semis",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/articles/ckn8897lqqx1o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
+   "published_at": "2027-01-02T10:12:17Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "3c08e5b2caf8cb4b79e1f195a61c1c313ed54b64",
-   "title": "Giants claim QB Wentz off waivers; McCarthy out at least 4 games after IR move",
+   "id": "3629424fbd5d3ee194c4fcd5a6e0f6836e4f4403",
+   "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
    "summary": [
-    "The Giants claimed quarterback Carson Wentz off waivers Friday and sent J.J.",
-    "McCarthy to IR, meaning he must miss at least four games."
+    "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
+   "published_at": "2027-01-02T09:26:07Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "f059a3d89d9e0e47caa1dbdc90e6f7c4d75edffc",
-   "title": "Iowa's Ferentz: Pivotal fake gone bad was 'mishap' due to miscommunication",
+   "id": "b17e3e605334ab7036749c8e2cf364ccf6f389b9",
+   "title": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
    "summary": [
-    "Iowa coach Kirk Ferentz said the second fake attempt vs. Notre Dame on Friday was a \"mishap\" and was never supposed to happen."
+    "Donald Trump wants the UFC to stage fights on military bases.",
+    "According to the US president, Donald Trump, 32 bombs were dropped in total.The Trump administration did not present public evidence of an imminent threat.",
+    "Cuba lacks the military capacity to threaten the US mainland and is experiencing an economic crisis and severe shortages of food and medical supplies, exacerbated by a US-led oil embargo and economic sanctions."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50941179/kirk-ferentz-failed-fake-iowa-cfp-loss-was-mishap",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+   "image": "https://i.guim.co.uk/img/media/3363c513b7435615e7b472c469777fcac06e5c3e/642_0_6397_5121/master/6397.jpg?width=140&quality=85&auto=format&fit=max&s=5f888cf068853ad8dc43be7fd71d00be",
+   "published_at": "2027-01-02T09:00:44Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "0935c856029267138a5ea1f9046cbae64eb15774",
-   "title": "Rose Bowl forced to move to Saturday due to persistent storms",
+   "id": "cbc845bd8a38bbd1752952f101e83dbcb4512f66",
+   "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
    "summary": [
-    "Heavy rains, flooding and a tornado warning plaguing the Los Angeles area, including Pasadena, have forced the Rose Bowl to be postponed to Saturday."
+    "As we turn our focus to 2027 we are looking forward to hosting fans from all over the globe to showcase our culture, cuisine and love for footballThe countdown to the 2027 World Cup is on and in Brazil we are ready to welcome you with open arms.",
+    "We do not know how many people will attend but early ticket sales suggest it is going to be one big party.",
+    "If you are looking for a month filled with football, music, culture and unforgettable experiences, there will be no better place to be.If you are planning to attend the June-July extravaganza please do take the time to get to know the country beyond football."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+   "image": "https://i.guim.co.uk/img/media/b5a7e91b93aa747042cd95200adefca7187a0842/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=22e3d10794fee652f1f2ab46e24ba494",
+   "published_at": "2027-01-02T08:00:44Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "7a216b7c2629f59a8c63229bde7b1253034b6f47",
-   "title": "🏈 Guide to NFL Week 17: Matchup previews, predictions, picks and nuggets",
+   "id": "8c5fb0a2a61adef6e6f2a08df85a5272eee9cadd",
+   "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
    "summary": [
-    "Get ready for Lions-Bears, Giants-Cowboys, Seahawks-Panthers and more.",
-    "We have picks, predictions and more for 15 remaining games this week."
+    "Celtic’s backroom failures leave Martin O’Neill in the firing line as Rangers host on Sunday while unbeaten in 21 gamesSeldom in recent history has it been so appropriate to depict an Old Firm fixture as a tale of two managers.",
+    "Celtic will cross Glasgow on Sunday with opprobrium swirling around Martin O’Neill.",
+    "It has reared its head again around O’Neill, who has been viciously criticised in certain circles amid Celtic’s struggles."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+   "image": "https://i.guim.co.uk/img/media/7ecdc5732048580613302c6dcf1ff62eecea276f/404_349_4109_3287/master/4109.jpg?width=140&quality=85&auto=format&fit=max&s=f0eb12af1ca33df7b1cbc80e5d77d878",
+   "published_at": "2027-01-02T08:00:44Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "56b8a8704e9febb68e858e38c74ef06b79e77016",
-   "title": "UGA's Dinkins, week after arrest: Handcuffs celebration after INT 'dumb' to do",
+   "id": "04ba0c3fa9ea109b5a0da59262a2e6a2e3079e19",
+   "title": "Littler 'might not' play in 2027 Premier League",
    "summary": [
-    "Georgia safety Rasean Dinkins acknowledged after Friday's Peach Bowl win that he erred in making a handcuffs celebration following a first-half INT."
+    "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50942302/georgia-rasean-dinkins-handcuffs-celebration-was-dumb",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T02:06:31Z",
+   "published_at": "2027-01-02T07:59:25Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "8711e0d8c051c4455004c8bb1da9aacab4242140",
-   "title": "Baylor's Gifford apologizes: 'Fell short' with apparent kick of Missouri WR",
+   "id": "ceb79c953e67d3decc02fa98954033c7f87bed0b",
+   "title": "Babysitters & nappy-changing owner - England captain's rugby return",
    "summary": [
-    "Baylor's Micah Gifford posted an apology after he was seen appearing to kick Missouri wide receiver Shaun Terry II in the head during a bowl brawl, as sources say the safety is entering the transfer portal."
+    "Eleven weeks after giving birth to her daughter, Zoe Stratford is preparing to make her return to rugby - and make her Sale Sharks debut in the process."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50939551/baylor-micah-gifford-apologizes-role-brawl",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T02:06:31Z",
+   "published_at": "2027-01-02T07:31:00Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "a9c2bb8162bd35a515230b52e975a4375b57d835",
-   "title": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
+   "id": "8f508d9da01bc2d4637e6b9c1f1cb05cf4e5f890",
+   "title": "Raducanu helps GB win on her return from injury",
    "summary": [
-    "An early look at each semifinal matchup and how each team can advance to the national championship."
+    "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T01:48:18Z",
+   "published_at": "2027-01-02T06:59:27Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "9bd8722e787fb782e364d55fb4d71ac402b7368c",
-   "title": "Connelly: The Georgia machine rolls, plus more from CFP quarterfinals",
+   "id": "d7c0ef0aa8304e1816d77705ba9a6e8593c28fdc",
+   "title": "The sidearm men - meet England's secret weapons",
    "summary": [
-    "The quarterfinals present underdogs, stylistic battles and star QBs."
+    "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T01:44:42Z",
+   "published_at": "2027-01-02T06:41:20Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "ef69bf2f577f35cbe4f842fc430a28ea54be6384",
-   "title": "NFL Week 17 inactives watch: Christian McCaffrey out, CeeDee Lamb doubtful and more",
+   "id": "c3c53ab6364becf76329b35dc6ef300d2aba40e7",
+   "title": "Who am I? Plus today's other quizzes",
    "summary": [
-    "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff."
+    "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T01:12:09Z",
+   "published_at": "2027-01-02T06:37:08Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "93e7769615254a0deedb74a0dff7ef9599083e86",
-   "title": "The Playbook: Lineup locks and projected scores for every Week 17 game",
+   "id": "d6f995fe24c023c471235cd18f69f20f09c16b5b",
+   "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
    "summary": [
-    "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games."
+    "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career.",
+    "Now he is one of Europe's best young coaches."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T01:12:09Z",
+   "published_at": "2027-01-02T06:33:31Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "86259b17ba2fb12dadb7551547a0d8abdc14aa64",
-   "title": "Medal-round predictions, top players for the 2027 IIHF World Junior Championship",
+   "id": "64929fbb6aa08d1afdc96d6d14f4f2e080c12c06",
+   "title": "Travis Head makes Australia captaincy call, Starc remains on track for Sydney Test",
    "summary": [
-    "As the knockout round begins, here are the keys to each quarterfinal and picks for who makes the podium."
+    "Opening batter suggests he does not want full-time job Starc gets through nearly eight overs in nets on SaturdayTravis Head has given the strongest indication yet he does not want to be Australia’s next full-time Test captain, concerned about the extra workload of the role.The topic of Pat Cummins’ eventual successor has become a talking point again this summer, with Head and Steve Smith his current deputies."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/story/_/id/50941633/2027-iihf-world-junior-championship-top-teams-players-medals-predictions-picks",
-   "image": null,
-   "published_at": "2027-01-02T01:00:41Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/02/travis-head-makes-australia-test-captaincy-call",
+   "image": "https://i.guim.co.uk/img/media/2f72668faf2eccb44bb3314e82fe1d2e3596e6ed/418_0_4114_3293/master/4114.jpg?width=140&quality=85&auto=format&fit=max&s=976c0abbe227c554a2011be9e8013ee4",
+   "published_at": "2027-01-02T04:21:53Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "7ff140a7bc092517d7a4d4c91df1b8bae24e6bf1",
-   "title": "Seven big questions that will shape the NBA season in 2027",
+   "id": "8a89fd69910d80ed256b891802624f8f2267cfef",
+   "title": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
    "summary": [
-    "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast."
+    "Raducanu beats Parry in her first match for six monthsBritain get off to winning start against France in SydneyDeep into her first set of competitive tennis in six months, Emma Raducanu found herself flitting from side-to-side in desperate pursuit of the ball.",
+    "After months of rehab to heal the painful stress fracture in her right foot, this was an early test of Raducanu’s movement.She passed it with ease, responding to Parry’s volley with an angled forehand winner.",
+    "Raducanu then quickly closed out the first set before holding off a spirited fightback from Parry to finish her comeback match with an excellent 7-5, 6-4 victory, earning Great Britain the first rubber against France."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
-   "image": null,
-   "published_at": "2027-01-02T00:51:04Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "c23a5ab7e3675fe8b6a772a5a0d26f0b87c8844f",
-   "title": "Kram: Seven intriguing storylines I'm monitoring, including Kevin Durant's usage",
-   "summary": [
-    "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50849986/nba-biggest-trends-trade-deadline-new-year",
-   "image": null,
-   "published_at": "2027-01-02T00:51:03Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "240a642792426f49786b65d1ef8eb175d3ee1604",
-   "title": "NHL Power Rankings: The top January game for all 32 teams",
-   "summary": [
-    "Here are the games to circle on your calendar for the coming month."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/story/_/id/50931920/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
-   "image": null,
-   "published_at": "2027-01-02T00:50:32Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "6fda50a6f73b3a909a32363cbe11d088783026f5",
-   "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
-   "summary": [
-    "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
-   "image": null,
-   "published_at": "2027-01-02T00:49:05Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "9191499e13b07c14005f447aedfb521473f405d8",
-   "title": "Transfer rumors, news: Man United among clubs eyeing Arsenal's Lewis-Skelly",
-   "summary": [
-    "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-   "image": null,
-   "published_at": "2027-01-02T00:49:05Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "16cf91f6a8cf1f7b03c3f2c50e51d2a9dfe471e9",
-   "title": "Watch guide: 10 must-see games in January",
-   "summary": [
-    "30, these are the games that could impact March."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50924957/top-games-guide-january-sec-big-ten-acc-big-east-big-12",
-   "image": null,
-   "published_at": "2027-01-02T00:48:47Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "7be2c61f5ed01493fb136c6bf782bede07c54449",
-   "title": "Predicting the March Madness potential of all 16 SEC teams",
-   "summary": [
-    "No one can match the SEC's record 14 bids from 2025.",
-    "But if anyone can get close, it's the SEC."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50929564/sec-preview-march-madness-prediction-tiers",
-   "image": null,
-   "published_at": "2027-01-02T00:48:47Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "4cdf1aeda6b113b10f175036d39c0589056e17dd",
-   "title": "30 wishes for soccer in 2027: Transparency, Man City justice, United normality",
-   "summary": [
-    "To celebrate the new year, Gab Marcotti shares his 30 wishes for world soccer that he'd like to become reality in 2027."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50938153/30-soccer-wishes-2027-new-year",
-   "image": null,
-   "published_at": "2027-01-02T00:48:21Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "d4131aadb9a151921b13e19f7d925a7bbb304bb8",
-   "title": "Early contenders for 2027 Puskás, Marta awards",
-   "summary": [
-    "We're still waiting for last season's FIFA goal of the year nominees.",
-    "So instead, here are some amazing goals that could be up for the 2027 awards."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
-   "image": null,
-   "published_at": "2027-01-02T00:48:21Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "3517fea7e1da323e07ef5629293940807e5af17d",
-   "title": "2026 College Football Playoff quarterfinals: What's next for each eliminated team?",
-   "summary": [
-    "As the CFP quarterfinals cut eight teams down to four, we look at what's next for each eliminated team."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50925815/2026-college-football-playoff-quarterfinals-elimination-teams",
-   "image": null,
-   "published_at": "2027-01-02T00:45:11Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "758208ba221cd819215a4a3ca628dc3820232fa6",
-   "title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
-   "summary": [
-    "Jake Dickert's departure still looms large over Wake Forest as the Deacons get ready for the CFP."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
-   "image": null,
-   "published_at": "2027-01-02T00:43:58Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
+   "image": "https://i.guim.co.uk/img/media/b314c75fff14d1d77d74d04db3b5ba0e480a08a3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d2abfa2d8c44dc76f6112895e754dca2",
+   "published_at": "2027-01-02T03:59:28Z",
    "category": "sports",
    "related": []
   },
   {
    "id": "ea61c9863d7db093117a6252a50a5d0d4f4e5881",
-   "title": "Littler to face Humphries in huge semi-final clash",
+   "title": "Littler to face Humphries in titanic semi-final tie",
    "summary": [
-    "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie."
+    "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie."
    ],
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
@@ -369,7 +246,7 @@
    "id": "15d6f51bf0e20d312d5a0e817ac1f65229f7cc47",
    "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
    "summary": [
-    "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?"
+    "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?"
    ],
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
@@ -434,7 +311,7 @@
   },
   {
    "id": "523bd96978f1c603a7880b2d50813b49b7ddefd3",
-   "title": "Knight shines as Gloucester beat Bristol in snow",
+   "title": "Four-try Knight shines as Gloucester beat Bristol in snow",
    "summary": [
     "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5."
    ],
@@ -524,19 +401,6 @@
    "related": []
   },
   {
-   "id": "07b535f5d2b59e265c34753f7a7b2a0244fe7d55",
-   "title": "'Doesn't get any better than this:' The battle for NFC North title",
-   "summary": [
-    "It's all to play for when the Lions visit the Bears at Soldier Field."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting",
-   "image": null,
-   "published_at": "2027-01-01T21:08:34Z",
-   "category": "sports",
-   "related": []
-  },
-  {
    "id": "41ccf455247d0e325342af492f8626cd2871028a",
    "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
    "summary": [
@@ -546,6 +410,151 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2027-01-01T20:17:58Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "14d50aa2344bb13ccd4324e2fa066d0beba1b069",
+   "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+   "summary": [
+    "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T19:08:26Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "343e17e9e71214743c34f9d407acf0f79470f7d6",
+   "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+   "summary": [
+    "Wake Forest and Texas to meet on Saturday at 4pm ETRoads around Pasadena stadium submerged by floodingRose Parade postponed for first time in 138 yearsThe Rose Bowl has been postponed until Saturday after a powerful winter storm brought widespread flooding and the threat of tornadoes to southern California, with organizers urging fans to stay away from the stadium.The College Football Playoff quarter-final between No 4 Wake Forest and No 5 Texas will kick off at 1pm local time (4pm ET) on Saturday following a joint decision by tournament organizers, local authorities, both universities and their respective conferences."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+   "image": "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e",
+   "published_at": "2027-01-01T19:07:23Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "4e360e8f3cf88278417eaeaef4720f5ea58ad131",
+   "title": "Swansea boss plans one beer to mark first home win",
+   "summary": [
+    "Freyr Alexandersson pledges to allow himself one beer in celebration after registering the first home win of his Swansea City reign."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx244977l9e4o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T19:05:32Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "0b39a4c2540769e89d2b2cb5197d31833a949db1",
+   "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston: football news – as it happened",
+   "summary": [
+    "Aaron Ramsey’s Bristol City reign began with defeat while table-topping Boro thrashed rock-bottom PrestonJanuary is an expensive time to buy, unless you’re shopping at Debenhams, and these 10 players won’t come cheap:Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in England, after he passed away at the age of 82."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+   "image": "https://i.guim.co.uk/img/media/51a703d95765a228519d5bc9adf2a17876838491/191_0_3006_2405/master/3006.jpg?width=140&quality=85&auto=format&fit=max&s=58eef580230cfaa710c42db75eaee9fc",
+   "published_at": "2027-01-01T17:54:12Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "0f53c35f6a47224be77c6d64ee31e7458c46abad",
+   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+   "summary": [
+    "West Brom defeat Stoke and leapfrog them to secondBurnley come from two down to beat Sheffield UnitedMiddlesbrough strengthened their position at the top of the Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg.The Teessiders were in imperious form as they scored four goals before the break, with Aidan Morris claiming a double and Tommy Conway and Amario Cozier-Duberry also finding the net."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+   "image": "https://i.guim.co.uk/img/media/757bc3198b4b906abd3ef14b2576ae2cf66e17ac/212_0_4582_3665/master/4582.jpg?width=140&quality=85&auto=format&fit=max&s=6e96b54707f560766ea5c3aeaedc2b5c",
+   "published_at": "2027-01-01T17:53:33Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "6c299f2ff94a13267613437679c1cac78568e762",
+   "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+   "summary": [
+    "The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different.",
+    "Outside, a colourful pop-art poster depicts Aaron Ramsey as a superhero, red cape soaring through the air.",
+    "Leaning into the West Country thing, the establishment has christened him Ciderman.Bristol City require a saviour to maintain their Championship status and the early signs, chiefly a swarming second-half performance, were positive despite Ramsey’s first game ending in defeat."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+   "image": "https://i.guim.co.uk/img/media/c8afd274602218848534d3b6aa9ede1c9fa5fe77/243_0_4008_3205/master/4008.jpg?width=140&quality=85&auto=format&fit=max&s=a437b29088ded08ad2130e3e5d2fbc00",
+   "published_at": "2027-01-01T17:10:35Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "eb45d52f435203a92d4d0f462476b69e4d44e5b7",
+   "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+   "summary": [
+    "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T16:52:59Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "73c9c555a9c2eb1f4d86b09af28ad420587d1e5b",
+   "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+   "summary": [
+    "South African club ‘deeply saddened’ after player dies of head injury sustained on 19 DecemberThe Brazilian forward Arthur Sales has died at the age of 24 after sustaining a head injury in training with his South African club Mamelodi Sundowns.Sales, who previously played in Brazil, Belgium and Portugal, was part of the Sundowns team that lost to Paris Saint-Germain in the Intercontinental Cup final in Qatar on 16 December."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+   "image": "https://i.guim.co.uk/img/media/9048d5a5d541de736367a9c328814d86628a6c45/781_281_3817_3053/master/3817.jpg?width=140&quality=85&auto=format&fit=max&s=749cfc5c863ca27a00092cb7eeac7662",
+   "published_at": "2027-01-01T16:51:59Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
+   "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "summary": [
+    "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T15:44:39Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "0725def9fbdee258b3c86c48dbd472a1bedec27e",
+   "title": "We discussed following legends - Maresca on Moyes chat",
+   "summary": [
+    "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T12:50:54Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "542ebf15936f3115a07149eacb27541f695ccb34",
+   "title": "Patterson-White can handle decider - Atkinson",
+   "summary": [
+    "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T12:36:19Z",
    "category": "sports",
    "related": []
   }

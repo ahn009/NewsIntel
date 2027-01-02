@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T03:19:22.939203Z",
+ "generated_at": "2027-01-02T11:18:24.575871Z",
  "story_count": 60,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
-  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/home": "ok",
+  "https://www.dawn.com/feeds/pakistan": "ok",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -20,794 +20,815 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
   {
+   "id": "b6693f0574f23b0b227bf02f4b6fea0861e54e48",
+   "title": "Why have the US and Israel launched fresh strikes on Iran?",
+   "summary": [
+    "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T11:15:04Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "a2c324bd1b511236cfeef42fad52c60fa2744286",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": [
+    "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T11:13:58Z",
+   "category": "world",
+   "related": []
+  },
+  {
    "id": "f247b8fef85612052a07af0fadd48e99ef2452d1",
-   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
    "summary": [
     "The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading..."
    ],
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
-   "published_at": "2027-01-02T03:00:24Z",
+   "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830",
+   "published_at": "2027-01-02T11:09:38Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "555ec0951cf2fa6edf634f45446e2be14b0dc706",
-   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "id": "b6f56f833d476b1618dd44b418c8778d032b0936",
+   "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
    "summary": [
-    "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone"
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-02T02:47:19Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "e40a35bcfbe9f0893205014be85c56261848c3a3",
-   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-   "summary": [
-    "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-02T02:43:38Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "7ebcc50266b891a8a0514fbc5898377ac62e1416",
-   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-   "summary": [
-    "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rantMiddle East crisis – latest updatesThey used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent.",
-    "But bombing two countries in a week may just be madness.Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks."
+    "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon saysWhen Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him on realizing a rightwing remake of the US’s laws.",
+    "Instead, the 119th Congress concluded two years later with a stark rebuke of the president and a trail of unmet campaign promises.While the president had success in whipping Republicans to quickly approve a sweeping domestic policy bill that paid for his mass deportation campaign and extended tax cuts, his interest in Congress waned afterwards, as he focused on expanding his own powers at home and waging conflict abroad without consulting the legislative branch."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-   "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
-   "published_at": "2027-01-02T02:24:40Z",
+   "url": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+   "image": "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=39c0a8d13efa8b4223fb8f6ca0d9eb2a",
+   "published_at": "2027-01-02T11:00:47Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "5bb84ed341b54e9e29e9696d9b34ccf4a6e0f499",
-   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "id": "d6f84f5f4b962b7cd275c9923a32cc0e3dd77acf",
+   "title": "Brighton v Manchester United: Premier League – live",
    "summary": [
-    "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and MashhadMiddle East crisis liveThe US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting a barrage of missiles launched by Tehran at Israel.Donald Trump confirmed the new offensive on social media."
+    "⚽ Premier League updates from the 12.30pm GMT kick-off⚽ Live scores | Table | Follow us on Instagram | Mail BarryFor Manchester United, Leny Yoro and Carlos Baleba remain sidelined with hamstring injuries, while Mason Mount is expected to miss “a few weeks” with an ankle injury.",
+    "Benjamin Sesko, Matthijs De Ligt, Matheus Cunha and Manuel Ugarte are also out, while there are still doubts over the fitness of Lisandro Martinez.",
+    "Andrey Santos is suspended after picking up his fifth booking of the season against Sunderland."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "image": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=4193f78973679773446102f4e3f25319",
-   "published_at": "2027-01-02T02:14:50Z",
+   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+   "image": "https://i.guim.co.uk/img/media/f8b9b639ded6e2d96a5ed71a499e31aa921d048a/1194_1434_2629_2103/master/2629.jpg?width=140&quality=85&auto=format&fit=max&s=97cc26d8dc585551e6ffa92c08d44424",
+   "published_at": "2027-01-02T11:00:47Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "e71eaf2efb06883dc8c1581b71134c30edad4de6",
+   "title": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
+   "summary": [
+    "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operationsDoctors have begun a highly ambitious project to build a living heart in the laboratory in the hope of producing tissues and ultimately whole organs for infants and babies born with life-threatening heart defects.The radical approach aims to end the repeated operations that children with severe congenital heart problems need as they grow, by repairing or replacing defective parts of the organ with lab-made heart tissue that adapts and grows with them."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+   "image": "https://i.guim.co.uk/img/media/ff7fb4c4b516085b0cf3e3d07a8d0eb937cb372f/590_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=131c5def55586e0a99f51e095b17dcc6",
+   "published_at": "2027-01-02T11:00:46Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "ec51f91eb7b3c160ba8987202626c7919960299d",
-   "title": "Dunleavy: Porzingis' no-show was 'lowbrow move,' put Warriors in tough spot",
+   "id": "db8febfecd743e0decf135c50cbeef22ac6f9f68",
+   "title": "Fleetwood say Neal sacked for ‘alleged discriminatory behaviour’; Calvert-Lewin on death threats – matchday live",
    "summary": [
-    "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"lowbrow move\" that put the Warriors in a difficult spot."
+    "Is Bruno Fernandes a kettle, blowing hot and cold?"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "image": "https://i.guim.co.uk/img/media/af5c2db588833e137c9fc9e2f0c8c136d6a15184/0_340_2336_1869/master/2336.jpg?width=140&quality=85&auto=format&fit=max&s=b19b6163941569b02d2c68e1a7aa2f19",
+   "published_at": "2027-01-02T11:00:14Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "2a404ae151f5ac271594b4380fd26989c0b2afbe",
-   "title": "Lions' Campbell: 'Full movement' in extremities, responding in 'incredible ways'",
+   "id": "0536ceb4cb720e4f4e768196e3ec7be0cf177b7a",
+   "title": "Govt decides to keep power tariff unchanged for another year after Nepra okays 11-paisa hike",
    "summary": [
-    "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\""
+    "The Power Division added that the National Electricity Policy and Plan empowered the government to maintain a uniform consumer-end tariff for K-Electric and state-owned distribution companies (even after privatisation) through the incorporation of direct/indirect subsidies.",
+    "A day earlier, Nepra had approved a slightly higher consumer-end base tariff of about Rs33.49 per unit to help 11 distribution companies meet their Rs3.349tr revenue requirements for 2027.",
+    "The base rate also applies to K-Electric under the government’s uniform tariff policy and any difference between the national tariff and that of K-Electric is bridged through a budget subsidy."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
-   "category": "sports",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055520/govt-decides-to-keep-power-tariff-unchanged-for-another-year-after-nepra-okays-11-paisa-hike",
+   "image": "https://i.dawn.com/large/2026/02/270813331fa2ba8.webp",
+   "published_at": "2027-01-02T10:58:55Z",
+   "category": "pakistan",
    "related": []
   },
   {
-   "id": "0199e3713870dff76b748de0b29782460f37518f",
-   "title": "Peach perfect: Stockton, No. 1 Dawgs dominate BYU to reach CFP semifinals",
+   "id": "12a4e98161965aabb7fc6a9eb03ad2223bd3139e",
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
    "summary": [
-    "Chris Cole recovered a blocked punt in the end zone, Gunner Stockton passed for two touchdowns and No. 1 Georgia dominated BYU to reach the CFP semifinals."
+    "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50941876/gunner-stockton-no-1-georgia-rout-byu-reach-cfp-semis",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
-   "category": "sports",
+   "published_at": "2027-01-02T10:51:56Z",
+   "category": "business",
    "related": []
   },
   {
-   "id": "3c08e5b2caf8cb4b79e1f195a61c1c313ed54b64",
-   "title": "Giants claim QB Wentz off waivers; McCarthy out at least 4 games after IR move",
+   "id": "7d0e31be2f6a85433a711ed26d4f644848c02338",
+   "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
    "summary": [
-    "The Giants claimed quarterback Carson Wentz off waivers Friday and sent J.J.",
-    "McCarthy to IR, meaning he must miss at least four games."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "f059a3d89d9e0e47caa1dbdc90e6f7c4d75edffc",
-   "title": "Iowa's Ferentz: Pivotal fake gone bad was 'mishap' due to miscommunication",
-   "summary": [
-    "Iowa coach Kirk Ferentz said the second fake attempt vs. Notre Dame on Friday was a \"mishap\" and was never supposed to happen."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50941179/kirk-ferentz-failed-fake-iowa-cfp-loss-was-mishap",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "0935c856029267138a5ea1f9046cbae64eb15774",
-   "title": "Rose Bowl forced to move to Saturday due to persistent storms",
-   "summary": [
-    "Heavy rains, flooding and a tornado warning plaguing the Los Angeles area, including Pasadena, have forced the Rose Bowl to be postponed to Saturday."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "7a216b7c2629f59a8c63229bde7b1253034b6f47",
-   "title": "🏈 Guide to NFL Week 17: Matchup previews, predictions, picks and nuggets",
-   "summary": [
-    "Get ready for Lions-Bears, Giants-Cowboys, Seahawks-Panthers and more.",
-    "We have picks, predictions and more for 15 remaining games this week."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026",
-   "image": null,
-   "published_at": "2027-01-02T02:06:32Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "56b8a8704e9febb68e858e38c74ef06b79e77016",
-   "title": "UGA's Dinkins, week after arrest: Handcuffs celebration after INT 'dumb' to do",
-   "summary": [
-    "Georgia safety Rasean Dinkins acknowledged after Friday's Peach Bowl win that he erred in making a handcuffs celebration following a first-half INT."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50942302/georgia-rasean-dinkins-handcuffs-celebration-was-dumb",
-   "image": null,
-   "published_at": "2027-01-02T02:06:31Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "8711e0d8c051c4455004c8bb1da9aacab4242140",
-   "title": "Baylor's Gifford apologizes: 'Fell short' with apparent kick of Missouri WR",
-   "summary": [
-    "Baylor's Micah Gifford posted an apology after he was seen appearing to kick Missouri wide receiver Shaun Terry II in the head during a bowl brawl, as sources say the safety is entering the transfer portal."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50939551/baylor-micah-gifford-apologizes-role-brawl",
-   "image": null,
-   "published_at": "2027-01-02T02:06:31Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "367c1da667999fbc7d337731fe49baf0ba0df2cb",
-   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-   "summary": [
-    "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country."
+    "Gulf and global airlines have delayed and cancelled flights to, from and within the region."
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
    "image": null,
-   "published_at": "2027-01-02T02:06:00Z",
+   "published_at": "2027-01-02T10:43:57Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "064c146d85dc145ce2cfd30f7d30f0f3fa5255bb",
-   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "id": "f63040c0b4e7640237ed00ea1d8abdc58e6ad63c",
+   "title": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
    "summary": [
-    "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 107 # Comments: 45"
+    "PIA Temporarily Suspends Flights to UAE, Dammam, and RiyadhDue to the airspace restrictions in the Middle East, PIA has temporarily suspended all flight operations to the UAE, Dammam, & Riyadh until midnight (12 AM Jan 3, 27).",
+    "Flight disruptions spread across the Middle East on Saturday as Iraq closed its airspace for 24 hours, Saudi Airlines cancelled some Gulf flights, and Dubai reported delays and cancellations following renewed hostilities in the US-Iran war.",
+    "Dubai International Airport, one of the world’s busiest for international travel, said early on Saturday that some flights had been delayed or cancelled following the temporary partial closure of the UAE’s airspace “amid evolving regional developments”."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+   "image": "https://i.dawn.com/large/2025/01/1014323837fc869.jpg",
+   "published_at": "2027-01-02T10:36:08Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "6a20224a27243b4fa60a0d6eb757cd4fbaff432b",
+   "title": "Dar speaks to Iran's Araghchi, stresses need for restraint and de-escalation following fresh US-Israeli strikes",
+   "summary": [
+    "The Foreign Office said that Deputy Prime Minister and Foreign Minister Ishaq Dar spoke on the phone with Iranian Foreign Minister Abbas Araghchi on Saturday, hours after the US and Israel launched a major new round of strikes across the neighbouring country.",
+    "It added that the Dar stressed the need for immediate de-escalation and underscored the importance of resolving differences through dialogue and diplomacy. “Both leaders agreed to continue coordination within the R-4 framework to promote regional peace and stability,” it said.",
+    "Meanwhile, Qatar on Saturday expressed deep concern over the renewed US and Israeli military operations against Iran and Iranian retaliation on countries in the region, calling for “immediate de-escalation and a return to dialogue and diplomacy”."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055511/dar-speaks-to-irans-araghchi-stresses-need-for-restraint-and-de-escalation-following-fresh-us-israeli-strikes",
+   "image": "https://i.dawn.com/large/2026/02/111305488861886.webp",
+   "published_at": "2027-01-02T10:26:35Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "de09219690e02c8db50b0bf4ded2a12558cee59a",
+   "title": "What lies ahead in the 2027 GAA inter-county season?",
+   "summary": [
+    "As the GAA's inter-county season returns, BBC Sport NI looks at some of the talking points before the action begins."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/articles/ckn8897lqqx1o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T10:12:17Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "bff70f44e0b7bc51621b655dddca1c9cc749d350",
+   "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+   "summary": [
+    "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures showDrivers with aristocratic titles are far more likely than ordinary motorists to have UK penalty points on their licence, official data shows.As the 12 days of Christmas count down, evidence has emerged that lords may indeed be leaping the red lights and ladies dancing past the speed limit."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+   "image": "https://i.guim.co.uk/img/media/35d838c6fc7b5e20dfc85f5e6a202029ff0451e3/0_0_2883_2307/master/2883.jpg?width=140&quality=85&auto=format&fit=max&s=956a47392961880404c0db23c5546afe",
+   "published_at": "2027-01-02T10:00:46Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "c5f3f9caea9907af50eb47a1145ee44b1e9bc81e",
+   "title": "As US, Israel resume strikes on Iran, what happens next?",
+   "summary": [
+    "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T10:00:45Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "13e673f402aecb5cc810aa2d0418ebdc09178597",
+   "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+   "summary": [
+    "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms.",
+    "Increased demand and a limited number of drugmakers fuel the problem.(Image credit: Suzanne Kreiter)"
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+   "image": null,
+   "published_at": "2027-01-02T10:00:00Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "133c02f1bc3ef072eeb2250132361834da6e5075",
+   "title": "What to do if you're having trouble getting your estrogen patch",
+   "summary": [
+    "Do call your pharmacist and doctor — but don't just cut the patch in half."
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+   "image": null,
+   "published_at": "2027-01-02T10:00:00Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "9da7163d5b9808c99a34a7d96c0e095430e25af0",
+   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "summary": [
+    "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson saysUS and Israel attack Iran – latest updatesFull reportAndy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before renewed US military action in Iran.The British prime minister’s appeal for “restraint” went unheeded, with the US president confirming on Saturday morning that joint action with Israel had resumed."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
+   "published_at": "2027-01-02T09:56:52Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "b5d1f490501009719e7e37291da419d03d48a4f3",
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "summary": [
+    "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T09:48:13Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "130d5d5b0e1d4c7480a7fe5b00e80b8b1bed0732",
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "summary": [
+    "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T09:43:48Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "bff591b5f39a473ae1c60756ac007cc913704dea",
+   "title": "Brighton vs Manchester United LIVE: Premier League",
+   "summary": [
+    "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T09:32:50Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "3629424fbd5d3ee194c4fcd5a6e0f6836e4f4403",
+   "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+   "summary": [
+    "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T09:26:07Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "e30330076ea20da4851dc2f90075f7e53354efde",
+   "title": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
+   "summary": [
+    "Meanwhile, the Designated Districts Alternative Dispute Resolution Ordinance 2026 was also approved, which will establish alternative dispute resolution systems under court supervision in designated districts as well within a specified period.",
+    "The president also approved the KP Prosecution Service (Constitution, Functions and Powers) (Amendment) Ordinance 2026, which abolishes prosecutors’ authority to withdraw cases, the statement said.",
+    "The final ordinance approved by the president was the KP Medical Teaching Institutions Reforms (Amendment) Ordinance 2026."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
+   "image": "https://i.dawn.com/large/2025/08/3113080905f56f6.webp",
+   "published_at": "2027-01-02T09:23:40Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "a79fe86c2339d48cec22c864d2e64a053002efa1",
+   "title": "Iran pledges military response after new US-Israel attacks on key officials",
+   "summary": [
+    "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T09:03:12Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "847f2a777e6c87a1c97c5643a4450cfa17528a66",
+   "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+   "summary": [
+    "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversariesUS-Israel attacks on Iran – latest updatesIf there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week.Trump has responded to historic Republican defeats in congressional elections with an outburst of military adventurism, ordering a bombing raid on the Port of Havana, the first US military action against Cuba in 65 years, and a new round of airstrikes on Iran, just hours before victorious Democrats take control of both legislative chambers on Sunday."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+   "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=140&quality=85&auto=format&fit=max&s=41107313ad03ecd3a14b8d6ceeebb241",
+   "published_at": "2027-01-02T09:01:35Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "b17e3e605334ab7036749c8e2cf364ccf6f389b9",
+   "title": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
+   "summary": [
+    "Donald Trump wants the UFC to stage fights on military bases.",
+    "According to the US president, Donald Trump, 32 bombs were dropped in total.The Trump administration did not present public evidence of an imminent threat.",
+    "Cuba lacks the military capacity to threaten the US mainland and is experiencing an economic crisis and severe shortages of food and medical supplies, exacerbated by a US-led oil embargo and economic sanctions."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+   "image": "https://i.guim.co.uk/img/media/3363c513b7435615e7b472c469777fcac06e5c3e/642_0_6397_5121/master/6397.jpg?width=140&quality=85&auto=format&fit=max&s=5f888cf068853ad8dc43be7fd71d00be",
+   "published_at": "2027-01-02T09:00:44Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "941fd9932b6e7d8eb8d4065197fb98b99ed7ee2d",
+   "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+   "summary": [
+    "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banksNationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky investment banking products to business customers.It is understood that executives have told officials that being able to offer commodity hedging products – which are typically sold by investment banks to protect businesses from price fluctuations – will help level the playing field against UK bank rivals."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+   "image": "https://i.guim.co.uk/img/media/d278334e79ea58da68fccd5e19fb119638f8354e/681_0_4266_3415/master/4266.jpg?width=140&quality=85&auto=format&fit=max&s=e337f47ffe1367fd2b53c0da6270d152",
+   "published_at": "2027-01-02T09:00:43Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "a4537d92eb463cefecc57f9bf7b95e632b14eaed",
+   "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "summary": [
+    "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:57:50Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "027b2ab5f76bcfbe2e40e3ca0f024d9494a3ff4c",
+   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "summary": [
+    "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:48:47Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "90cde2f3cf9e2a62682faa35c17458a28d2297d0",
+   "title": "Smokejumping and other unusual career paths to new US Congress",
+   "summary": [
+    "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:45:58Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "f6afa0b2456bfdaed38d129ef87a9e2e24bb1a64",
+   "title": "6 dead in Bangladesh clashes in ex-PM Sheikh Hasina's home district",
+   "summary": [
+    "Bangladesh’s interior minister defended the use of force against supporters of ousted prime minister Sheikh Hasina on Saturday, saying security personnel had come under attack, as clashes left six dead and dozens wounded.",
+    "Authorities vowed to continue security operations following Friday’s violence in Gopalganj, Hasina’s home district, after tensions over the former leader’s failed attempt to return from India last month.",
+    "Hanif Gazi, a veteran Awami League leader, told AFP that its supporters would continue protests. “Our fate has been sealed."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055501/6-dead-in-bangladesh-clashes-in-ex-pm-sheikh-hasinas-home-district",
+   "image": "https://i.dawn.com/large/2027/01/0213440643f61b0.webp",
+   "published_at": "2027-01-02T08:44:34Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "98e460ad9c5ceb4643b6bdb1ab0bef045ebc0458",
+   "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "summary": [
+    "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:42:48Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "b331a43512a7b8cc2e4a6dd9b29e2f358a8673fe",
+   "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+   "summary": [
+    "Iranians gathered in the streets in the early hours of Saturday in a show of defiance"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:37:02Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "c516d7913dec74dca671639e3e132cd1993272e5",
+   "title": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
+   "summary": [
+    "Chief of Naval Staff Admiral Naveed Ashraf said on Saturday that Pakistan was ready to “thwart any misadventure” that threatened the country.",
+    "The naval chief warned that India’s “unbridled warmongering and unextinguished desire to become a regional hegemon will compel it to embark on yet another misadventure” and that Pakistan could not lower its guard.",
+    "However, he added that the country’s restraint should not be mistaken for weakness, as anyone who threatened Pakistan by land, sea or air would meet “the same resolve”. “We were ready, we are ready and we shall be ready to thwart any misadventure,” he said."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+   "image": "https://i.dawn.com/large/2026/11/19135133ccac4fd.webp",
+   "published_at": "2027-01-02T08:35:15Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "a9a63e572f9744e75a2b96defbefcdb1614fe265",
+   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "summary": [
+    "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:32:40Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "7b4baa820fba3e6585572542b98fe867bf3c1f9b",
+   "title": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+   "summary": [
+    "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate.",
+    "Iran reported the attack killed its former chief nuclear negotiator and targeted its Fordo atomic site, while US allies in the Gulf and Israel said they were battling Iranian drone and missile attacks.",
+    "US President Donald Trump posted on his Truth Social platform that Iran was being subjected to “a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era”."
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+   "image": "https://i.dawn.com/large/2027/01/02092109860cf0a.webp",
+   "published_at": "2027-01-02T08:30:12Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "0b16fb37d8276e05baa2da7e2bf1652af2dd13e9",
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "summary": [
+    "Article URL: https://font.subf.dev/?v=8 Comments URL: https://news.ycombinator.com/item?id=51157653 Points: 76 # Comments: 27"
    ],
    "source": "Hacker News",
-   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "url": "https://font.subf.dev/?v=8",
    "image": null,
-   "published_at": "2027-01-02T01:59:26Z",
+   "published_at": "2027-01-02T08:15:53Z",
    "category": "tech",
    "related": []
   },
   {
-   "id": "c39129f1735c6ad9ef830816d298dd7c55db2094",
-   "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+   "id": "cd71f9db3d07f508da851596c8b8ed9493f1da95",
+   "title": "US-Israeli strikes hit cities across Iran as casualties mount",
    "summary": [
-    "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coastGet our breaking news email, free app or daily news podcastPerth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland.The Bureau of Meteorology has issued an extreme heatwave warnings extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland."
+    "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:13:06Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "7fd566258fc6346ea943e7ff97202d5b6a81de98",
+   "title": "January transfer window 2027: Targets, clubs, dates and more",
+   "summary": [
+    "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:10:13Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "e5de7eef9acaa882eff1c6168b531e4e907c57c5",
+   "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+   "summary": [
+    "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:09:05Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "10089a6d02dd5c75eaf3dac8acdc3653f95360aa",
+   "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+   "summary": [
+    "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:03:20Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "ffc29ddb17247b8f1b0f9812c21a6c63e4b5f29c",
+   "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+   "summary": [
+    "Jalili was considered one of the most rigid representatives of conservative politics in Iran."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T08:01:11Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "da6b8817292eb6cee9eabe6b0d55283821c867e1",
+   "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "summary": [
+    "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisisA global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned.If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken by the impacts of extreme weather out of the profits of the oil and gas industries."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
-   "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
-   "published_at": "2027-01-02T01:52:09Z",
+   "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=140&quality=85&auto=format&fit=max&s=786b67566b7beb6f97e3b06276a72bbf",
+   "published_at": "2027-01-02T08:00:45Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "a9c2bb8162bd35a515230b52e975a4375b57d835",
-   "title": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
+   "id": "cbc845bd8a38bbd1752952f101e83dbcb4512f66",
+   "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
    "summary": [
-    "An early look at each semifinal matchup and how each team can advance to the national championship."
+    "As we turn our focus to 2027 we are looking forward to hosting fans from all over the globe to showcase our culture, cuisine and love for footballThe countdown to the 2027 World Cup is on and in Brazil we are ready to welcome you with open arms.",
+    "We do not know how many people will attend but early ticket sales suggest it is going to be one big party.",
+    "If you are looking for a month filled with football, music, culture and unforgettable experiences, there will be no better place to be.If you are planning to attend the June-July extravaganza please do take the time to get to know the country beyond football."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview",
-   "image": null,
-   "published_at": "2027-01-02T01:48:18Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+   "image": "https://i.guim.co.uk/img/media/b5a7e91b93aa747042cd95200adefca7187a0842/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=22e3d10794fee652f1f2ab46e24ba494",
+   "published_at": "2027-01-02T08:00:44Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "9bd8722e787fb782e364d55fb4d71ac402b7368c",
-   "title": "Connelly: The Georgia machine rolls, plus more from CFP quarterfinals",
+   "id": "8c5fb0a2a61adef6e6f2a08df85a5272eee9cadd",
+   "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
    "summary": [
-    "The quarterfinals present underdogs, stylistic battles and star QBs."
+    "Celtic’s backroom failures leave Martin O’Neill in the firing line as Rangers host on Sunday while unbeaten in 21 gamesSeldom in recent history has it been so appropriate to depict an Old Firm fixture as a tale of two managers.",
+    "Celtic will cross Glasgow on Sunday with opprobrium swirling around Martin O’Neill.",
+    "It has reared its head again around O’Neill, who has been viciously criticised in certain circles amid Celtic’s struggles."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
-   "image": null,
-   "published_at": "2027-01-02T01:44:42Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+   "image": "https://i.guim.co.uk/img/media/7ecdc5732048580613302c6dcf1ff62eecea276f/404_349_4109_3287/master/4109.jpg?width=140&quality=85&auto=format&fit=max&s=f0eb12af1ca33df7b1cbc80e5d77d878",
+   "published_at": "2027-01-02T08:00:44Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "57e4a303dd48a25085957ffbedcac7b0aaba934c",
-   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "id": "04ba0c3fa9ea109b5a0da59262a2e6a2e3079e19",
+   "title": "Littler 'might not' play in 2027 Premier League",
    "summary": [
-    "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader."
+    "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T07:59:25Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "d4574e52e320ab0d1c41ba18814ff6997e75c4b0",
+   "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+   "summary": [
+    "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas."
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
    "image": null,
-   "published_at": "2027-01-02T01:30:16Z",
+   "published_at": "2027-01-02T07:57:35Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "3824e7ad5ff0bef53a0b991ae86f11e6bba8f9e0",
-   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "id": "0778452d5d22d42ecab84f35a3054ec148e9fae7",
+   "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
    "summary": [
-    "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran."
+    "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response."
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
    "image": null,
-   "published_at": "2027-01-02T01:29:08Z",
+   "published_at": "2027-01-02T07:40:24Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "e3bb41139dbba4ecfcf5240a0883da4007c2eb51",
-   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "id": "ceb79c953e67d3decc02fa98954033c7f87bed0b",
+   "title": "Babysitters & nappy-changing owner - England captain's rugby return",
    "summary": [
-    "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027."
+    "Eleven weeks after giving birth to her daughter, Zoe Stratford is preparing to make her return to rugby - and make her Sale Sharks debut in the process."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T07:31:00Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "3b02d47192a6917d6736bde19e91e3d6b39f0573",
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "summary": [
+    "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife."
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T01:17:07Z",
+   "published_at": "2027-01-02T07:25:34Z",
    "category": "science",
    "related": []
   },
   {
-   "id": "ca07ed9e350d65ffd965febf4789a8c03f9a0262",
-   "title": "2026 in LLMs: The year of tools in a loop",
+   "id": "dd192d85a8412b58eeca6ae846699471b2e5b97c",
+   "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
    "summary": [
-    "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 38 # Comments: 15"
-   ],
-   "source": "Hacker News",
-   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-   "image": null,
-   "published_at": "2027-01-02T01:14:47Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "b800855769378954970e7d015f39127f462811aa",
-   "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
-   "summary": [
-    "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.(Image credit: Mario Tama)"
-   ],
-   "source": "NPR",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
-   "image": null,
-   "published_at": "2027-01-02T01:13:46Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "ef69bf2f577f35cbe4f842fc430a28ea54be6384",
-   "title": "NFL Week 17 inactives watch: Christian McCaffrey out, CeeDee Lamb doubtful and more",
-   "summary": [
-    "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active",
-   "image": null,
-   "published_at": "2027-01-02T01:12:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "93e7769615254a0deedb74a0dff7ef9599083e86",
-   "title": "The Playbook: Lineup locks and projected scores for every Week 17 game",
-   "summary": [
-    "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
-   "image": null,
-   "published_at": "2027-01-02T01:12:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "66c2d4e27fb497e47c0bbd4917e61570d6bd33d3",
-   "title": "California hit by flash floods on New Year’s Day",
-   "summary": [
-    "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides."
+    "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks."
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
    "image": null,
-   "published_at": "2027-01-02T01:07:09Z",
+   "published_at": "2027-01-02T07:13:47Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "86259b17ba2fb12dadb7551547a0d8abdc14aa64",
-   "title": "Medal-round predictions, top players for the 2027 IIHF World Junior Championship",
+   "id": "826592dcbd6875f0c14c2054f43e066b55aa7728",
+   "title": "With strikes on Cuba and Iran, Trump looks past risks to his legacy",
    "summary": [
-    "As the knockout round begins, here are the keys to each quarterfinal and picks for who makes the podium."
+    "With military strikes this week on Iran and Cuba, US President Donald Trump has sent a clear signal to Congress and American voters: in foreign policy, he has no intention of being a lame duck.",
+    "The prospect of two final years of disruptive foreign policy by Trump also carries longer-term dangers, further destabilising the US-led post-World War Two order and possibly emboldening adversaries including Russia and China, analysts said.",
+    "Trump seeks legacy upending postwar order “It is not clear what another round of attacks in Iran will accomplish,” Richard Haass, a veteran US diplomat and president emeritus of the Council on Foreign Relations, wrote on X."
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/story/_/id/50941633/2027-iihf-world-junior-championship-top-teams-players-medals-predictions-picks",
-   "image": null,
-   "published_at": "2027-01-02T01:00:41Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "c0e30de24bfdc7fb76fd27f36a0a8a38205d0f09",
-   "title": "Uganda’s Mount Elgon families fight to keep their land",
-   "summary": [
-    "Residents facing eviction over landslide risks say government payouts are too little to start anew."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-02T00:55:24Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "7ff140a7bc092517d7a4d4c91df1b8bae24e6bf1",
-   "title": "Seven big questions that will shape the NBA season in 2027",
-   "summary": [
-    "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
-   "image": null,
-   "published_at": "2027-01-02T00:51:04Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "c23a5ab7e3675fe8b6a772a5a0d26f0b87c8844f",
-   "title": "Kram: Seven intriguing storylines I'm monitoring, including Kevin Durant's usage",
-   "summary": [
-    "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50849986/nba-biggest-trends-trade-deadline-new-year",
-   "image": null,
-   "published_at": "2027-01-02T00:51:03Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "240a642792426f49786b65d1ef8eb175d3ee1604",
-   "title": "NHL Power Rankings: The top January game for all 32 teams",
-   "summary": [
-    "Here are the games to circle on your calendar for the coming month."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/story/_/id/50931920/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
-   "image": null,
-   "published_at": "2027-01-02T00:50:32Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "6fda50a6f73b3a909a32363cbe11d088783026f5",
-   "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
-   "summary": [
-    "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
-   "image": null,
-   "published_at": "2027-01-02T00:49:05Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "9191499e13b07c14005f447aedfb521473f405d8",
-   "title": "Transfer rumors, news: Man United among clubs eyeing Arsenal's Lewis-Skelly",
-   "summary": [
-    "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-   "image": null,
-   "published_at": "2027-01-02T00:49:05Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "16cf91f6a8cf1f7b03c3f2c50e51d2a9dfe471e9",
-   "title": "Watch guide: 10 must-see games in January",
-   "summary": [
-    "30, these are the games that could impact March."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50924957/top-games-guide-january-sec-big-ten-acc-big-east-big-12",
-   "image": null,
-   "published_at": "2027-01-02T00:48:47Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "7be2c61f5ed01493fb136c6bf782bede07c54449",
-   "title": "Predicting the March Madness potential of all 16 SEC teams",
-   "summary": [
-    "No one can match the SEC's record 14 bids from 2025.",
-    "But if anyone can get close, it's the SEC."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50929564/sec-preview-march-madness-prediction-tiers",
-   "image": null,
-   "published_at": "2027-01-02T00:48:47Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "4cdf1aeda6b113b10f175036d39c0589056e17dd",
-   "title": "30 wishes for soccer in 2027: Transparency, Man City justice, United normality",
-   "summary": [
-    "To celebrate the new year, Gab Marcotti shares his 30 wishes for world soccer that he'd like to become reality in 2027."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50938153/30-soccer-wishes-2027-new-year",
-   "image": null,
-   "published_at": "2027-01-02T00:48:21Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "d4131aadb9a151921b13e19f7d925a7bbb304bb8",
-   "title": "Early contenders for 2027 Puskás, Marta awards",
-   "summary": [
-    "We're still waiting for last season's FIFA goal of the year nominees.",
-    "So instead, here are some amazing goals that could be up for the 2027 awards."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
-   "image": null,
-   "published_at": "2027-01-02T00:48:21Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "3517fea7e1da323e07ef5629293940807e5af17d",
-   "title": "2026 College Football Playoff quarterfinals: What's next for each eliminated team?",
-   "summary": [
-    "As the CFP quarterfinals cut eight teams down to four, we look at what's next for each eliminated team."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50925815/2026-college-football-playoff-quarterfinals-elimination-teams",
-   "image": null,
-   "published_at": "2027-01-02T00:45:11Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "758208ba221cd819215a4a3ca628dc3820232fa6",
-   "title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
-   "summary": [
-    "Jake Dickert's departure still looms large over Wake Forest as the Deacons get ready for the CFP."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
-   "image": null,
-   "published_at": "2027-01-02T00:43:58Z",
-   "category": "sports",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
+   "image": "https://i.dawn.com/large/2026/12/30104036a77d60b.webp",
+   "published_at": "2027-01-02T07:07:42Z",
+   "category": "pakistan",
    "related": []
   },
   {
    "id": "e62388aba1db469976069f63b3f1deaf8d152ce2",
    "title": "Storm Eric brings snow and ice for parts of the UK",
    "summary": [
-    "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption."
+    "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said."
    ],
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T00:36:58Z",
+   "published_at": "2027-01-02T07:05:48Z",
    "category": "science",
    "related": []
   },
   {
-   "id": "d7f364073d77d32ef8e2e68492cd720cfb05e0da",
-   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "id": "bdd69682783da177c37736b9147d5e5d4b756eaf",
+   "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
    "summary": [
-    "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’Middle East crisis – latest updatesReaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict.Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and Senate."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-   "image": "https://i.guim.co.uk/img/media/a4b36cc3e421e30c09f71d6aa0fa5ca3097a3717/326_0_3233_2587/master/3233.jpg?width=140&quality=85&auto=format&fit=max&s=477d2d603d573281c5d2d9cf4011d13d",
-   "published_at": "2027-01-02T00:30:16Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "fe545166d947d65063ca5445415fa74cfc70be71",
-   "title": "Explosions reported in Tel Aviv and Jerusalem",
-   "summary": [
-    "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran."
+    "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks."
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
    "image": null,
-   "published_at": "2027-01-02T00:24:43Z",
+   "published_at": "2027-01-02T07:00:26Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "945256e179368839c7981e3777f27b4f1eab80fb",
-   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+   "id": "3f5d063eb529e98ccc54fceb6e15b6c0d62e86c1",
+   "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
    "summary": [
-    "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airportA JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said.Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said."
+    "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America."
    ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
-   "image": "https://i.guim.co.uk/img/media/2c1e85aca16b00672f0a4b9766e7defe6d7c8a7d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=57dece08589b6e5333a89b0207b7872d",
-   "published_at": "2027-01-02T00:17:54Z",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T07:00:06Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "ea61c9863d7db093117a6252a50a5d0d4f4e5881",
-   "title": "Littler to face Humphries in huge semi-final clash",
+   "id": "8f508d9da01bc2d4637e6b9c1f1cb05cf4e5f890",
+   "title": "Raducanu helps GB win on her return from injury",
    "summary": [
-    "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie."
+    "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France."
    ],
    "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-02T00:03:42Z",
+   "published_at": "2027-01-02T06:59:27Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "aa377f0248243f45c0a06dcad1f405cfa37789b6",
-   "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+   "id": "e1e4919b03506cf806f464b27d9169b943efd95d",
+   "title": "Trump wants all of Latin America to do as he says",
    "summary": [
-    "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran."
+    "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas."
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
    "image": null,
-   "published_at": "2027-01-02T00:00:00Z",
+   "published_at": "2027-01-02T06:55:13Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "15d6f51bf0e20d312d5a0e817ac1f65229f7cc47",
-   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "id": "aea5ee5f86e97f378efdedfd6224342a39d062ea",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
    "summary": [
-    "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?"
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T23:51:39Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "064f15eaf4db1c61bfc527affa928c12a91ae807",
-   "title": "The U.S. and Israel have launched new strikes against Iran",
-   "summary": [
-    "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.(Image credit: Majid Asgaripour/Wana News Agency)"
-   ],
-   "source": "NPR",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-   "image": null,
-   "published_at": "2027-01-01T23:48:46Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "17a65475ef9c5e2a99ab20e6d0653ba910c46581",
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "summary": [
-    "BBC News has been told British bases were not used in the US strikes on Friday evening."
+    "The US and Israel launched missile and drone strikes on Friday night against Iran."
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-01T23:42:46Z",
+   "published_at": "2027-01-02T06:53:12Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "c949e077f869c4b363173b813f5918b442229ece",
-   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "id": "b8bd73f62f7ce3b5ecb56c2a73364b33c5d88524",
+   "title": "Turbulent times for farming and environment - but what's ahead?",
    "summary": [
-    "US President Donald Trump says the US and Israel have resumed strikes on Iran."
+    "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027."
    ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-01T23:42:40Z",
-   "category": "world",
+   "published_at": "2027-01-02T06:50:25Z",
+   "category": "science",
    "related": []
   },
   {
-   "id": "99474f6758c53dda2dba1e584375ff4650558c11",
-   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "id": "f0af791a1ca21aa2284f1697462cc897b7f3ff79",
+   "title": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
    "summary": [
-    "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 39 # Comments: 22"
+    "Australian opener Travis Head has described a reported three-year, Aud$23.2 million offer from Pakistan Super League (PSL) franchise Multan Sultans as a “hugely exciting opportunity”, but insists his immediate priorities remain Test cricket and family commitments.",
+    "Family life and the work-life balance in international cricket is really important for me.",
+    "However, Head made it clear that his plans for the next 12 months remain unchanged, with Test cricket and family taking precedence over lucrative franchise opportunities. “I think with all of it, my stance hasn’t changed."
    ],
-   "source": "Hacker News",
-   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-   "image": null,
-   "published_at": "2027-01-01T23:40:58Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c79402c426f09efea0bde9385b9202e250c3cc0c",
-   "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened",
-   "summary": [
-    "Soutar 0-1 Joyce (2-3) Joyce takes the first set with a 106 average.",
-    "He took control of the leg by hitting his second 180 of the match, but Soutar almost pinched it when he missed tops for a 160 finish.",
-    "Joyce took care of business on double 16.Averages Soutar 94.73, Joyce 106.09 Continue reading..."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-   "image": "https://i.guim.co.uk/img/media/e31fa32bb592754ce7bcfd2735714c635cc84589/220_0_4730_3784/master/4730.jpg?width=140&quality=85&auto=format&fit=max&s=5e23b8d44c5b7863e28b7aee52580b75",
-   "published_at": "2027-01-01T23:39:22Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "c3a294437610453f8f5efb07d8ce378ed99cc2d2",
-   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-   "summary": [
-    "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T23:37:25Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "55ae9ebb33ded61a9f55dcb78563dd83d3178ff3",
-   "title": "Luke Littler sets up heavyweight PDC world darts semi-final against Luke Humphries",
-   "summary": [
-    "Littler defeats Cross as Humphries eases past GildingSmith and Joyce into last four for first timeLuke Littler set up a blockbuster World Darts Championship semi-final against Luke Humphries after a statement victory over Rob Cross.The back-to-back world ­champion is aiming to become the first man to win three successive titles at ­Alexandra Palace and he took another step towards that goal by seeing off Cross 5-3 in an exciting quarter-final, but his greatest rival is standing in his immediate path."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
-   "image": "https://i.guim.co.uk/img/media/e31fa32bb592754ce7bcfd2735714c635cc84589/168_0_4730_3784/master/4730.jpg?width=140&quality=85&auto=format&fit=max&s=a25585d39cf74795320a090599c8c02b",
-   "published_at": "2027-01-01T23:36:54Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "71847deb6b430382d9ef3e9f7ff7409a87acdecf",
-   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-   "summary": [
-    "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T23:32:57Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "126d76a59058c822aff84c08d41c947e816b87ed",
-   "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-   "summary": [
-    "Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
-   "image": "https://i.guim.co.uk/img/media/16fd7bd8ea71041ef883e6cafc6555fd02501d72/381_0_3232_2586/master/3232.jpg?width=140&quality=85&auto=format&fit=max&s=8a7f5417413717a807f0a8487660bd76",
-   "published_at": "2027-01-01T23:20:45Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "1f5b9184053b8eb070aa91ab1062455945c171ab",
-   "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-   "summary": [
-    "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T23:17:56Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "09c9a87ce4e66a77f54ce54d9997ad88b041e43b",
-   "title": "Iran fires missiles after new joint US-Israeli attack",
-   "summary": [
-    "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T23:14:56Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "523bd96978f1c603a7880b2d50813b49b7ddefd3",
-   "title": "Knight shines as Gloucester beat Bristol in snow",
-   "summary": [
-    "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T23:06:34Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "b8e1f1fd3c57c466c9c25b42f643a4652862bf18",
-   "title": "My family received death threats - Calvert-Lewin",
-   "summary": [
-    "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T23:00:55Z",
-   "category": "sports",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+   "image": "https://i.dawn.com/large/2027/01/02114445ab31e7f.webp",
+   "published_at": "2027-01-02T06:45:25Z",
+   "category": "pakistan",
    "related": []
   }
  ]

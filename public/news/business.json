@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T03:19:22.941499Z",
- "story_count": 6,
+ "generated_at": "2027-01-02T11:18:24.594432Z",
+ "story_count": 8,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
-  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/home": "ok",
+  "https://www.dawn.com/feeds/pakistan": "ok",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -20,9 +20,22 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "12a4e98161965aabb7fc6a9eb03ad2223bd3139e",
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
+   "summary": [
+    "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says"
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T10:51:56Z",
+   "category": "business",
+   "related": []
+  },
   {
    "id": "9b5a1a8e0d44138b178d8ca246c6f20dbcb2db73",
    "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -91,15 +104,28 @@
    "related": []
   },
   {
-   "id": "c2b0ad074917bc697af0cde5d157e9528ecd0517",
-   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "id": "24809cbc963cae252b617f0fd2d76011c4ad4aa5",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "summary": [
-    "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aidesDonald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz.The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran."
+    "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T04:10:27Z",
+   "category": "business",
+   "related": []
+  },
+  {
+   "id": "8020f86b46e27ef98ce9075f01bdd4a17d8ac9d8",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "summary": [
+    "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened.Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f",
-   "published_at": "2026-12-31T17:05:15Z",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
+   "published_at": "2026-12-31T23:20:27Z",
    "category": "business",
    "related": []
   }

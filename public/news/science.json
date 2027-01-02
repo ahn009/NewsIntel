@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T03:19:22.941625Z",
- "story_count": 15,
+ "generated_at": "2027-01-02T11:18:24.594562Z",
+ "story_count": 13,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
-  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/home": "ok",
+  "https://www.dawn.com/feeds/pakistan": "ok",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -20,9 +20,48 @@
   "https://www.sciencedaily.com/rss/top/science.xml": "ok",
   "https://feeds.bbci.co.uk/sport/rss.xml": "ok",
   "https://www.theguardian.com/sport/rss": "ok",
-  "https://www.espn.com/espn/rss/news": "ok"
+  "https://www.espn.com/espn/rss/news": "failed: HTTPError: HTTP Error 202: Accepted"
  },
  "stories": [
+  {
+   "id": "3b02d47192a6917d6736bde19e91e3d6b39f0573",
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "summary": [
+    "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T07:25:34Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "e62388aba1db469976069f63b3f1deaf8d152ce2",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "summary": [
+    "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T07:05:48Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "b8bd73f62f7ce3b5ecb56c2a73364b33c5d88524",
+   "title": "Turbulent times for farming and environment - but what's ahead?",
+   "summary": [
+    "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T06:50:25Z",
+   "category": "science",
+   "related": []
+  },
   {
    "id": "e3bb41139dbba4ecfcf5240a0883da4007c2eb51",
    "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
@@ -33,32 +72,6 @@
    "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
    "image": null,
    "published_at": "2027-01-02T01:17:07Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "e62388aba1db469976069f63b3f1deaf8d152ce2",
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "summary": [
-    "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-02T00:36:58Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "19c9dcd23f1fcea3af1101b6fc35e6bb4a4d949d",
-   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
-   "summary": [
-    "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T22:23:24Z",
    "category": "science",
    "related": []
   },
@@ -171,55 +184,15 @@
    "related": []
   },
   {
-   "id": "84dd4053487c692d9a48a43e5568ba019cdc3143",
-   "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+   "id": "3135d8fe8a55b45c1228ab70f1f6aed1249eb5e3",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
    "summary": [
-    "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
+    "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
    ],
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2026-12-31T19:11:20Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "acf2b583ce22d9278c3e111b802b8ac11b79baef",
-   "title": "BBC Inside Science",
-   "summary": [
-    "What does 2027 have in store for science?"
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T17:00:00Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "9ea9f280dbfb7785c02c3cdb24a4dc3ade7c320f",
-   "title": "Wildcats breed in England for first time in a century",
-   "summary": [
-    "The critically endangered species has been spotted after being released in Somerset in 2025."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T16:30:59Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "a3c4d5794f86a339fa5e3c1ef66531bd01a7fc6e",
-   "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
-   "summary": [
-    "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding.",
-    "Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its destruction."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
-   "image": null,
-   "published_at": "2026-12-31T15:38:52Z",
+   "published_at": "2027-01-01T02:43:08Z",
    "category": "science",
    "related": []
   }
