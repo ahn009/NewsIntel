@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T22:08:29.587440Z",
- "story_count": 16,
+ "generated_at": "2027-01-02T03:19:22.941625Z",
+ "story_count": 15,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "ok",
-  "https://www.dawn.com/feeds/pakistan": "ok",
+  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -24,15 +24,41 @@
  },
  "stories": [
   {
+   "id": "e3bb41139dbba4ecfcf5240a0883da4007c2eb51",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "summary": [
+    "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T01:17:07Z",
+   "category": "science",
+   "related": []
+  },
+  {
    "id": "e62388aba1db469976069f63b3f1deaf8d152ce2",
    "title": "Storm Eric brings snow and ice for parts of the UK",
    "summary": [
-    "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
+    "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption."
    ],
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
    "image": null,
-   "published_at": "2027-01-01T19:31:21Z",
+   "published_at": "2027-01-02T00:36:58Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "19c9dcd23f1fcea3af1101b6fc35e6bb4a4d949d",
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "summary": [
+    "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T22:23:24Z",
    "category": "science",
    "related": []
   },
@@ -194,47 +220,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
    "image": null,
    "published_at": "2026-12-31T15:38:52Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "425227da0315fefe235edf15e9e04f5c31b5751a",
-   "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
-   "summary": [
-    "A mysterious snake-like amphibian that spends most of its life underground has been identified as a new species in Brazil.",
-    "Scientists discovered that the creature had been hiding in plain sight for more than a century, with specimens mistakenly classified as another species as early as 1902."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
-   "image": null,
-   "published_at": "2026-12-31T14:48:01Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "67797e8ff04089e35b0331db1bb0a1525dd222d5",
-   "title": "Yellow weather warning for icy surfaces across NI on NYE",
-   "summary": [
-    "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T11:20:21Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "17b1e1f185cdcb7e35e513835ada4255c425446e",
-   "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
-   "summary": [
-    "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties.",
-    "The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain."
-   ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
-   "image": null,
-   "published_at": "2026-12-31T10:27:35Z",
    "category": "science",
    "related": []
   }

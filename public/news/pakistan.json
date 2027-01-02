@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T22:08:29.586278Z",
- "story_count": 40,
+ "generated_at": "2027-01-02T03:19:22.940594Z",
+ "story_count": 35,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "ok",
-  "https://www.dawn.com/feeds/pakistan": "ok",
+  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -24,17 +24,197 @@
  },
  "stories": [
   {
-   "id": "86fe744ba2f5699bd34e2aeb9e22a9175fae1fdc",
-   "title": "Cuba says drones built at military site bombed by US were strictly for defence",
+   "id": "f27a3aba25fccfe3bd7eed4c03e59aad0dfe11b5",
+   "title": "US, Israel launch new large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
    "summary": [
-    "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility.",
-    "Cuban authorities led journalists through bombed-out military buildings ​near Havana’s port, giving international media their first look at the targets of US strikes days earlier in what marked the most serious ​US attack on Cuba in four decades.",
-    "Lazaro Hernandez, director ​of the Granma military-industrial complex, said two buildings were destroyed and two ‌others ⁠partially destroyed during the strike."
+    "The US and Israel launched a fresh wave of large-scale military strikes across Iran early Saturday, prompting Tehran to retaliate with successive waves of missile attacks against Israel as the two sides returned to major hostilities.",
+    "US President Donald Trump confirmed that American forces had launched major missile, air and drone strikes against Iran, accusing Tehran of plotting to assassinate him, members of his Cabinet, US lawmakers and military personnel.",
+    "Iran launches successive waves of missiles at Israel Iranian state television initially reported that the country’s armed forces had begun firing missiles at “the enemy.” The Israeli military subsequently confirmed that missiles had been launched from Iran toward Israel."
    ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence",
-   "image": "https://i.dawn.com/large/2027/01/012123454667b56.webp",
-   "published_at": "2027-01-01T16:29:12Z",
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
+   "image": null,
+   "published_at": "2027-01-01T18:33:45Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "94ea7703b49685fc6ca090a34fd52f40cfbb5b08",
+   "title": "PM orders robust digital defences",
+   "summary": [
+    "Prime Minister Shehbaz Sharif on Friday directed the authorities to strengthen national cybersecurity capabilities and ensure the protection of citizens' personal information, financial institutions and critical digital infrastructure against emerging threats.",
+    "Chairing a high-level meeting on cybersecurity, the prime minister stressed the need to bring national security capabilities in line with evolving requirements, particularly to protect sensitive data relating to logistics and supply chains, financial institutions and citizens.",
+    "According to a statement issued by the Prime Minister's Office, Shehbaz called for preventive measures in accordance with national guidelines and international best practices to counter cyber threats and safeguard critical national digital infrastructure."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648532/pm-orders-robust-digital-defences",
+   "image": null,
+   "published_at": "2027-01-01T16:56:50Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "95629291d933c650191328f4ebb18b4118605734",
+   "title": "200,000 stranded as snow crisis grips G-B",
+   "summary": [
+    "The district administration, Gilgit-Baltistan Disaster Management Authority (GBDMA) and Public Works Department have deployed heavy machinery and bulldozers to clear blocked routes and restore access to remote settlements.",
+    "The district administration said clearance work on Astore Road and other link roads was continuing, expressing hope that, weather and ground conditions permitting, machinery would reopen the route to Astore headquarters by Saturday.",
+    "Meanwhile, the Provincial Disaster Management Authority (PDMA) in Khyber-Pakhtunkhwa warned of further rain and snowfall in Hazara Division and other upper parts of the province on January 2 and 3, urging district administrations to remain on high alert."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648537/200000-stranded-as-snow-crisis-grips-g-b",
+   "image": null,
+   "published_at": "2027-01-01T16:56:50Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "902f65f92f72df376ddf27e0a39f84c2acd44520",
+   "title": "R4, Qatar FMs to explore exit from US-Iran deadlock",
+   "summary": [
+    "Iran confirmed that the foreign ministers of Pakistan, Türkiye, Saudi Arabia, Egypt and Qatar will travel to Tehran for the rare meeting, which will focus on regional security, confidence-building and cooperation.",
+    "Indian role in terrorism Meanwhile, the Foreign Office also used Friday's briefing to reiterate Pakistan's concerns over India's role in regional security and terrorism.",
+    "The Foreign Office also rejected India's criticism of Pakistan's counterterrorism operations inside Afghanistan, maintaining that the strikes targeted terrorist infrastructure and not the Afghan people."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648533/r4-qatar-fms-to-explore-exit-from-us-iran-deadlock",
+   "image": null,
+   "published_at": "2027-01-01T16:56:50Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "397720c9407c8299afc7e9003e0db28e81bde13d",
+   "title": "Fuel price mechanism extended till Jan 7",
+   "summary": [
+    "The federal cabinet has temporarily extended the existing mechanism for determining the petroleum levy on petrol until January 7, 2027, while a committee has been formed to review the pricing system and recommend a future course of action, official sources said.",
+    "The prime minister has constituted the committee to examine the mechanism to be followed after January 7, following a request by the All Pakistan Petrol Pump Owners Association to discontinue daily changes in petroleum prices and restore the previous system of monthly revisions.",
+    "In a letter to the prime minister, the association said frequent price adjustments were causing dealers unrecoverable financial losses, urging the government to restore the previous system of monthly price revisions."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648536/fuel-price-mechanism-extended-till-jan-7",
+   "image": null,
+   "published_at": "2027-01-01T16:56:50Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "5ac24e886d69b393c5793b55f2085f761fc87cf3",
+   "title": "Ethiopians flee border town after Sudan strikes",
+   "summary": [
+    "Deadly clashes have erupted over the past week in Sudan's Gedaref state, where the Sudanese army says fighters from the paramilitary Rapid Support Forces (RSF) crossed from Ethiopia to attack its positions.",
+    "Ethiopia has denied helping the RSF, and on Wednesday accused Sudan of shelling and carrying out drone strikes on Metema, killing \"scores of civilians\" and damaging public utilities.",
+    "Sudan has in turn denied those accusations."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648527/ethiopians-flee-border-town-after-sudan-strikes",
+   "image": null,
+   "published_at": "2027-01-01T16:48:59Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "61536b7c6cf2c9d67e628093ff304852a5d6720f",
+   "title": "Hamza thanks Shujaat for 2022 support",
+   "summary": [
+    "Former Punjab chief minister Hamza Shehbaz on Friday called on PML-Q President Chaudhry Shujaat Hussain at his residence and recalled the veteran politician's support during his tenure as chief minister.",
+    "Hamza inquired after Shujaat's health and expressed his desire to personally meet him and pay his respects.",
+    "Hamza described Shujaat as an elder and reiterated his gratitude for the support extended to him during his tenure as chief minister."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648524/hamza-thanks-shujaat-for-2022-support",
+   "image": null,
+   "published_at": "2027-01-01T16:34:02Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "558310ff1bb9ecb016713ad792051729f76d6a39",
+   "title": "Pakistan, India swap prisoner, nuclear lists",
+   "summary": [
+    "Pakistan handed over a list of 252 Indian prisoners held in the country, including 55 civilian prisoners.",
+    "They exchanged lists of their respective nuclear installations and facilities under the Agreement on Prohibition of Attacks against Nuclear Installations and Facilities.",
+    "The list was handed over to a representative of the Indian High Commission at the Ministry of Foreign Affairs in Islamabad."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648515/pakistan-india-swap-prisoner-nuclear-lists",
+   "image": null,
+   "published_at": "2027-01-01T16:34:01Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "2cf972b14c15c1f2689b71e78de97fa4d8f04452",
+   "title": "Cosmetics cannot cure a judiciary's crisis",
+   "summary": [
+    "His remarks came in response to an article by Supreme Court Director of Public Relations Shahid Kamboyo, which highlighted initiatives introduced under CJP Afridi, including the Gender-Responsive Justice Initiative (GRJI) and Women Facilitation Centres.",
+    "Former Lahore High Court judge Raheel Kamran Sheikh also flagged shortcomings in the proposed reforms, particularly their implementation, institutional safeguards and failure to account for the different circumstances of women seeking justice.",
+    "Taking particular issue with CJP Afridi's National E-Filing pilot project, also described as digital justice, the former SC judge said the court was entering 2027 celebrating administrative reforms while remaining oblivious to the judiciary's more fundamental crisis."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648523/cosmetics-cannot-cure-a-judiciarys-crisis",
+   "image": null,
+   "published_at": "2027-01-01T16:34:01Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "a6c8df33a0488f8e71d7cbac288129cdd2b7e767",
+   "title": "Govt asked to protect Rs257tr digital payments",
+   "summary": [
+    "The establishment of the National Cybersecurity Task Force is a welcome development, but protecting digital payments worth Rs257 trillion from AI-driven attacks and service disruptions is imperative.",
+    "According to the SBP's financial year 2026 data, Pakistan processes 13.2 billion digital retail transactions annually, involving payments worth Rs257 trillion, accounting for 92.3% of the total volume of retail payments.",
+    "Even if just 10% of banking services remain unavailable for one hour, approximately 151,000 payments and business transactions worth Rs2.93 billion would be delayed."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648511/govt-asked-to-protect-rs257tr-digital-payments",
+   "image": null,
+   "published_at": "2027-01-01T16:24:38Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "98b9cd8b9e24c874cb85e714b841c1bb719eeb4b",
+   "title": "Inflation rises to 10% on flour shock",
+   "summary": [
+    "PBS stated that wheat and flour prices were around 55% higher than a year ago.",
+    "The PBS bulletin stated that non-energy and non-food inflation eased for the fourth straight month to below 7% in December, challenging the central bank's assumption, used when raising the policy rate, that increasing energy and food prices may \"seep into core inflation\".",
+    "PBS reported that urban core inflation, excluding volatile energy and food prices, eased to 7.5%, while rural inflation fell further to 6.4% in December."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648504/inflation-rises-to-10-on-flour-shock",
+   "image": null,
+   "published_at": "2027-01-01T16:24:37Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "c7fc77cca52d8e3d74dd38323bd21a72ed478193",
+   "title": "SPI reading re-entersdouble digits",
+   "summary": [
+    "Meanwhile, the monthly Consumer Price Index (CPI) increased by 10% year-on-year in December 2026 as compared to a hike of 9.7% in the previous month and 5.6% in December 2025.",
+    "Urban CPI increased by 9.4% year-on-year in December 2026 as compared to a rise of 9.3% in the previous month and an increase of 5.8% in December 2025.",
+    "Rural CPI rose by 10.9% year-on-year in December 2026 against an increase of 10.4% in the previous month and a growth of 5.4% in December 2025."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648505/spi-reading-re-entersdouble-digits",
+   "image": null,
+   "published_at": "2027-01-01T16:24:37Z",
+   "category": "pakistan",
+   "related": []
+  },
+  {
+   "id": "7247c1f12ae81d57710fef1838fe2a0a241aa332",
+   "title": "Oil industry awaits clearance of dues",
+   "summary": [
+    "A pricing mechanism that could force refineries to sell finished petroleum products below their raw material and processing costs will undermine the commercial viability of refining operations, industry players say.",
+    "\"How can refineries be expected to import crude oil, incur substantial processing costs and undertake multibillion-dollar investments when the regulator is advocating a pricing mechanism that could compromise their ability to recover even their production costs?\" they asked.",
+    "Reacting to the development, Attock Refinery Limited Chief Executive Officer Adil Khattak, in a statement issued on Friday, said the unilateral revision of the petrol pricing mechanism had inflicted losses exceeding Rs40 billion on domestic refineries in just two months."
+   ],
+   "source": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648509/oil-industry-awaits-clearance-of-dues",
+   "image": null,
+   "published_at": "2027-01-01T16:24:37Z",
    "category": "pakistan",
    "related": []
   },
@@ -99,51 +279,6 @@
    "related": []
   },
   {
-   "id": "0fb7d1edd9e1c1c80fc3a89536e7970f04981d75",
-   "title": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
-   "summary": [
-    "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”.",
-    "The PSL has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL), triggering a strong reaction in India and threats of sanctions from the Board of Control for Cricket in India (BCCI).",
-    "The PSL has largely operated in the shadow of the IPL, the world’s richest Twenty20 competition, and recruited ‌overseas players overlooked by its Indian rival."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
-   "image": "https://i.dawn.com/large/2027/01/011930579789430.webp",
-   "published_at": "2027-01-01T14:52:15Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "3ccc68b0595d987b0ec86c1d7a25701dadcd5d62",
-   "title": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
-   "summary": [
-    "The premier stressed preventative measures to address the threats to cybersecurity and protect critical national digital infrastructure, following national guidelines and international best practices.",
-    "The meeting was briefed on the measures taken at recent meetings of the Cybersecurity Implementation and Oversight Task Force constituted by the premier.",
-    "During its previous meeting, the task force recognised cybersecurity as a matter of national security."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says",
-   "image": "https://i.dawn.com/large/2027/01/012002492ad1efd.webp",
-   "published_at": "2027-01-01T14:17:29Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "89b7d601d8f2dadaa5e4da8cde4d5f7759c2ab19",
-   "title": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements",
-   "summary": [
-    "According to a list issued by the ECP, the defaulters include 24 senators, 100 members of the National Assembly, 192 members of the Punjab Assembly, 50 members of the Sindh Assembly, 52 members of the Khyber Pakhtunkhwa Assembly and 19 members of the Balochistan Assembly.",
-    "In the Sindh Assembly, the 50 defaulters include Chief Minister Syed Murad Ali Shah and provincial ministers Sharjeel Inam Memon and Saeed Ghani, as well as Imtiaz Ahmed Shaikh, Syed Sardar Ali Shah and Muhammad Taimur Talpur.",
-    "In the Balochistan Assembly, the 19 defaulters include former Senate chairman Muhammad Sadiq Sanjrani, Prince Ahmed Umer Ahmedzai and Asfand Yar Khan Kakar."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
-   "image": "https://i.dawn.com/large/2026/10/14172217bf52eba.webp",
-   "published_at": "2027-01-01T14:02:26Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
    "id": "1748837e756905060944478af4443fd8947c7694",
    "title": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
    "summary": [
@@ -155,21 +290,6 @@
    "url": "https://tribune.com.pk/story/2648465/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport",
    "image": null,
    "published_at": "2027-01-01T13:49:38Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "efd1829ee16be2341efa0182579d0ba22e085db2",
-   "title": "Inflation rises to 10pc in December on costly food, energy",
-   "summary": [
-    "Food inflation in urban areas accelerated to 10.1pc in December from 8.7pc in November, while in rural areas it rose to 11.5pc from 9.4pc.",
-    "However, sugar prices declined by 21.60pc in urban areas and 23.03pc in rural areas compared with December last year.",
-    "Core inflation, measured by excluding food and energy prices, eased to 7.5pc in urban areas in December from 7.6pc in the preceding month."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
-   "image": "https://i.dawn.com/large/2022/08/261608058e97dbb.jpg",
-   "published_at": "2027-01-01T13:49:04Z",
    "category": "pakistan",
    "related": []
   },
@@ -232,51 +352,6 @@
    "related": []
   },
   {
-   "id": "183be3c87b9750d49b281d2bb22715ccb3a59b63",
-   "title": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
-   "summary": [
-    "ISLAMABAD: Due to a renewed spike in global oil prices, the government has extended until Jan 7 the special arrangement on petrol pricing under which it recovered a partial amount of the petroleum development levy (PDL) from refineries, it emerged on Friday.",
-    "Attock Refinery Limited CEO Adil Khattak, in a statement, protested over the decision to “extend the unilaterally revised motor gasoline pricing mechanism”, describing it “deeply disappointing”.",
-    "He called for the immediate restoration of the agreed pricing mechanism and adherence to the commitments embodied in the Refinery Upgradation Policy and upgradation agreements for restoring investor confidence and ensuring the timely implementation of these projects."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
-   "image": "https://i.dawn.com/large/2026/09/241719194c3bdb7.webp",
-   "published_at": "2027-01-01T12:40:00Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "bde3c853681e12e9a58ce1d825bdf39959c123ad",
-   "title": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
-   "summary": [
-    "For their part, the Afghan Taliban have avoided taking a categorical position on the TTP and other groups, while rejecting Islamabad’s allegations that Afghanistan is being used as a base for attacks against Pakistan.",
-    "Last month, Pakistan carried out strikes in Afghanistan’s Nimroz following a terrorist attack at the Reko Diq project site.",
-    "Separately, Defence Minister Khawaja Asif said Pakistan reserved the right to respond to the terrorist attack on Reko Diq, adding that it had the option of taking either military or diplomatic action."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055210/there-will-be-retribution-dg-ispr-warns-afghan-taliban-against-harbouring-terrorist-groups",
-   "image": "https://i.dawn.com/large/2027/01/01132651c9d81e9.webp",
-   "published_at": "2027-01-01T11:52:19Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "a20aa22c29f7d233f41c33e9f121c34f44c7c076",
-   "title": "HEC makes aptitude test mandatory for admission to postgraduate, doctoral programmes",
-   "summary": [
-    "There are two tests: HAT General for admission to MS and MPhil programmes and HAT Subject for admission to PhD courses.",
-    "The Higher Education Commission (HEC) has directed the implementation of mandatory HAT-General and HAAT-Subject tests, conducted through the Education Testing Council (ETC), for admissions to Level 7 and Level 8 programmes, respectively.",
-    "GRE-General and GRE-Subject tests shall…— Niaz Ahmad Akhtar (@DrNiazAhmadSI) January 1, 2027 In 2018, the HAT became mandatory for HEC scholarships and admission to MS and MPhil programmes."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
-   "image": "https://i.dawn.com/large/2020/12/5fd5a8085cd68.jpg",
-   "published_at": "2027-01-01T11:41:00Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
    "id": "535e3620304ea4d100a0043b9280555ad9ce5e73",
    "title": "Heavy snowfall cuts off Astore villages, leaves nearly 200,000 people stranded",
    "summary": [
@@ -288,21 +363,6 @@
    "url": "https://tribune.com.pk/story/2648459/heavy-snowfall-cuts-off-astore-villages-leaves-nearly-200000-people-stranded",
    "image": null,
    "published_at": "2027-01-01T11:34:23Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "3bbdce90343bb37f11d2042249de03e35127373a",
-   "title": "President, PM hope for national unity, economic growth in new year",
-   "summary": [
-    "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday wished a happy new year to the nation, expressing hope for national unity, cohesion and mutual understanding in 2027.",
-    "President Zardari, in a message posted on X, said, “May 2027 strengthen our national unity and cohesion, bring peace, stability and prosperity to our country, and offer renewed hope and opportunities for our people”.",
-    "MESSAGE FROM PRESIDENT ASIF ALI ZARDARI ON THE NEW YEAR 2027As we welcome the New Year, I extend my warm greetings to the people of Pakistan and to Pakistanis across the world."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055202/president-pm-hope-for-national-unity-economic-growth-in-new-year",
-   "image": "https://i.dawn.com/large/2025/05/140930027fcedec.jpg",
-   "published_at": "2027-01-01T10:41:31Z",
    "category": "pakistan",
    "related": []
   },
@@ -322,51 +382,6 @@
    "related": []
   },
   {
-   "id": "90e46cfd706a2b9d24dc417bc660ee51d9c7fb1a",
-   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-   "summary": [
-    "A British ban on tobacco sales to anyone born on or after January 1, 2009, took effect on Friday, making the country the first in Europe to enforce restrictions designed to prevent successive generations from legally buying cigarettes.",
-    "Britain follows the Maldives, which introduced similar restrictions in November 2025, becoming the second country in the world to enforce a generational tobacco sales ban.",
-    "The measure, taking effect on New Year’s Day, does not ban smoking itself; someone born on December 31, 2008, can legally buy cigarettes for life, while someone born a day later cannot."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
-   "image": "https://i.dawn.com/large/2027/01/01151718cfaecde.webp",
-   "published_at": "2027-01-01T10:17:44Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "228516d3c6062b710843d40bca1b464f5a573753",
-   "title": "Saim Ayub hits record 264 not out as Kingsmen Academy post 537 in President’s Cup",
-   "summary": [
-    "Pakistan opener Saim Ayub struck a record-breaking unbeaten 264 to help Kingsmen Academy pile up 537 for four against Ghani Glass in the President’s Cup One-Day tournament at the State Bank Sports Complex in Karachi on Friday.",
-    "Saim faced 141 deliveries, hitting 18 fours and 20 sixes in an innings that came at a strike rate of 187.23.",
-    "Saim’s record-breaking knock comes after a difficult period during which the left-hander took a short break from cricket to work on his mental well-being following a lean run of form."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055218/saim-ayub-hits-record-264-not-out-as-kingsmen-academy-post-537-in-presidents-cup",
-   "image": "https://i.dawn.com/large/2027/01/011511170aba535.webp",
-   "published_at": "2027-01-01T10:11:55Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "086cfa4156901907045070a59462d60ffbe0fa30",
-   "title": "Ben Stokes defends PSL’s big-money signings, says local players will eventually benefit",
-   "summary": [
-    "Former England Test captain Ben Stokes has defended the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players, saying the investment could eventually translate into higher earnings for local cricketers.",
-    "He argued that increased investment in overseas talent could boost the competition’s commercial value, eventually benefiting domestic players through higher salaries. “Over time, if this plan works out … the local players will eventually benefit from that.",
-    "The Pakistan Cricket Board is reportedly reviewing the league’s financial framework ahead of the next auction amid concerns that local players are being undervalued."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055217/ben-stokes-defends-psls-big-money-signings-says-local-players-will-eventually-benefit",
-   "image": "https://i.dawn.com/large/2022/11/6371c8bbed80d.jpg",
-   "published_at": "2027-01-01T10:07:13Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
    "id": "a90c340f61b4939b3771e3eb05960f910a10f137",
    "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
    "summary": [
@@ -378,21 +393,6 @@
    "url": "https://tribune.com.pk/story/2648457/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
    "image": null,
    "published_at": "2027-01-01T10:02:51Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "7ea09a72f5a6fcfe884f25181d6b547c130de66c",
-   "title": "Pope warns against 'worship of power' in New Year homily",
-   "summary": [
-    "Pope Leo warned against the “worship of power” in his New Year’s Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity’s longing for peace and freedom.",
-    "Pope Leo opens 2027 with New Year’s Day MassThe pontiff celebrated Mass in St. Peter’s Basilica on Jan.",
-    "Leo, who has regularly highlighted the dangers posed by artificial intelligence and has repeatedly appealed for an end to myriad global conflicts, delivered his latest warning as the Catholic Church marked its annual World Day of Peace."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055215/pope-warns-against-worship-of-power-in-new-year-homily",
-   "image": "https://i.dawn.com/large/2027/01/01145652aa5a44e.webp",
-   "published_at": "2027-01-01T09:57:26Z",
    "category": "pakistan",
    "related": []
   },
@@ -409,22 +409,12 @@
    "image": null,
    "published_at": "2027-01-01T09:46:06Z",
    "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "049a02cc022bbe354f635f758f91f98a45f1b569",
-   "title": "Pakistan, India exchange lists of prisoners, nuclear facilities: FO",
-   "summary": [
-    "Simultaneously, the Indian Ministry of External Affairs handed over the list of India’s nuclear installations and facilities to a representative of the Pakistan High Commission in New Delhi,” the Foreign Office (FO) said on a statement.",
-    "The FO said that Pakistan handed over a list of 252 Indian prisoners in Pakistan.",
-    "The list was handed over to a representative of the Indian High Commission in Islamabad, FO said."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
-   "image": "https://i.dawn.com/large/2026/07/011537282b5043e.webp",
-   "published_at": "2027-01-01T09:12:27Z",
-   "category": "pakistan",
-   "related": []
+   "related": [
+    {
+     "source": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2648528/under-eisenkot-20-killed-in-gazas-deadliest-day"
+    }
+   ]
   },
   {
    "id": "2925a63cbca2e6618e4e7ad8925b7316b30f7ee5",
@@ -438,20 +428,6 @@
    "url": "https://tribune.com.pk/story/2648451/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents",
    "image": null,
    "published_at": "2027-01-01T08:56:22Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "140afb06a0a341f9b39e00c6630c1b5599e2d77a",
-   "title": "In pictures: How people around the world welcomed 2027",
-   "summary": [
-    "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery to millions.",
-    "Here are a few glimpses from around the globe."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055204/in-pictures-how-people-around-the-world-welcomed-2027",
-   "image": "https://i.dawn.com/large/2027/01/0113040861c5a3c.webp",
-   "published_at": "2027-01-01T08:43:21Z",
    "category": "pakistan",
    "related": []
   },
@@ -470,25 +446,10 @@
    "category": "pakistan",
    "related": [
     {
-     "source": "Dawn",
-     "url": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir"
+     "source": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2648525/bad-weather-hampers-iiojk-avalanche-rescue"
     }
    ]
-  },
-  {
-   "id": "2a0da5d321cc71817a27a17c9dcf6b414ee65cb1",
-   "title": "PSX begins new year on positive note, rallies 558 points",
-   "summary": [
-    "The index remained in positive territory throughout the session, approaching the 169,000-point mark.",
-    "PSX witnessed a positive trading session, with the benchmark KSE-100 Index gaining 558 points (+0.33%) to close CY27’s first trading session at 168,813.",
-    "The benchmark remained in positive territory throughout the session, amid a bank-holiday trading arrangement under which settlements for December 31 and January 1 trades were consolidated into Monday, January 4, said Deputy Head of Trading at Arif Habib Ltd Ali Najib."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648448/psx-begins-new-year-on-positive-note-rallies-558-points",
-   "image": null,
-   "published_at": "2027-01-01T08:06:25Z",
-   "category": "pakistan",
-   "related": []
   },
   {
    "id": "36487ce102107e58a2ae185f2e4178cd3956b211",
@@ -503,12 +464,7 @@
    "image": null,
    "published_at": "2027-01-01T07:34:14Z",
    "category": "pakistan",
-   "related": [
-    {
-     "source": "Dawn",
-     "url": "https://www.dawn.com/news/2055222/dar-directs-timely-fulfilment-of-commitments-to-sustain-gsp-framework"
-    }
-   ]
+   "related": []
   },
   {
    "id": "131faa9ea7a1fd1ee83053a60b9b48c218511a35",
@@ -571,64 +527,44 @@
    "related": []
   },
   {
-   "id": "1c07462b1e19e03a85d0026a39c967e936ad3908",
-   "title": "The year in rewind: Six Life & Style stories that got everyone talking",
+   "id": "0081e1dd73b9f9db4f4092172b79fcebcecbc105",
+   "title": "'Don't harbour terrorists or send them to us': DG ISPR warns Afghanistan of retribution",
    "summary": [
-    "From powerful conversations about women's rights and parenting to musical milestones and the growing global reach of Pakistani storytelling, 2026 brought plenty of stories worth revisiting.",
-    "From women taking to the streets of Karachi to demand change to Pakistani artists making their mark on international platforms, these stories offered a glimpse into the country's evolving cultural and social landscape.",
-    "Hania Aamir makes musical debut with Punjabi hip-hop song 'Pablo' Marking a decade in the entertainment industry, actor Hania Aamir ventured into music with her debut single, Pablo."
+    "Asked why he believed Kabul was supporting the Tehreek-e-Taliban Pakistan (TTP), Chaudhry questioned the legitimacy and inclusiveness of the Afghan Taliban regime, asking whether it represented the country's population or had come to power through an electoral process.",
+    "\"Pakistan, keeping on the policy that whoever is in Kabul, we engage with them, we engaged with the Taliban, because they were the so-called power centre at the time,\" Chaudhry said.",
+    "Chaudhry accused India of supporting terrorist organisations operating against Pakistan through Afghanistan and said Islamabad had evidence of financial transfers, meetings, training and medical assistance involving Indian officials and terrorist outfits."
    ],
    "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648442/the-year-in-rewind-six-life-style-stories-that-got-everyone-talking",
+   "url": "https://tribune.com.pk/story/2648418/dg-ispr-warns-afghanistan-of-retribution-for-harbouring-terrorists",
    "image": null,
-   "published_at": "2027-01-01T06:42:23Z",
+   "published_at": "2027-01-01T03:02:58Z",
    "category": "pakistan",
-   "related": []
+   "related": [
+    {
+     "source": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2648535/army-warns-kabul-of-retribution-amid-terror-surge"
+    }
+   ]
   },
   {
-   "id": "83a544c8e95fa2c63a0df4f8c1d2c4f492317382",
-   "title": "Ben Stokes backs PSL spending",
+   "id": "0389de98e724cb47f4072b5a5b297fa122e15570",
+   "title": "Security forces kill two terrorists in Balochistan operation: state media",
    "summary": [
-    "Former England Test captain Ben Stokes has defended the Pakistan Super League’s (PSL) lucrative contracts for overseas cricketers, saying the investment could eventually boost revenues and lead to higher salaries for Pakistani players.",
-    "He said attracting leading international cricketers required substantial financial incentives, which had enabled the PSL to recruit players who might otherwise have stayed away. “Cash is king and all that kind of stuff.",
-    "Former Pakistan captain Mohammad Hafeez and former England fast bowler Stuart Broad have raised concerns over the widening pay gap, while several Pakistani cricketers have called for better financial rewards for domestic talent."
+    "Security forces killed two terrorists belonging to Fitna al-Hindustan during an intelligence-based operation (IBO) in the Haji Shahr area of Balochistan's Kachhi district, Radio Pakistan reported on Friday, citing security sources.",
+    "Read: 22 terrorists killed in multiple K-P operations: ISPR Terrorism is a growing problem for Pakistan, with the number of attacks rising every year since 2022, according to Armed Conflict Location & Event Data (ACLED), a global monitoring organisation.",
+    "Over the past few years, Balochistan has witnessed an increase in terrorist attacks, with terrorists frequently targeting convoys, abducting security personnel and civilians, and attacking security and civilian installations."
    ],
    "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648440/ben-stokes-backs-psl-spending",
+   "url": "https://tribune.com.pk/story/2648405/security-forces-kill-two-terrorists-in-balochistan-operation-state-media",
    "image": null,
-   "published_at": "2027-01-01T06:23:28Z",
+   "published_at": "2027-01-01T01:16:32Z",
    "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "9002aae5597bbb1fd549c00378faaead3c88e918",
-   "title": "2 killed, 24 injured by aerial firing during New Year's Eve in Karachi",
-   "summary": [
-    "KARACHI: At least two people were killed and 24 were injured in aerial firing incidents during New Year’s Eve celebrations in the metropolis, police said on Friday.",
-    "Incidents of aerial firing are a routine occurrence on occasions such as Independence Day and New Year’s Eve.",
-    "Challenges expected for police officers at these locations included aerial firing, street crime, damage to property and vehicles, firecrackers and hooliganism, according to the police plan."
-   ],
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
-   "image": "https://i.dawn.com/large/2027/01/011036316b3a541.webp",
-   "published_at": "2027-01-01T05:37:51Z",
-   "category": "pakistan",
-   "related": []
-  },
-  {
-   "id": "7417d40abc603f0d8bcb53cfd3d01a55bc074490",
-   "title": "China vows countermeasures over US law banning Chinese cars",
-   "summary": [
-    "China vowed ​on Friday to retaliate against a new US ‌law banning Chinese cars from the American market until at least 2042, escalating a dispute over legislation backed by major US ​automakers.",
-    "The law, which US lawmakers said is needed to protect American jobs and ​national security, allows the Commerce Department to extend ​the ban indefinitely, potentially shutting Chinese automakers out of the ‌world's ⁠most profitable car market for a generation.",
-    "US automakers have strongly backed the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing ​jobs."
-   ],
-   "source": "Express Tribune",
-   "url": "https://tribune.com.pk/story/2648432/china-vows-countermeasures-over-us-law-banning-chinese-cars",
-   "image": null,
-   "published_at": "2027-01-01T05:01:11Z",
-   "category": "pakistan",
-   "related": []
+   "related": [
+    {
+     "source": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2648517/forces-kill-two-terrorists-in-balochistan-op"
+    }
+   ]
   }
  ]
 }

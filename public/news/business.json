@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T22:08:29.587264Z",
- "story_count": 7,
+ "generated_at": "2027-01-02T03:19:22.941499Z",
+ "story_count": 6,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "ok",
-  "https://www.dawn.com/feeds/pakistan": "ok",
+  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -91,30 +91,15 @@
    "related": []
   },
   {
-   "id": "4d35ff6bdd56ff49edb23b8b3e1cff36099eae29",
-   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "id": "c2b0ad074917bc697af0cde5d157e9528ecd0517",
+   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
    "summary": [
-    "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2026-12-31T12:06:55Z",
-   "category": "business",
-   "related": []
-  },
-  {
-   "id": "8a55c6ddf1e8cfcd5f4222870c0dc10efdf533eb",
-   "title": "US housing market is in a slump – and next year might not be much better",
-   "summary": [
-    "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act?It’s been a rough year for the housing market.",
-    "Next year isn’t expected to be much better.The housing market was looking up at the beginning of 2026.",
-    "Mortgage rates were falling, asking rents were going down, and home sales were projected to grow."
+    "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aidesDonald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz.The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
-   "image": "https://i.guim.co.uk/img/media/d6634a2330941253261eb901a8615011fa710a39/400_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=5c3bcf9d5cce4ea40f79b2ecc0a0c889",
-   "published_at": "2026-12-31T11:00:48Z",
+   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f",
+   "published_at": "2026-12-31T17:05:15Z",
    "category": "business",
    "related": []
   }

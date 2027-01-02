@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T22:08:29.586859Z",
- "story_count": 36,
+ "generated_at": "2027-01-02T03:19:22.941101Z",
+ "story_count": 33,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "ok",
-  "https://www.dawn.com/feeds/pakistan": "ok",
+  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -24,6 +24,58 @@
  },
  "stories": [
   {
+   "id": "064c146d85dc145ce2cfd30f7d30f0f3fa5255bb",
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "summary": [
+    "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 107 # Comments: 45"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "image": null,
+   "published_at": "2027-01-02T01:59:26Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "ca07ed9e350d65ffd965febf4789a8c03f9a0262",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "summary": [
+    "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 38 # Comments: 15"
+   ],
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "image": null,
+   "published_at": "2027-01-02T01:14:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "99474f6758c53dda2dba1e584375ff4650558c11",
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "summary": [
+    "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 39 # Comments: 22"
+   ],
+   "source": "Hacker News",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "image": null,
+   "published_at": "2027-01-01T23:40:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "110bf3bba476475245360d3b671c1208c44140de",
+   "title": "Is there anything left in the dream of cold fusion?",
+   "summary": [
+    "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 74 # Comments: 115"
+   ],
+   "source": "Hacker News",
+   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+   "image": null,
+   "published_at": "2027-01-01T22:25:11Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "42bdcfd11a33dfcc0de3ad1b89c758c1883f2cbb",
    "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
    "summary": [
@@ -37,69 +89,15 @@
    "related": []
   },
   {
-   "id": "16424d3f7c685a39bf9576ddc92df9922b440e90",
-   "title": "Detecting speech without AI in just 18 KiB of C",
-   "summary": [
-    "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 36 # Comments: 8"
-   ],
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.49265",
-   "image": null,
-   "published_at": "2027-01-01T20:54:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3e191d259feed0d1974337339fbce4a0224f39cc",
-   "title": "Math Skill Trees",
-   "summary": [
-    "Article URL: https://mathy.game/skill-trees Comments URL: https://news.ycombinator.com/item?id=51152027 Points: 5 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://mathy.game/skill-trees",
-   "image": null,
-   "published_at": "2027-01-01T20:53:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "72ae3dd8e13c0b477a10d62890c7a971ff7a069f",
-   "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
    "summary": [
-    "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 55 # Comments: 10"
+    "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 170 # Comments: 57"
    ],
    "source": "Hacker News",
    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
    "image": null,
    "published_at": "2027-01-01T20:14:16Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "62847ff438bde87aabd8bb31b0fa90734c6c5bfb",
-   "title": "Fil-C's Legacy Capability Models",
-   "summary": [
-    "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 36 # Comments: 2"
-   ],
-   "source": "Hacker News",
-   "url": "https://fil-c.org/legacy_capability_models",
-   "image": null,
-   "published_at": "2027-01-01T20:03:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Print Magazines Worth Supporting?",
-   "summary": [
-    "In an effort to reduce screen time, I’d like to subscribe to some print magazines.",
-    "It seems print magazines these days are mostly advertising.",
-    "Would love any recommendations for monthly or quarterly subscriptions you all find interesting."
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51149801",
-   "image": null,
-   "published_at": "2027-01-01T18:06:48Z",
    "category": "tech",
    "related": []
   },
@@ -118,19 +116,6 @@
    "related": []
   },
   {
-   "id": "a3ddbb634769e803d744c0bf20d0f8fa3bdcfd5b",
-   "title": "SpaceX takes ownership of all inputs to Grok",
-   "summary": [
-    "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 223 # Comments: 62"
-   ],
-   "source": "Hacker News",
-   "url": "https://twitter.com/Senerman/status/2138786177440219534",
-   "image": null,
-   "published_at": "2027-01-01T17:37:41Z",
-   "category": "tech",
-   "related": []
-  },
-  {
    "id": "6e41c9fcf626ce60ea402a137e4804061f95fef6",
    "title": "SPACs are back, and robot makers are lining up to use them",
    "summary": [
@@ -144,10 +129,23 @@
    "related": []
   },
   {
+   "id": "d40d7167de361194fc3f733a3c310e8c9332e32c",
+   "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+   "summary": [
+    "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace Comments URL: https://news.ycombinator.com/item?id=51148809 Points: 64 # Comments: 6"
+   ],
+   "source": "Hacker News",
+   "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+   "image": null,
+   "published_at": "2027-01-01T16:58:18Z",
+   "category": "tech",
+   "related": []
+  },
+  {
    "id": "511a81fa11bcde73140023bf249fe4b7f25fd2d0",
    "title": "Newer Claude seems more willing to implement user tracking",
    "summary": [
-    "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 210 # Comments: 68"
+    "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 272 # Comments: 97"
    ],
    "source": "Hacker News",
    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
@@ -160,7 +158,7 @@
    "id": "a3aed719146130e75909420d6bde821ed6828b82",
    "title": "Chongqing on Cyberpunk 35mm",
    "summary": [
-    "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 171 # Comments: 44"
+    "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 214 # Comments: 57"
    ],
    "source": "Hacker News",
    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
@@ -170,20 +168,20 @@
    "related": [
     {
      "source": "Hacker News",
-     "url": "https://microsoft.github.io/TRELLIS.3/"
+     "url": "https://openaudible.org/"
     }
    ]
   },
   {
-   "id": "bf144c40343ef7a4cabe11fe4a36ed1d089893ce",
-   "title": "Crusader Kings III and AI Use",
+   "id": "a3d24fec484016f91a90073948230dc898af70f5",
+   "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
    "summary": [
-    "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 91 # Comments: 121"
+    "https://unwall.app/www.wsj.com/business/they-got-hooked-on-f...https://archive.is/msGf6 Comments URL: https://news.ycombinator.com/item?id=51148101 Points: 46 # Comments: 18"
    ],
    "source": "Hacker News",
-   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
    "image": null,
-   "published_at": "2027-01-01T16:24:32Z",
+   "published_at": "2027-01-01T16:00:15Z",
    "category": "tech",
    "related": []
   },
@@ -191,7 +189,7 @@
    "id": "8430610fe0ae766ce3933502a763a25e9cc40dcc",
    "title": "What if the bottleneck is software demand, not supply?",
    "summary": [
-    "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 341 # Comments: 362"
+    "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 502 # Comments: 468"
    ],
    "source": "Hacker News",
    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
@@ -204,38 +202,12 @@
    "id": "0d418c92aa20eeaadc65895a2e250d7512a14e00",
    "title": "The frustrations of Show HN in the AI age",
    "summary": [
-    "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 229 # Comments: 153"
+    "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 309 # Comments: 194"
    ],
    "source": "Hacker News",
    "url": "https://timjansen.id/p/feed/post/21",
    "image": null,
    "published_at": "2027-01-01T15:42:20Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5ffcdbc4e94886d9ff7667f882872837301e0c01",
-   "title": "Public Domain Day 2027 in Literature",
-   "summary": [
-    "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 160 # Comments: 29"
-   ],
-   "source": "Hacker News",
-   "url": "https://standardebooks.org/blog/public-domain-day-2027",
-   "image": null,
-   "published_at": "2027-01-01T15:09:29Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "c988cf4f6af06b955c44fe67e1c73d078c939aac",
-   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-   "summary": [
-    "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 415 # Comments: 357"
-   ],
-   "source": "Hacker News",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-   "image": null,
-   "published_at": "2027-01-01T15:04:49Z",
    "category": "tech",
    "related": []
   },
@@ -264,6 +236,21 @@
    "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
    "image": "https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=140&quality=85&auto=format&fit=max&s=a4c0ec4c5769fea753a04681dfea4e83",
    "published_at": "2027-01-01T15:00:22Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "summary": [
+    "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward.",
+    "With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.Furthermore, there is also a tremendous amount of volatility in the market.",
+    "Comments URL: https://news.ycombinator.com/item?id=51147014 Points: 332 # Comments: 309"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "image": null,
+   "published_at": "2027-01-01T14:12:19Z",
    "category": "tech",
    "related": []
   },
@@ -308,15 +295,15 @@
    "related": []
   },
   {
-   "id": "fd7000602dea3fcd7ffc9dae382c4d8e7594b7c6",
-   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "id": "c425ecf7cb62b701bd1bc5e7f98c79aee1c2b405",
+   "title": "US school group that educates children using AI prepares to open London branch",
    "summary": [
-    "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with."
+    "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027.Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation."
    ],
-   "source": "Hacker News",
-   "url": "https://ooopsie.dev/",
-   "image": null,
-   "published_at": "2027-01-01T13:29:19Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+   "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3",
+   "published_at": "2027-01-01T12:00:19Z",
    "category": "tech",
    "related": []
   },
@@ -478,36 +465,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
    "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
    "published_at": "2026-12-31T15:45:21Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "5cfc569d352c029b3fdb78821e8dba17029e1702",
-   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-   "summary": [
-    "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region.",
-    "An hour ago, he limped to the tarmac, wincing from a recent motorcycle accident.",
-    "Now he cannot stop beaming as he points out a volcano and repeats with gallows humour over the Cessna 206’s radio: “How many times, Kris?”“Too many,” replies Kris Tompkins, the 76-year-old American woman sitting a row behind him."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-   "image": "https://i.guim.co.uk/img/media/f6dec4787947d4385daa6a4091624d5bcbd86e6c/14_188_1606_1285/master/1606.jpg?width=140&quality=85&auto=format&fit=max&s=aff86f60db889796211083ff6500f58c",
-   "published_at": "2026-12-31T12:00:50Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "4443a102516a7f0bb0175ca8de8f1a43b7f7b747",
-   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-   "summary": [
-    "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consentAt the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough.",
-    "Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts to add safety features.",
-    "Central to the launch strategy was reducing the barriers between kids and Gemini, which included taking away parents and teachers’ ability to initially consent to their children and students using the new technology."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-   "image": "https://i.guim.co.uk/img/media/c841d9e34c3c5f4d74f4ada842fad223d62f692e/523_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f913050c8112f693274ccabb65e23774",
-   "published_at": "2026-12-31T12:00:49Z",
    "category": "tech",
    "related": []
   }

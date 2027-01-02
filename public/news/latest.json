@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T22:08:29.584926Z",
+ "generated_at": "2027-01-02T03:19:22.939203Z",
  "story_count": 60,
  "feed_status": {
   "https://feeds.bbci.co.uk/news/world/rss.xml": "ok",
   "https://www.aljazeera.com/xml/rss/all.xml": "ok",
   "https://www.theguardian.com/world/rss": "ok",
   "https://feeds.npr.org/1001/rss.xml": "ok",
-  "https://www.dawn.com/feeds/home": "ok",
-  "https://www.dawn.com/feeds/pakistan": "ok",
+  "https://www.dawn.com/feeds/home": "failed: HTTPError: HTTP Error 403: Forbidden",
+  "https://www.dawn.com/feeds/pakistan": "failed: HTTPError: HTTP Error 403: Forbidden",
   "https://tribune.com.pk/feed/home": "ok",
   "https://tribune.com.pk/feed/pakistan": "ok",
   "https://feeds.bbci.co.uk/news/technology/rss.xml": "ok",
@@ -24,57 +24,135 @@
  },
  "stories": [
   {
-   "id": "c79402c426f09efea0bde9385b9202e250c3cc0c",
-   "title": "PDC world darts quarter-finals: Luke Littler v Rob Cross, Luke Humphries sweeps past Andrew Gilding – live",
+   "id": "f247b8fef85612052a07af0fadd48e99ef2452d1",
+   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
    "summary": [
-    "Soutar 0-1 Joyce (2-3) Joyce takes the first set with a 106 average.",
-    "He took control of the leg by hitting his second 180 of the match, but Soutar almost pinched it when he missed tops for a 160 finish.",
-    "Joyce took care of business on double 16.Averages Soutar 94.73, Joyce 106.09 Continue reading..."
+    "The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading..."
    ],
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-   "image": "https://i.guim.co.uk/img/media/778b0f78847a36a1856743d5052a9991b8179c3c/557_0_4799_3841/master/4799.jpg?width=140&quality=85&auto=format&fit=max&s=f724fa2e92901d6fc6c42d74845843f2",
-   "published_at": "2027-01-01T22:00:03Z",
-   "category": "sports",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
+   "published_at": "2027-01-02T03:00:24Z",
+   "category": "world",
    "related": []
   },
   {
-   "id": "9bd8722e787fb782e364d55fb4d71ac402b7368c",
-   "title": "Connelly: Breaking down how every CFP quarterfinal was won",
+   "id": "555ec0951cf2fa6edf634f45446e2be14b0dc706",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
    "summary": [
-    "The quarterfinals present underdogs, stylistic battles and star QBs."
+    "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T02:47:19Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "e40a35bcfbe9f0893205014be85c56261848c3a3",
+   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "summary": [
+    "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T02:43:38Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "7ebcc50266b891a8a0514fbc5898377ac62e1416",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "summary": [
+    "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rantMiddle East crisis – latest updatesThey used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent.",
+    "But bombing two countries in a week may just be madness.Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
+   "published_at": "2027-01-02T02:24:40Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "5bb84ed341b54e9e29e9696d9b34ccf4a6e0f499",
+   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "summary": [
+    "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and MashhadMiddle East crisis liveThe US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting a barrage of missiles launched by Tehran at Israel.Donald Trump confirmed the new offensive on social media."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "image": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=4193f78973679773446102f4e3f25319",
+   "published_at": "2027-01-02T02:14:50Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "ec51f91eb7b3c160ba8987202626c7919960299d",
+   "title": "Dunleavy: Porzingis' no-show was 'lowbrow move,' put Warriors in tough spot",
+   "summary": [
+    "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"lowbrow move\" that put the Warriors in a difficult spot."
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
+   "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
    "image": null,
-   "published_at": "2027-01-01T21:57:46Z",
+   "published_at": "2027-01-02T02:06:32Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "15fdbdd45b31c97e892d495d4c94186a99961fe1",
-   "title": "Leeds United 3-1 Everton: Premier League – live",
+   "id": "2a404ae151f5ac271594b4380fd26989c0b2afbe",
+   "title": "Lions' Campbell: 'Full movement' in extremities, responding in 'incredible ways'",
    "summary": [
-    "They move up to the dizzy heights of 19th in the table, while the Blades are 11th, three points off a playoff spot.View the Championship table Continue reading..."
+    "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\""
    ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
-   "image": "https://i.guim.co.uk/img/media/6a0d0ed36809fb8f697ee12eaf93d1b1b2949ebb/463_0_3281_2626/master/3281.jpg?width=140&quality=85&auto=format&fit=max&s=f799a57db65b8651bf6af9d1246c0e2f",
-   "published_at": "2027-01-01T21:57:35Z",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
+   "image": null,
+   "published_at": "2027-01-02T02:06:32Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "48f6f1464294c485f683a4eb8d9da1b63c4018d0",
-   "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+   "id": "0199e3713870dff76b748de0b29782460f37518f",
+   "title": "Peach perfect: Stockton, No. 1 Dawgs dominate BYU to reach CFP semifinals",
    "summary": [
-    "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer.Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become eligible."
+    "Chris Cole recovered a blocked punt in the end zone, Gunner Stockton passed for two touchdowns and No. 1 Georgia dominated BYU to reach the CFP semifinals."
    ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
-   "image": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=140&quality=85&auto=format&fit=max&s=9656e41641be25ac2f5fa4cf3c8e6bf4",
-   "published_at": "2027-01-01T21:54:17Z",
-   "category": "world",
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50941876/gunner-stockton-no-1-georgia-rout-byu-reach-cfp-semis",
+   "image": null,
+   "published_at": "2027-01-02T02:06:32Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "3c08e5b2caf8cb4b79e1f195a61c1c313ed54b64",
+   "title": "Giants claim QB Wentz off waivers; McCarthy out at least 4 games after IR move",
+   "summary": [
+    "The Giants claimed quarterback Carson Wentz off waivers Friday and sent J.J.",
+    "McCarthy to IR, meaning he must miss at least four games."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+   "image": null,
+   "published_at": "2027-01-02T02:06:32Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "f059a3d89d9e0e47caa1dbdc90e6f7c4d75edffc",
+   "title": "Iowa's Ferentz: Pivotal fake gone bad was 'mishap' due to miscommunication",
+   "summary": [
+    "Iowa coach Kirk Ferentz said the second fake attempt vs. Notre Dame on Friday was a \"mishap\" and was never supposed to happen."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50941179/kirk-ferentz-failed-fake-iowa-cfp-loss-was-mishap",
+   "image": null,
+   "published_at": "2027-01-02T02:06:32Z",
+   "category": "sports",
    "related": []
   },
   {
@@ -86,98 +164,7 @@
    "source": "ESPN",
    "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
    "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "3c08e5b2caf8cb4b79e1f195a61c1c313ed54b64",
-   "title": "Giants end QB hunt, awarded waiver claim on veteran Wentz after Vikings exit",
-   "summary": [
-    "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
-   "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "8711e0d8c051c4455004c8bb1da9aacab4242140",
-   "title": "Baylor's Gifford apologizes: 'Fell short' with apparent kick of Missouri WR",
-   "summary": [
-    "Baylor's Micah Gifford posted an apology after he was seen appearing to kick Missouri wide receiver Shaun Terry II in the head during a bowl brawl, as sources say the safety is entering the transfer portal."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50939551/baylor-micah-gifford-apologizes-role-brawl",
-   "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "ec51f91eb7b3c160ba8987202626c7919960299d",
-   "title": "Dunleavy: Porzingis' no-show was 'low-brow move,' put Warriors in tough spot",
-   "summary": [
-    "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-   "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "7bbaf432e605b8d5e72ac526e5bf5f13dc92f8ed",
-   "title": "Penguins' Malkin won't dress vs. Wild after missed meeting",
-   "summary": [
-    "Pittsburgh Penguins forward Evgeni Malkin won't dress against Minnesota on Friday after missing a morning team meeting."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/story/_/id/50940498/evgeni-malkin-dress-vs-wild-missed-meeting",
-   "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "c355dd67cf296d4baa3178fc246a226306a40bf7",
-   "title": "Notre Dame regroups after turnovers, moves past Iowa into CFP semis",
-   "summary": [
-    "CJ Carr threw for 311 yards and three touchdowns as No. 3 Notre Dame beat feisty No. 11 Iowa 34-21 in the Cotton Bowl to advance to the College Football Playoff semifinals."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50940162/cj-carr-throws-3-tds-notre-dame-beats-iowa-cfp",
-   "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "b40048f43737323e871ed799cc01c5df46badcfd",
-   "title": "Sources: Hall of Fame coach Patterson retiring as USC defensive coordinator",
-   "summary": [
-    "USC defensive coordinator Gary Patterson is retiring and will not return to the Trojans in 2027, sources told ESPN."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50939413/sources-garry-patterson-retiring-usc-defensive-coordinator",
-   "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "da4c17b0bab7088590b8946a44bbbd10e6033c73",
-   "title": "Bears rookie TE Roush out rest of regular season with lacerated kidney",
-   "summary": [
-    "Bears rookie tight end Sam Roush will miss the remainder of the regular season after suffering and playing through a kidney laceration last week against the Packers."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50939292/lacerated-kidney-knocks-bears-rookie-te-roush-season",
-   "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
+   "published_at": "2027-01-02T02:06:32Z",
    "category": "sports",
    "related": []
   },
@@ -191,124 +178,228 @@
    "source": "ESPN",
    "url": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026",
    "image": null,
-   "published_at": "2027-01-01T21:54:09Z",
+   "published_at": "2027-01-02T02:06:32Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "fb2fd9491a50ca1ecc41aa720caa5443cc653555",
-   "title": "Several injured after truck explodes in New York",
+   "id": "56b8a8704e9febb68e858e38c74ef06b79e77016",
+   "title": "UGA's Dinkins, week after arrest: Handcuffs celebration after INT 'dumb' to do",
    "summary": [
-    "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T21:49:52Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "616f10f1997986f9255cfbb7a76b0bf041bcfecc",
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-   "summary": [
-    "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T21:48:47Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "2ab22303b04ac74326c43165027f7b88c203f221",
-   "title": "New year storm hits California",
-   "summary": [
-    "Flood alerts remain in place across southern California due to a winter storm that has lasted several days"
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T21:46:06Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "758208ba221cd819215a4a3ca628dc3820232fa6",
-   "title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
-   "summary": [
-    "Jake Dickert's departure still looms large over Wake Forest as the Deacons get ready for the CFP."
+    "Georgia safety Rasean Dinkins acknowledged after Friday's Peach Bowl win that he erred in making a handcuffs celebration following a first-half INT."
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
+   "url": "https://www.espn.com/college-football/story/_/id/50942302/georgia-rasean-dinkins-handcuffs-celebration-was-dumb",
    "image": null,
-   "published_at": "2027-01-01T21:38:19Z",
+   "published_at": "2027-01-02T02:06:31Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "d8783deaea09b1942d188fedc120f1ec4f0e5520",
-   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "id": "8711e0d8c051c4455004c8bb1da9aacab4242140",
+   "title": "Baylor's Gifford apologizes: 'Fell short' with apparent kick of Missouri WR",
    "summary": [
-    "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death rowCalifornia’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences.In November, in one of his final major acts in office, the Democrat announced that he was granting clemency to all 548 people in California’s prisons who have been condemned to execution, saying he was changing their sentences to life without the possibility of parole."
+    "Baylor's Micah Gifford posted an apology after he was seen appearing to kick Missouri wide receiver Shaun Terry II in the head during a bowl brawl, as sources say the safety is entering the transfer portal."
    ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
-   "image": "https://i.guim.co.uk/img/media/248b745f75ca59277855b92689db47d59cda7bd4/420_994_4351_3481/master/4351.jpg?width=140&quality=85&auto=format&fit=max&s=2d49347fc69db364c7bd8aef3804b1f9",
-   "published_at": "2027-01-01T21:32:45Z",
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50939551/baylor-micah-gifford-apologizes-role-brawl",
+   "image": null,
+   "published_at": "2027-01-02T02:06:31Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "367c1da667999fbc7d337731fe49baf0ba0df2cb",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "summary": [
+    "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T02:06:00Z",
    "category": "world",
    "related": []
   },
   {
-   "id": "55ae9ebb33ded61a9f55dcb78563dd83d3178ff3",
-   "title": "Ross Smith, Ryan Joyce and Luke Humphries book PDC world darts semi-final spots",
+   "id": "064c146d85dc145ce2cfd30f7d30f0f3fa5255bb",
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
    "summary": [
-    "Smith and Joyce into last four for first timeHumphries beats Gilding to set up possible Littler clashRoss Smith and Ryan Joyce broke new ground as they made it through to the semi-finals for the first time.Smith’s ascent towards the top of the game has been propelled by two major wins in the last four months, triumphing at both the World Series finals and the European Championship."
+    "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 107 # Comments: 45"
    ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
-   "image": "https://i.guim.co.uk/img/media/422bbc62d15880451b2939b3cc95efb5598f6e1a/204_0_3529_2824/master/3529.jpg?width=140&quality=85&auto=format&fit=max&s=a2151a995bb50b81a5da5c8433a56d2e",
-   "published_at": "2027-01-01T21:32:25Z",
-   "category": "sports",
+   "source": "Hacker News",
+   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "image": null,
+   "published_at": "2027-01-02T01:59:26Z",
+   "category": "tech",
    "related": []
   },
   {
-   "id": "b173aefea3cb11c11cbe0b81021ebb61f4759c87",
-   "title": "French police investigate new year explosion that injured dozens",
+   "id": "c39129f1735c6ad9ef830816d298dd7c55db2094",
+   "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
    "summary": [
-    "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured"
+    "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coastGet our breaking news email, free app or daily news podcastPerth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland.The Bureau of Meteorology has issued an extreme heatwave warnings extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland."
    ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T21:27:54Z",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+   "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
+   "published_at": "2027-01-02T01:52:09Z",
    "category": "world",
    "related": []
   },
   {
    "id": "a9c2bb8162bd35a515230b52e975a4375b57d835",
-   "title": "College Football Playoff 2026: First look at the semifinals",
+   "title": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
    "summary": [
     "An early look at each semifinal matchup and how each team can advance to the national championship."
    ],
    "source": "ESPN",
    "url": "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview",
    "image": null,
-   "published_at": "2027-01-01T21:23:05Z",
+   "published_at": "2027-01-02T01:48:18Z",
    "category": "sports",
    "related": []
   },
   {
-   "id": "88b3a8ee7786f5d3c5d6d217ee84256beaa73eae",
-   "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+   "id": "9bd8722e787fb782e364d55fb4d71ac402b7368c",
+   "title": "Connelly: The Georgia machine rolls, plus more from CFP quarterfinals",
    "summary": [
-    "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New YorkFive people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city.The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues."
+    "The quarterfinals present underdogs, stylistic battles and star QBs."
    ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-   "image": "https://i.guim.co.uk/img/media/ab4a72447805ba128eaaaeb2d7c78d5fe4aae467/257_0_7678_6144/master/7678.jpg?width=140&quality=85&auto=format&fit=max&s=05a87d6c24b35a5c4773fc69836243c5",
-   "published_at": "2027-01-01T21:20:29Z",
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
+   "image": null,
+   "published_at": "2027-01-02T01:44:42Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "57e4a303dd48a25085957ffbedcac7b0aaba934c",
+   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "summary": [
+    "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T01:30:16Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "3824e7ad5ff0bef53a0b991ae86f11e6bba8f9e0",
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "summary": [
+    "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T01:29:08Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "e3bb41139dbba4ecfcf5240a0883da4007c2eb51",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "summary": [
+    "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T01:17:07Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "ca07ed9e350d65ffd965febf4789a8c03f9a0262",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "summary": [
+    "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 38 # Comments: 15"
+   ],
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "image": null,
+   "published_at": "2027-01-02T01:14:47Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "b800855769378954970e7d015f39127f462811aa",
+   "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+   "summary": [
+    "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.(Image credit: Mario Tama)"
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+   "image": null,
+   "published_at": "2027-01-02T01:13:46Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "ef69bf2f577f35cbe4f842fc430a28ea54be6384",
+   "title": "NFL Week 17 inactives watch: Christian McCaffrey out, CeeDee Lamb doubtful and more",
+   "summary": [
+    "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active",
+   "image": null,
+   "published_at": "2027-01-02T01:12:09Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "93e7769615254a0deedb74a0dff7ef9599083e86",
+   "title": "The Playbook: Lineup locks and projected scores for every Week 17 game",
+   "summary": [
+    "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
+   "image": null,
+   "published_at": "2027-01-02T01:12:09Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "66c2d4e27fb497e47c0bbd4917e61570d6bd33d3",
+   "title": "California hit by flash floods on New Year’s Day",
+   "summary": [
+    "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T01:07:09Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "86259b17ba2fb12dadb7551547a0d8abdc14aa64",
+   "title": "Medal-round predictions, top players for the 2027 IIHF World Junior Championship",
+   "summary": [
+    "As the knockout round begins, here are the keys to each quarterfinal and picks for who makes the podium."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nhl/story/_/id/50941633/2027-iihf-world-junior-championship-top-teams-players-medals-predictions-picks",
+   "image": null,
+   "published_at": "2027-01-02T01:00:41Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "c0e30de24bfdc7fb76fd27f36a0a8a38205d0f09",
+   "title": "Uganda’s Mount Elgon families fight to keep their land",
+   "summary": [
+    "Residents facing eviction over landslide risks say government payouts are too little to start anew."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T00:55:24Z",
    "category": "world",
    "related": []
   },
@@ -321,20 +412,20 @@
    "source": "ESPN",
    "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
    "image": null,
-   "published_at": "2027-01-01T21:13:46Z",
+   "published_at": "2027-01-02T00:51:04Z",
    "category": "sports",
    "related": []
   },
   {
    "id": "c23a5ab7e3675fe8b6a772a5a0d26f0b87c8844f",
-   "title": "Kram: 7 intriguing storylines I'm monitoring, including Kevin Durant's usage",
+   "title": "Kram: Seven intriguing storylines I'm monitoring, including Kevin Durant's usage",
    "summary": [
     "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race."
    ],
    "source": "ESPN",
    "url": "https://www.espn.com/nba/story/_/id/50849986/nba-biggest-trends-trade-deadline-new-year",
    "image": null,
-   "published_at": "2027-01-01T21:13:46Z",
+   "published_at": "2027-01-02T00:51:03Z",
    "category": "sports",
    "related": []
   },
@@ -347,453 +438,7 @@
    "source": "ESPN",
    "url": "https://www.espn.com/nhl/story/_/id/50931920/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
    "image": null,
-   "published_at": "2027-01-01T21:13:01Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "07b535f5d2b59e265c34753f7a7b2a0244fe7d55",
-   "title": "'Doesn't get any better than this:' The battle for NFC North title",
-   "summary": [
-    "It's all to play for when the Lions visit the Bears at Soldier Field."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting",
-   "image": null,
-   "published_at": "2027-01-01T21:08:34Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "42bdcfd11a33dfcc0de3ad1b89c758c1883f2cbb",
-   "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-   "summary": [
-    "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://www.heliosinc.ai/engineer",
-   "image": null,
-   "published_at": "2027-01-01T21:00:50Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "16424d3f7c685a39bf9576ddc92df9922b440e90",
-   "title": "Detecting speech without AI in just 18 KiB of C",
-   "summary": [
-    "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 36 # Comments: 8"
-   ],
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.49265",
-   "image": null,
-   "published_at": "2027-01-01T20:54:03Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "3e191d259feed0d1974337339fbce4a0224f39cc",
-   "title": "Math Skill Trees",
-   "summary": [
-    "Article URL: https://mathy.game/skill-trees Comments URL: https://news.ycombinator.com/item?id=51152027 Points: 5 # Comments: 0"
-   ],
-   "source": "Hacker News",
-   "url": "https://mathy.game/skill-trees",
-   "image": null,
-   "published_at": "2027-01-01T20:53:05Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "17a65475ef9c5e2a99ab20e6d0653ba910c46581",
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "summary": [
-    "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T20:52:08Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "0ab7703220f5fba1a9276dfea7efe87239479bdc",
-   "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-   "summary": [
-    "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T20:41:10Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "916ac3fdaf0e7bcce6a1441148b33a826288c22f",
-   "title": "Truck explosion in New York City injures eight people",
-   "summary": [
-    "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T20:38:39Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "79730323f917c2d1b6c5cddcbc22b28fff18267e",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "summary": [
-    "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighboursA flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military action.The diplomatic developments include a decision by Britain to withdraw all Foreign Office staff from Iran amid concerns about the security situation in the country."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f",
-   "published_at": "2027-01-01T20:35:00Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "ef4a64f7ed768f43c742e79f4d79bbca0bfc51ea",
-   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-   "summary": [
-    "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T20:18:34Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "41ccf455247d0e325342af492f8626cd2871028a",
-   "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
-   "summary": [
-    "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T20:17:58Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "72ae3dd8e13c0b477a10d62890c7a971ff7a069f",
-   "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
-   "summary": [
-    "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 55 # Comments: 10"
-   ],
-   "source": "Hacker News",
-   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-   "image": null,
-   "published_at": "2027-01-01T20:14:16Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "f712e67b9f040c5bf23d67a97cd291fe4781cc1d",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "summary": [
-    "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T20:09:27Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "62847ff438bde87aabd8bb31b0fa90734c6c5bfb",
-   "title": "Fil-C's Legacy Capability Models",
-   "summary": [
-    "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 36 # Comments: 2"
-   ],
-   "source": "Hacker News",
-   "url": "https://fil-c.org/legacy_capability_models",
-   "image": null,
-   "published_at": "2027-01-01T20:03:12Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "abcd0f298427d5330e6283e5df4ebd8ed5fae24a",
-   "title": "Thousands take part in Dutch new year dive into sea",
-   "summary": [
-    "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T20:00:43Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "d63e5259781f3c8c5cdc2f3f9c1ec23f5311a654",
-   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-   "summary": [
-    "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T19:59:05Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "7f0d2f06287d7a4edb77c71c8c3a0d17f3ecf916",
-   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-   "summary": [
-    "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T19:52:32Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "e62388aba1db469976069f63b3f1deaf8d152ce2",
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "summary": [
-    "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T19:31:21Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "73b1531c017f495d1f51894d7c70fcbbfc4b748e",
-   "title": "California starts new year drenched by powerful winter storm",
-   "summary": [
-    "Cars were submerged in rising water, power lines were down, and mudslides closed canyon routes near Malibu.",
-    "The sidewalk stars on the Walk of Fame along Hollywood Boulevard were underwater and the LA River, normally a trickle, became a raging torrent."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-   "image": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=f7b8ffdc0bec74eaa821e93398adb953",
-   "published_at": "2027-01-01T19:29:08Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "50b610216ab27a39f136edd42a16c0c63f340577",
-   "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-   "summary": [
-    "Jerusalem Daily: Israeli army vehicle tries to run over journalists"
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T19:23:44Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "98cd493442ffd0eaa641ecbdb7d73b608af3a96e",
-   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-   "summary": [
-    "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T19:15:02Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "14d50aa2344bb13ccd4324e2fa066d0beba1b069",
-   "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-   "summary": [
-    "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T19:08:26Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "343e17e9e71214743c34f9d407acf0f79470f7d6",
-   "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
-   "summary": [
-    "Wake Forest and Texas to meet on Saturday at 4pm ETRoads around Pasadena stadium submerged by floodingRose Parade postponed for first time in 138 yearsThe Rose Bowl has been postponed until Saturday after a powerful winter storm brought widespread flooding and the threat of tornadoes to southern California, with organizers urging fans to stay away from the stadium.The College Football Playoff quarter-final between No 4 Wake Forest and No 5 Texas will kick off at 1pm local time (4pm ET) on Saturday following a joint decision by tournament organizers, local authorities, both universities and their respective conferences."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
-   "image": "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e",
-   "published_at": "2027-01-01T19:07:23Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "4e360e8f3cf88278417eaeaef4720f5ea58ad131",
-   "title": "Swansea boss plans one beer to mark first home win",
-   "summary": [
-    "Freyr Alexandersson pledges to allow himself one beer in celebration after registering the first home win of his Swansea City reign."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx244977l9e4o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T19:05:32Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "a25afcdc55630d4efd1bb1705bc9c10ddcea5e02",
-   "title": "Meet the 14-year-old, trailblazing tennis player",
-   "summary": [
-    "BBC Sport NI meets teenager Aryia Pringle-Quinn, who made history at the Irish Indoor Tennis Championships on New Year's Eve."
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T19:00:50Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "31584e1736ff60f0801221c7cec1e949fb82d540",
-   "title": "What might happen if the global cost of living crisis continues?",
-   "summary": [
-    "Governments grapple with domestic impact of international crises."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T18:37:02Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "a7749593784f4e0f7426c8bd79b35336541a419c",
-   "title": "Kashmir avalanches kill at least 72 people",
-   "summary": [
-    "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T18:29:39Z",
-   "category": "science",
-   "related": []
-  },
-  {
-   "id": "ec0b6eaa61ea466b9f0afd20246c77d876e72b1d",
-   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-   "summary": [
-    "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missingDeep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday.At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27",
-   "published_at": "2027-01-01T18:28:40Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "3b3cb7ea973769ec8a6e45b40f8b6d08f723c210",
-   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-   "summary": [
-    "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz."
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-   "image": null,
-   "published_at": "2027-01-01T18:19:04Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "3e31e14a9a7557b8b54318ef5d577108af466e6d",
-   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-   "summary": [
-    "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
-   ],
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-   "image": null,
-   "published_at": "2027-01-01T18:18:02Z",
-   "category": "world",
-   "related": []
-  },
-  {
-   "id": "49db83e253edbf0771d468b99bafbdd0476979fa",
-   "title": "Ask HN: Print Magazines Worth Supporting?",
-   "summary": [
-    "In an effort to reduce screen time, I’d like to subscribe to some print magazines.",
-    "It seems print magazines these days are mostly advertising.",
-    "Would love any recommendations for monthly or quarterly subscriptions you all find interesting."
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51149801",
-   "image": null,
-   "published_at": "2027-01-01T18:06:48Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "ade22c93c6bf09853bd638108e3629805db6ee3a",
-   "title": "How to regain control of your feed if you’re sticking with social media",
-   "summary": [
-    "Quitting social media is easier said than done.",
-    "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
-   ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-   "image": null,
-   "published_at": "2027-01-01T18:00:00Z",
-   "category": "tech",
-   "related": []
-  },
-  {
-   "id": "0b39a4c2540769e89d2b2cb5197d31833a949db1",
-   "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-   "summary": [
-    "Aaron Ramsey’s Bristol City reign began with defeat while table-topping Boro thrashed rock-bottom PrestonJanuary is an expensive time to buy, unless you’re shopping at Debenhams, and these 10 players won’t come cheap:Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in England, after he passed away at the age of 82."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-   "image": "https://i.guim.co.uk/img/media/51a703d95765a228519d5bc9adf2a17876838491/191_0_3006_2405/master/3006.jpg?width=140&quality=85&auto=format&fit=max&s=58eef580230cfaa710c42db75eaee9fc",
-   "published_at": "2027-01-01T17:54:12Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "0f53c35f6a47224be77c6d64ee31e7458c46abad",
-   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
-   "summary": [
-    "West Brom defeat Stoke and leapfrog them to secondBurnley come from two down to beat Sheffield UnitedMiddlesbrough strengthened their position at the top of the Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg.The Teessiders were in imperious form as they scored four goals before the break, with Aidan Morris claiming a double and Tommy Conway and Amario Cozier-Duberry also finding the net."
-   ],
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
-   "image": "https://i.guim.co.uk/img/media/757bc3198b4b906abd3ef14b2576ae2cf66e17ac/212_0_4582_3665/master/4582.jpg?width=140&quality=85&auto=format&fit=max&s=6e96b54707f560766ea5c3aeaedc2b5c",
-   "published_at": "2027-01-01T17:53:33Z",
-   "category": "sports",
-   "related": []
-  },
-  {
-   "id": "ee0ee40be286c8af4b0373384aa424e14689e29c",
-   "title": "From Taylor and Travis' wedding to LeBron's hole-in-one: The best of 2026",
-   "summary": [
-    "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026."
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
-   "image": null,
-   "published_at": "2027-01-01T17:47:02Z",
+   "published_at": "2027-01-02T00:50:32Z",
    "category": "sports",
    "related": []
   },
@@ -806,7 +451,362 @@
    "source": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
    "image": null,
-   "published_at": "2027-01-01T17:46:39Z",
+   "published_at": "2027-01-02T00:49:05Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "9191499e13b07c14005f447aedfb521473f405d8",
+   "title": "Transfer rumors, news: Man United among clubs eyeing Arsenal's Lewis-Skelly",
+   "summary": [
+    "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+   "image": null,
+   "published_at": "2027-01-02T00:49:05Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "16cf91f6a8cf1f7b03c3f2c50e51d2a9dfe471e9",
+   "title": "Watch guide: 10 must-see games in January",
+   "summary": [
+    "30, these are the games that could impact March."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50924957/top-games-guide-january-sec-big-ten-acc-big-east-big-12",
+   "image": null,
+   "published_at": "2027-01-02T00:48:47Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "7be2c61f5ed01493fb136c6bf782bede07c54449",
+   "title": "Predicting the March Madness potential of all 16 SEC teams",
+   "summary": [
+    "No one can match the SEC's record 14 bids from 2025.",
+    "But if anyone can get close, it's the SEC."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50929564/sec-preview-march-madness-prediction-tiers",
+   "image": null,
+   "published_at": "2027-01-02T00:48:47Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "4cdf1aeda6b113b10f175036d39c0589056e17dd",
+   "title": "30 wishes for soccer in 2027: Transparency, Man City justice, United normality",
+   "summary": [
+    "To celebrate the new year, Gab Marcotti shares his 30 wishes for world soccer that he'd like to become reality in 2027."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50938153/30-soccer-wishes-2027-new-year",
+   "image": null,
+   "published_at": "2027-01-02T00:48:21Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "d4131aadb9a151921b13e19f7d925a7bbb304bb8",
+   "title": "Early contenders for 2027 Puskás, Marta awards",
+   "summary": [
+    "We're still waiting for last season's FIFA goal of the year nominees.",
+    "So instead, here are some amazing goals that could be up for the 2027 awards."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
+   "image": null,
+   "published_at": "2027-01-02T00:48:21Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "3517fea7e1da323e07ef5629293940807e5af17d",
+   "title": "2026 College Football Playoff quarterfinals: What's next for each eliminated team?",
+   "summary": [
+    "As the CFP quarterfinals cut eight teams down to four, we look at what's next for each eliminated team."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50925815/2026-college-football-playoff-quarterfinals-elimination-teams",
+   "image": null,
+   "published_at": "2027-01-02T00:45:11Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "758208ba221cd819215a4a3ca628dc3820232fa6",
+   "title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+   "summary": [
+    "Jake Dickert's departure still looms large over Wake Forest as the Deacons get ready for the CFP."
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
+   "image": null,
+   "published_at": "2027-01-02T00:43:58Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "e62388aba1db469976069f63b3f1deaf8d152ce2",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "summary": [
+    "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T00:36:58Z",
+   "category": "science",
+   "related": []
+  },
+  {
+   "id": "d7f364073d77d32ef8e2e68492cd720cfb05e0da",
+   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "summary": [
+    "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’Middle East crisis – latest updatesReaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict.Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and Senate."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "image": "https://i.guim.co.uk/img/media/a4b36cc3e421e30c09f71d6aa0fa5ca3097a3717/326_0_3233_2587/master/3233.jpg?width=140&quality=85&auto=format&fit=max&s=477d2d603d573281c5d2d9cf4011d13d",
+   "published_at": "2027-01-02T00:30:16Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "fe545166d947d65063ca5445415fa74cfc70be71",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "summary": [
+    "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T00:24:43Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "945256e179368839c7981e3777f27b4f1eab80fb",
+   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+   "summary": [
+    "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airportA JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said.Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+   "image": "https://i.guim.co.uk/img/media/2c1e85aca16b00672f0a4b9766e7defe6d7c8a7d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=57dece08589b6e5333a89b0207b7872d",
+   "published_at": "2027-01-02T00:17:54Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "ea61c9863d7db093117a6252a50a5d0d4f4e5881",
+   "title": "Littler to face Humphries in huge semi-final clash",
+   "summary": [
+    "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-02T00:03:42Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "aa377f0248243f45c0a06dcad1f405cfa37789b6",
+   "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+   "summary": [
+    "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-02T00:00:00Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "15d6f51bf0e20d312d5a0e817ac1f65229f7cc47",
+   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "summary": [
+    "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?"
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:51:39Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "064f15eaf4db1c61bfc527affa928c12a91ae807",
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "summary": [
+    "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.(Image credit: Majid Asgaripour/Wana News Agency)"
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "image": null,
+   "published_at": "2027-01-01T23:48:46Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "17a65475ef9c5e2a99ab20e6d0653ba910c46581",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "summary": [
+    "BBC News has been told British bases were not used in the US strikes on Friday evening."
+   ],
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:42:46Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "c949e077f869c4b363173b813f5918b442229ece",
+   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "summary": [
+    "US President Donald Trump says the US and Israel have resumed strikes on Iran."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:42:40Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "99474f6758c53dda2dba1e584375ff4650558c11",
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "summary": [
+    "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 39 # Comments: 22"
+   ],
+   "source": "Hacker News",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "image": null,
+   "published_at": "2027-01-01T23:40:58Z",
+   "category": "tech",
+   "related": []
+  },
+  {
+   "id": "c79402c426f09efea0bde9385b9202e250c3cc0c",
+   "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened",
+   "summary": [
+    "Soutar 0-1 Joyce (2-3) Joyce takes the first set with a 106 average.",
+    "He took control of the leg by hitting his second 180 of the match, but Soutar almost pinched it when he missed tops for a 160 finish.",
+    "Joyce took care of business on double 16.Averages Soutar 94.73, Joyce 106.09 Continue reading..."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+   "image": "https://i.guim.co.uk/img/media/e31fa32bb592754ce7bcfd2735714c635cc84589/220_0_4730_3784/master/4730.jpg?width=140&quality=85&auto=format&fit=max&s=5e23b8d44c5b7863e28b7aee52580b75",
+   "published_at": "2027-01-01T23:39:22Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "c3a294437610453f8f5efb07d8ce378ed99cc2d2",
+   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "summary": [
+    "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:37:25Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "55ae9ebb33ded61a9f55dcb78563dd83d3178ff3",
+   "title": "Luke Littler sets up heavyweight PDC world darts semi-final against Luke Humphries",
+   "summary": [
+    "Littler defeats Cross as Humphries eases past GildingSmith and Joyce into last four for first timeLuke Littler set up a blockbuster World Darts Championship semi-final against Luke Humphries after a statement victory over Rob Cross.The back-to-back world ­champion is aiming to become the first man to win three successive titles at ­Alexandra Palace and he took another step towards that goal by seeing off Cross 5-3 in an exciting quarter-final, but his greatest rival is standing in his immediate path."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
+   "image": "https://i.guim.co.uk/img/media/e31fa32bb592754ce7bcfd2735714c635cc84589/168_0_4730_3784/master/4730.jpg?width=140&quality=85&auto=format&fit=max&s=a25585d39cf74795320a090599c8c02b",
+   "published_at": "2027-01-01T23:36:54Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "71847deb6b430382d9ef3e9f7ff7409a87acdecf",
+   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+   "summary": [
+    "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:32:57Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "126d76a59058c822aff84c08d41c947e816b87ed",
+   "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+   "summary": [
+    "Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic."
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+   "image": "https://i.guim.co.uk/img/media/16fd7bd8ea71041ef883e6cafc6555fd02501d72/381_0_3232_2586/master/3232.jpg?width=140&quality=85&auto=format&fit=max&s=8a7f5417413717a807f0a8487660bd76",
+   "published_at": "2027-01-01T23:20:45Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "1f5b9184053b8eb070aa91ab1062455945c171ab",
+   "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+   "summary": [
+    "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:17:56Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "09c9a87ce4e66a77f54ce54d9997ad88b041e43b",
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "summary": [
+    "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv."
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:14:56Z",
+   "category": "world",
+   "related": []
+  },
+  {
+   "id": "523bd96978f1c603a7880b2d50813b49b7ddefd3",
+   "title": "Knight shines as Gloucester beat Bristol in snow",
+   "summary": [
+    "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:06:34Z",
+   "category": "sports",
+   "related": []
+  },
+  {
+   "id": "b8e1f1fd3c57c466c9c25b42f643a4652862bf18",
+   "title": "My family received death threats - Calvert-Lewin",
+   "summary": [
+    "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025."
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+   "image": null,
+   "published_at": "2027-01-01T23:00:55Z",
    "category": "sports",
    "related": []
   }
